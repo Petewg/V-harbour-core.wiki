@@ -1,2 +1,0 @@
-Test code & snipets.
-image:images/icons/home.png
