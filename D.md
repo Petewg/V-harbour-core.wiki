@@ -215,8 +215,8 @@ returns the day of the week as a number between `1` and `7` or `0` if `<dDate>` 
 * **DoY(`[<dDate>]`) -> nDayOfYear**         
 returns a calendar day number that specifies which day of the year `<dDate>` represents. If dDate is NULL, the system date is used. An empty or invalid date returns `0`.
 
-* **DToC(<dDate>) -> cDate**         
-return value is formatted in the current date format (default: `mm/dd/yy`).  A null date returns a string of spaces equal in length to the current date format.
+* **DToC(`<dDate>`) -> cDate**         
+converts a date value to string. returned value is formatted in the current date format (default: `mm/dd/yy`).  A null date returns a string of spaces equal in length to the current date format.
 
-* **DToS( <dDate> ) -> cDate**         
-returns a character string in `YYYYMMDD` format. If <dDate> is empty returns an eight (8) spaces long string.
+* **DToS( `<dDate>` ) -> cDate**         
+returns a character string in `YYYYMMDD` format. If <dDate> is empty returns an eight spaces long string.
