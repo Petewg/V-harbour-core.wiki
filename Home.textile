@@ -1,102 +1,102 @@
 h1. Documentation
 
-* **@AAdd( <aArray>, <xValue> ) -> xValue@** 
-adds an element to the end of @<aArray>@ and assigns the value @<xValue>@ to this new element.
+* *@AAdd( <aArray>, <xValue> ) -> xValue@*
+Adds an element to the end of @<aArray>@ and assigns the value @<xValue>@ to this new element.
 
-* **@Abs( <nExp> ) -> nPositive@** 
-returns the absolute value of the passed argument. The result is always greater than or equal to zero.
+* *@Abs( <nExp> ) -> nPositive@*
+Returns the absolute value of the passed argument. The result is always greater than or equal to zero.
 
-* **@AChoice( <nTop>, <nLeft>, <nBottom>, <nRight>, <acMenuItems>, [<alSelectableItems> | <lSelectableItems>], [<cUserFunction> | <bUserBlock>], [<nInitialItem>], [<nWindowRow>] ) -> nPosition@**
+* *@AChoice( <nTop>, <nLeft>, <nBottom>, <nRight>, <acMenuItems>, [<alSelectableItems>/<lSelectableItems>], [<cUserFunction>/<bUserBlock>], [<nInitialItem>], [<nWindowRow>] ) -> nPosition@*
 
-* **@AClone( <aSource> ) -> aDuplicate@**
-duplicates an array. Works with multidimensional arrays.
+* *@AClone( <aSource> ) -> aDuplicate@*
+Duplicates an array. Works with multidimensional arrays.
 
-* **@ACopy(<aSource>, <aTarget>, [<nStart>], [<nCount>], [<nTagetPos>]) -> aTarget@**
-copy elements from a source array into a target array. Operates only on one-dimensional arrays.
+* *@ACopy(<aSource>, <aTarget>, [<nStart>], [<nCount>], [<nTagetPos>]) -> aTarget@*
+Copy elements from a source array into a target array. Operates only on one-dimensional arrays.
 
-* **@ADays() -> aDays@**
-returns an array with all the days names in the selected current language.
+* *@ADays() -> aDays@*
+Returns an array with all the days names in the selected current language.
 
-* **@ADel(<aArray>, <nPosition>) -> aArray@**
-deletes the element at position <nPosition> from the array <aArray>. All subsequent elements are shifted up by one position so that the last element contains the value NIL.
+* *@ADel(<aArray>, <nPosition>) -> aArray@*
+Deletes the element at position <nPosition> from the array <aArray>. All subsequent elements are shifted up by one position so that the last element contains the value NIL.
 
-* **@ADir([<cFileSpec>], [<aFilenames>], [<aSizes>], [<aDates>], [<aTimes>], [<aAttributes>]) -> nFiles@**
+* *@ADir([<cFileSpec>], [<aFilenames>], [<aSizes>], [<aDates>], [<aTimes>], [<aAttributes>]) -> nFiles@*
 
-* **@AddMonth( [<dDate>,] <nMonths> ) -> dShiftedDate@**
+* *@AddMonth( [<dDate>,] <nMonths> ) -> dShiftedDate@*
 
-* **@AEval(<aArray>, <bBlock>, [<nStart>], [<nCount>]) -> aArray@**
-evaluates the @<bBlock>@ for each @<aArray>@ element, starting from @<nStart>@ until @<nCount>@ elements have been evaluated. Default values: @nStart=1 nCount=all elements.@
+* *@AEval(<aArray>, <bBlock>, [<nStart>], [<nCount>]) -> aArray@*
+Evaluates the @<bBlock>@ for each @<aArray>@ element, starting from @<nStart>@ until @<nCount>@ elements have been evaluated. Default values: @nStart=1 nCount=all elements.@
 
-* **@AFields( [<aFieldsnames>], [<aTypes>], [<aWidths>], [<aDecimals>], [<aFlags>] ) -> nFields@**
-compatibility function, use 'DbSTruct()' which retrieves all structural information in a multi-dimensional array.
+* *@AFields( [<aFieldsnames>], [<aTypes>], [<aWidths>], [<aDecimals>], [<aFlags>] ) -> nFields@*
+Compatibility function, use 'DbSTruct()' which retrieves all structural information in a multi-dimensional array.
 
-* **@AFill( <aArray>, <xValue>, [<nStart>], [<nCount>] ) -> aArray@**
-assigns the value of @<xValue>@ to the @<nCount>@ elements, beginning at position @<nStart>@. Multi-dimensional arrays cannot be filled using 'AFill()'. Default values: nStart=1 nCount=all elements.
+* *@AFill( <aArray>, <xValue>, [<nStart>], [<nCount>] ) -> aArray@*
+Assigns the value of @<xValue>@ to the @<nCount>@ elements, beginning at position @<nStart>@. Multi-dimensional arrays cannot be filled using 'AFill()'. Default values: nStart=1 nCount=all elements.
 
-* **@AIns( <aArray>, <nPosition> ) -> aArray@**
-inserts a new element at @<nPosition>@ into the array @<aArray>@. All subsequent elements are shifted down by one position so that the last element is lost. The number of elements remain unchanged.
+* *@AIns( <aArray>, <nPosition> ) -> aArray@*
+Inserts a new element at @<nPosition>@ into the array @<aArray>@. All subsequent elements are shifted down by one position so that the last element is lost. The number of elements remain unchanged.
 
-* **@Alert(<cMessage>, [<aOptions>]) -> nChoice@**
+* *@Alert(<cMessage>, [<aOptions>]) -> nChoice@*
 
-* **@Alias( [<nWorkarea>] ) -> cAlias | <"">@**
-returns the alias of the @<nWorkArea>@ or the alias of the current work area if @<nWorkArea>@ is not provided, or empty string if no workArea is used.
+* *@Alias( [<nWorkarea>] ) -> cAlias | <"">@*
+Returns the alias of the @<nWorkArea>@ or the alias of the current work area if @<nWorkArea>@ is not provided, or empty string if no workArea is used.
 
-* **@AllTrim( <cString> ) -> cTrimString@**
-removes leading and trailing spaces from @<cString>@.
+* *@AllTrim( <cString> ) -> cTrimString@*
+Removes leading and trailing spaces from @<cString>@.
 
-* **@AltD([<nAction>]) -> NIL@**
-- invokes debugger.
+* *@AltD([<nAction>]) -> NIL@*
+Invokes debugger.
 
-* **@AMPM( <cTime> ) -> cTime@**
-- converts a time string to 12-hour format.
+* *@AMPM( <cTime> ) -> cTime@*
+Converts a time string to 12-hour format.
 
-* **@AMonths() -> aMonths@**
-- returns an array with all the months names in the selected current language.
+* *@AMonths() -> aMonths@*
+Returns an array with all the months names in the selected current language.
 
-* **@Array( <nDim1> [, <nDimN,...>] ) -> aArray@**
-- returns an array dimensioned according to the passed parameters. All elements of the array contain the value NIL.
+* *@Array( <nDim1> [, <nDimN,...>] ) -> aArray@*
+Returns an array dimensioned according to the passed parameters. All elements of the array contain the value NIL.
 
-* **@Asc( <cExp> ) -> nCode@**
- - returns the @ASCII@ value of the leftmost character of any character expression. 
+* *@Asc( <cExp> ) -> nCode@*
+Returns the @ASCII@ value of the leftmost character of any character expression. 
 
-* **@AScan( <aArray>, <xSearch>, [<nStart>], [<nCount>] ) -> nStoppedAt@**
- - returns the position element that contains the searched value or 0 if no match is found.
+* *@AScan( <aArray>, <xSearch>, [<nStart>], [<nCount>] ) -> nStoppedAt@*
+Returns the position element that contains the searched value or 0 if no match is found.
 
-* **@ASize(<aArray>, <nLength>) -> aArray@**
- - dynamically increase or decrease the size of @<aArray>@ to @<nLength>@ elements. When the array is enlarged, new elements are added to the end of @<aArray>@ and are initialized with @NIL@. When the number of elements is decreased, elements are removed from the end of @<aArray@ and their values are lost.
+* *@ASize(<aArray>, <nLength>) -> aArray@*
+Dynamically increase or decrease the size of @<aArray>@ to @<nLength>@ elements. When the array is enlarged, new elements are added to the end of @<aArray>@ and are initialized with @NIL@. When the number of elements is decreased, elements are removed from the end of @<aArray@ and their values are lost.
 
-* **@ASort( <aArray>, [<nStart>], [<nCount>], [<bSort>] ) -> aArray@**
- - sorts an array entirely or partially. If the code block @<bSort>@ is omitted, the function expects @<aArray>@ to be a one dimensional array containing simple data types.
+* *@ASort( <aArray>, [<nStart>], [<nCount>], [<bSort>] ) -> aArray@*
+Sorts an array entirely or partially. If the code block @<bSort>@ is omitted, the function expects @<aArray>@ to be a one dimensional array containing simple data types.
 
-* **@At( <cSearchFor>, <cIntoString> ) -> nPosition@**
- - returns a numeric value which is the position in @<cIntoString>@ where @<cSearchFor>@ is found. The value returned is zero when @<cSearchFor>@ is not found.
+* *@At( <cSearchFor>, <cIntoString> ) -> nPosition@*
+Returns a numeric value which is the position in @<cIntoString>@ where @<cSearchFor>@ is found. The value returned is zero when @<cSearchFor>@ is not found.
 
-* **@ATail(<aArray>) -> xValue@**
- - returns the value stored in the last element of @<aArray>@.
+* *@ATail(<aArray>) -> xValue@*
+Returns the value stored in the last element of @<aArray>@.
 
-* **@Bin2I( <cSignedInt> ) -> nNumber@**
- - converts a two byte binary number (Valtype()=="C") to a numeric value (Valtype()=="N"). The parameter @<cSignedInt>@ is usually the return value of function I2Bin(). 
+* *@Bin2I( <cSignedInt> ) -> nNumber@*
+Converts a two byte binary number (Valtype()=="C") to a numeric value (Valtype()=="N"). The parameter @<cSignedInt>@ is usually the return value of function I2Bin(). 
 
-* **@Bin2L( <c32bitSignedLongInteger> ) -> nNumber@**
- - converts a four byte binary number (Valtype()=="C") to a numeric value (Valtype()=="N"). The parameter @<c32bitSignedLongInteger>@ is usually the return value of function L2Bin(). 
+* *@Bin2L( <c32bitSignedLongInteger> ) -> nNumber@*
+Converts a four byte binary number (Valtype()=="C") to a numeric value (Valtype()=="N"). The parameter @<c32bitSignedLongInteger>@ is usually the return value of function L2Bin(). 
 
-* **@Bin2U( <c32bitUnsignedLongInteger> ) -> nNumber@**
- - converts a four byte binary number (Valtype()=="C") to a numeric value (Valtype()=="N"). The parameter @<c32bitUnsignedLongInteger>@ is usually the return value of function U2Bin(). 
+* *@Bin2U( <c32bitUnsignedLongInteger> ) -> nNumber@*
+Converts a four byte binary number (Valtype()=="C") to a numeric value (Valtype()=="N"). The parameter @<c32bitUnsignedLongInteger>@ is usually the return value of function U2Bin(). 
 
-* **@Bin2W( <cUnsignedInt> ) -> nNumber@**
- - converts a two byte binary number (Valtype()=="C") to a numeric value (Valtype()=="N"). The parameter @<cUnsignedInt>@ is usually the return value of function W2Bin(). 
+* *@Bin2W( <cUnsignedInt> ) -> nNumber@*
+Converts a two byte binary number (Valtype()=="C") to a numeric value (Valtype()=="N"). The parameter @<cUnsignedInt>@ is usually the return value of function W2Bin(). 
 
-* **@Bof() -> lBoundary@**
- - returns (.T.) after an attempt to SKIP backward beyond the first logical record in a database file; otherwise, it returns (.F.). If there is no database open returns (.F.). If the current database file is empty returns true (.T.).
+* *@Bof() -> lBoundary@*
+Returns (.T.) after an attempt to SKIP backward beyond the first logical record in a database file; otherwise, it returns (.F.). If there is no database open returns (.F.). If the current database file is empty returns true (.T.).
 
-* **@BoM( [<dDate>] ) -> dDateBeginOfMonth@**
- - returns begin date Of Month, (e.g: 01/MM/YY)
+* *@BoM( [<dDate>] ) -> dDateBeginOfMonth@*
+Returns begin date Of Month, (e.g: 01/MM/YY)
 
-* **@BoY( [<dDate>] ) -> dDateBeginOfYear@**
- -  returns the first date of a given year date.
+* *@BoY( [<dDate>] ) -> dDateBeginOfYear@*
+Returns the first date of a given year date.
 
-* **@Break( <cExpr> ) -> NIL@**
- -  Branch out of a BEGIN SEQUENCE...END construct. @<exp>@ is the value passed to the RECOVER clause, if any, and is NOT optional. if there is no break value must explicitly specified  NIL.
+* *@Break( <cExpr> ) -> NIL@*
+Branch out of a BEGIN SEQUENCE...END construct. @<exp>@ is the value passed to the RECOVER clause, if any, and is NOT optional. if there is no break value must explicitly specified  NIL.
 
-* **@Browse( [<nTop>], [<nLeft>], [<nBottom>], [<nRight>] ) -> lSuccess@**
- -  compatibility function, use DBEDIT() or TBROWSE() instead.
+* *@Browse( [<nTop>], [<nLeft>], [<nBottom>], [<nRight>] ) -> lSuccess@*
+Compatibility function, use _@DBEDIT()@_ or _@TBROWSE()@_ instead.
