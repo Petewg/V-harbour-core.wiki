@@ -1,6 +1,5 @@
 "Back To Home":https://github.com/Petewg/harbour-core/wiki              
 
-***
 * *@AAdd( <aArray>, <xValue> ) -> xValue@*
 Adds an element to the end of @<aArray>@ and assigns the value @<xValue>@ to this new element.
 
@@ -74,3 +73,5 @@ Returns a numeric value which is the position in @<cIntoString>@ where @<cSearch
 
 * *@ATail(<aArray>) -> xValue@*
 Returns the value stored in the last element of @<aArray>@.    
+
+"Back To Home":https://github.com/Petewg/harbour-core/wiki              
