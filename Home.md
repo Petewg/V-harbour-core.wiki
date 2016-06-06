@@ -1,6 +1,7 @@
-### Harbour documentation.
-
-[**A functions**](https://github.com/Petewg/harbour-core/wiki/A)      
+![](https://harbour.github.io/art/harbour-button.png) [**Harbour documentation.**](https://github.com/harbour/core)        
+Functions indexed alphabetically               
+-
+[**A functions**](https://github.com/Petewg/harbour-core/wiki/A)           
 [**B functions**](https://github.com/Petewg/harbour-core/wiki/B)        
 [**C functions**](https://github.com/Petewg/harbour-core/wiki/C)            
 [**D functions**](https://github.com/Petewg/harbour-core/wiki/D)               
