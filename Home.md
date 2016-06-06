@@ -2,7 +2,7 @@
 **Harbour documentation - Functions indexed alphabetically**               
 
 [**`A functions`**](https://github.com/Petewg/harbour-core/wiki/A) [**`B functions`**](https://github.com/Petewg/harbour-core/wiki/B) [**`C functions`**](https://github.com/Petewg/harbour-core/wiki/C) [**`D functions`**](https://github.com/Petewg/harbour-core/wiki/D)          
-
+ 
 [**`E functions`**](https://github.com/Petewg/harbour-core/wiki/E) [**`F functions`**](https://github.com/Petewg/harbour-core/wiki/F) [**`G functions`**](https://github.com/Petewg/harbour-core/wiki/G) [**`H functions`**](https://github.com/Petewg/harbour-core/wiki/H)             
 
 [**`hb_A* functions`**](https://github.com/Petewg/harbour-core/wiki/hb_A*) [**`hb_B* functions`**](https://github.com/Petewg/harbour-core/wiki/hb_B*)             
