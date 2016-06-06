@@ -46,7 +46,7 @@ Flushes the memory buffer and performs a hard-disk write for all work areas.
 Mark a record for deletion in a database. In network enabled applications record lock is required before invoke dbDelete()
 * **dbDrop() -> depreciated! use 'hb_dbDrop()' instead.
 
-* **dbEdit(`[<nTop>], [<nLeft>], [<nBottom>], [<nRight>], [<acColumns>], [<cUserFunction>], [<acColumnSayPictures> | <cColumnSayPicture>], [<acColumnHeaders> | <cColumnHeader>], [<acHeadingSeparators> | <cHeadingSeparator>], [<acColumnSeparators> | <cColumnSeparator>], [<acFootingSeparators> | <cFootingSeperator>], [<acColumnFootings> | <cColumnFooting>]`) -> lResult**         
+* **dbEdit(`[<nTop>], [<nLeft>], [<nBottom>], [<nRight>], [<acColumns>], [<cUserFunction>], [<acColumnSayPictures> | <cColumnSayPicture>], [<acColumnHeaders>|<cColumnHeader>], [<acHeadingSeparators>|<cHeadingSeparator>], [<acColumnSeparators>|<cColumnSeparator>], [<acFootingSeparators>|<cFootingSeperator>], [<acColumnFootings>|<cColumnFooting>]`) -> lResult**         
 returns .T., or .F. if no dbf is open or invalid column specified.
 
 * **dbEval(`<bBlock>, [<bForCondition>], [<bWhileCondition>], [<nNextRecords>], [<nRecord>], [<lRest>]`) -> NIL**         
