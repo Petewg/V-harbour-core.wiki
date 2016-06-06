@@ -42,4 +42,4 @@ inserts a new element at @<nPosition>@ into the array @<aArray>@. All subsequent
 returns the alias of the @<nWorkArea>@ or the alias of the current work area if @<nWorkArea>@ is not provided, or empty string if no workArea is used.
 
 * **@AllTrim( <cString> ) -> cTrimString@**
-removes leading and trailing spaces from <cString>.
+removes leading and trailing spaces from @<cString>@.
