@@ -75,7 +75,7 @@ returns a character string containing the filter expression of a work area, or a
 returns the size of a dbf file opened in current wrkarea or 0 if no dbf is opened.
 
 * **dbGoBottom() -> NIL**         
-moves to the last logical record in the current work area.**         
+moves to the last logical record in the current work area.
 
 * **dbGoTo(`<nRecno>`) -> NIL**         
 Position record pointer to a specific identity which for Xbase `.dbf`s is record number. In other data formats, `<xIdentity>` is the unique primary key value.
