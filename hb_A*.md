@@ -1,5 +1,5 @@
 * **hb_ACmdLine() -> aArray**          
-It returns array with all command line parameters. Unlike 'hb_AParams( __dbgProcLevel() - 1 )',          
+It returns array with all command line parameters. Unlike 'hb_AParams(__dbgProcLevel() - 1)', 
 hb_ACmdLine() returns all parameters also hidden ones, just like 'hb_CmdLine()' function and 'hb_argv()/hb_argc()'.
 
 * **hb_ADel(`<aArray> [, <nPos>, <lAutoSize>]`) -> aArray**     
