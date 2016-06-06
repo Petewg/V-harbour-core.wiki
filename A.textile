@@ -1,5 +1,6 @@
-[**Home**](https:  github.com Petewg harbour core wiki)
+"Back To Home":https://github.com/Petewg/harbour-core/wiki              
 
+***
 * *@AAdd( <aArray>, <xValue> ) -> xValue@*
 Adds an element to the end of @<aArray>@ and assigns the value @<xValue>@ to this new element.
 
@@ -72,4 +73,4 @@ Sorts an array entirely or partially. If the code block @<bSort>@ is omitted, th
 Returns a numeric value which is the position in @<cIntoString>@ where @<cSearchFor>@ is found. The value returned is zero when @<cSearchFor>@ is not found.
 
 * *@ATail(<aArray>) -> xValue@*
-Returns the value stored in the last element of @<aArray>@.
+Returns the value stored in the last element of @<aArray>@.    
