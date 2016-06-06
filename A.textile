@@ -1,5 +1,3 @@
-h1. Documentation
-
 * *@AAdd( <aArray>, <xValue> ) -> xValue@*
 Adds an element to the end of @<aArray>@ and assigns the value @<xValue>@ to this new element.
 
