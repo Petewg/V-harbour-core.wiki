@@ -43,3 +43,60 @@ returns the alias of the @<nWorkArea>@ or the alias of the current work area if 
 
 * **@AllTrim( <cString> ) -> cTrimString@**
 removes leading and trailing spaces from @<cString>@.
+
+* **@AltD([<nAction>]) -> NIL@**
+- invokes debugger.
+
+* **@AMPM( <cTime> ) -> cTime@**
+- converts a time string to 12-hour format.
+
+* **@AMonths() -> aMonths@**
+- returns an array with all the months names in the selected current language.
+
+* **@Array( <nDim1> [, <nDimN,...>] ) -> aArray@**
+- returns an array dimensioned according to the passed parameters. All elements of the array contain the value NIL.
+
+* **@Asc( <cExp> ) -> nCode@**
+ - returns the @ASCII@ value of the leftmost character of any character expression. 
+
+* **@AScan( <aArray>, <xSearch>, [<nStart>], [<nCount>] ) -> nStoppedAt@**
+ - returns the position element that contains the searched value or 0 if no match is found.
+
+* **@ASize(<aArray>, <nLength>) -> aArray@**
+ - dynamically increase or decrease the size of @<aArray>@ to @<nLength>@ elements. When the array is enlarged, new elements are added to the end of @<aArray>@ and are initialized with @NIL@. When the number of elements is decreased, elements are removed from the end of @<aArray@ and their values are lost.
+
+* **@ASort( <aArray>, [<nStart>], [<nCount>], [<bSort>] ) -> aArray@**
+ - sorts an array entirely or partially. If the code block @<bSort>@ is omitted, the function expects @<aArray>@ to be a one dimensional array containing simple data types.
+
+* **@At( <cSearchFor>, <cIntoString> ) -> nPosition@**
+ - returns a numeric value which is the position in @<cIntoString>@ where @<cSearchFor>@ is found. The value returned is zero when @<cSearchFor>@ is not found.
+
+* **@ATail(<aArray>) -> xValue@**
+ - returns the value stored in the last element of @<aArray>@.
+
+* **@ABin2I( <cSignedInt> ) -> nNumber@**
+ - converts a two byte binary number (Valtype()=="C") to a numeric value (Valtype()=="N"). The parameter @<cSignedInt>@ is usually the return value of function I2Bin(). 
+
+* **@ABin2L( <c32bitSignedLongInteger> ) -> nNumber@**
+ - converts a four byte binary number (Valtype()=="C") to a numeric value (Valtype()=="N"). The parameter @<c32bitSignedLongInteger>@ is usually the return value of function L2Bin(). 
+
+* **@ABin2U( <c32bitUnsignedLongInteger> ) -> nNumber@**
+ - converts a four byte binary number (Valtype()=="C") to a numeric value (Valtype()=="N"). The parameter @<c32bitUnsignedLongInteger>@ is usually the return value of function U2Bin(). 
+
+* **@ABin2W( <cUnsignedInt> ) -> nNumber@**
+ - converts a two byte binary number (Valtype()=="C") to a numeric value (Valtype()=="N"). The parameter @<cUnsignedInt>@ is usually the return value of function W2Bin(). 
+
+* **@ABof() -> lBoundary@**
+ - returns (.T.) after an attempt to SKIP backward beyond the first logical record in a database file; otherwise, it returns (.F.). If there is no database open returns (.F.). If the current database file is empty returns true (.T.).
+
+* **@ABoM( [<dDate>] ) -> dDateBeginOfMonth@**
+ - returns begin date Of Month, (e.g: 01/MM/YY)
+
+* **@ABoY( [<dDate>] ) -> dDateBeginOfYear@**
+ -  returns the first date of a given year date.
+
+* **@ABreak( <cExpr> ) -> NIL@**
+ -  Branch out of a BEGIN SEQUENCE...END construct. @<exp>@ is the value passed to the RECOVER clause, if any, and is NOT optional. if there is no break value must explicitly specified  NIL.
+
+* **@ABrowse( [<nTop>], [<nLeft>], [<nBottom>], [<nRight>] ) -> lSuccess@**
+ -  compatibility function, use DBEDIT() or TBROWSE() instead.
