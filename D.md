@@ -134,7 +134,7 @@ Opens an index file, it does not change the controlling index, unless it is the 
 * **dbSetOrder(`<nOrdernum>`) -> NIL**         
 Selects the controlling index.
 
-* **DbSetRelation(`<nArea> | <cAlias>, <bRelation>, <cRelation>, [<lScoped>]`) -> NIL**         
+* **dbSetRelation(`<nArea> | <cAlias>, <bRelation>, <cRelation>, [<lScoped>]`) -> NIL**         
 relates a parent work area with the child work area `<nArea>` or `<cAlias>`. Existing relations remain active.
 
 * **dbSkip(`<nRecords>`) -> NIL**         
