@@ -1,7 +1,7 @@
 h1. Documentation
 
 * **@AAdd( <aArray>, <xValue> ) -> xValue@** 
-adds an element to the end of <aArray> and assigns the value @<xValue>@ to this new element.
+adds an element to the end of @<aArray>@ and assigns the value @<xValue>@ to this new element.
 
 * **@Abs( <nExp> ) -> nPositive@** 
 returns the absolute value of the passed argument. The result is always greater than or equal to zero.
