@@ -1,11 +1,15 @@
-* *@Bin2I( <cSignedInt> ) -> nNumber@*
-Converts a two byte binary number (Valtype()=="C") to a numeric value (Valtype()=="N"). The parameter @<cSignedInt>@ is usually the return value of function I2Bin(). 
+* **Bin2I( `<cSignedInt>` ) -> nNumber**     
+Converts a two byte binary number (Valtype()=="C") to a numeric value (Valtype()=="N").
+The parameter `<cSignedInt>` is usually the return value of function I2Bin().
 
-* *@Bin2L( <c32bitSignedLongInteger> ) -> nNumber@*
-Converts a four byte binary number (Valtype()=="C") to a numeric value (Valtype()=="N"). The parameter @<c32bitSignedLongInteger>@ is usually the return value of function L2Bin(). 
 
-* *@Bin2U( <c32bitUnsignedLongInteger> ) -> nNumber@*
-Converts a four byte binary number (Valtype()=="C") to a numeric value (Valtype()=="N"). The parameter @<c32bitUnsignedLongInteger>@ is usually the return value of function U2Bin(). 
+
+
+* **@Bin2L( `<c32bitSignedLongInteger>` ) -> nNumber@**    
+Converts a four byte binary number (Valtype()=="C") to a numeric value (Valtype()=="N"). The parameter `<c32bitSignedLongInteger>` is usually the return value of function L2Bin(). 
+
+* **Bin2U( `<c32bitUnsignedLongInteger>` ) -> nNumber**
+Converts a four byte binary number (Valtype()=="C") to a numeric value (Valtype()=="N"). The parameter `<c32bitUnsignedLongInteger>` is usually the return value of function U2Bin(). 
 
 * *@Bin2W( <cUnsignedInt> ) -> nNumber@*
 Converts a two byte binary number (Valtype()=="C") to a numeric value (Valtype()=="N"). The parameter @<cUnsignedInt>@ is usually the return value of function W2Bin(). 
