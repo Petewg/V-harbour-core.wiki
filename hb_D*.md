@@ -1,0 +1,96 @@
+
+* **hb_Date(`[<nYear>, <nMonth>, <nDay>]`) -> dDate**    
+Harbour extension to the Date() function that returns a date value from the supplied day, month and year values. If any of them is invalid or missing, an empty date is returned. If none of them is supplied, the current date is returned.
+
+* **hb_DateTime(`[<nYear>, <nMonth>, <nDay>, <nHour>, <nMinute>, <nSecond>, <nFragment>]`) -> tTimeStamp**     
+Returns a timestamp value from the supplied day, month, year, hour, minute, second and second fragment values. If none of them is supplied, the current date and time is returned.
+
+* **hb_dbCreateTemp(`<cAlias>, <aStruct>, <cRDD>, <cCodePage>, <nConnection>`) -> lSuccess**        
+Generates and opens a new `.dbf` file with a temporary filename in exclusive mode, deletes it automatically when closed. All indexes created for this table, should ideally have the temporary flag on, so those get deleted too, when closed.
+
+* **hb_dbDetach(`[<nWorkArea>|<cAlias>], [<xCargo>]`) -> lSuccess**     
+detach workarea from current thread and move it to special hidden holder. Before detaching all relations (parent and child) to detached workarea are cleared.
+
+* **hb_dbDrop(`<cDbf>, [<cIndex>], [<cRDD>], [<nConnection>]`) -> lSuccess**      
+Deletes database files and/or indexes. To delete a `<cIndex>` only, `<cDbf>` must defined as empty string `""`, otherwise RTE occurs.
+
+* **hb_dbExists(`<cDbf>, [<cIndex>], [<cRDD>], [<nConnection>]`) -> lExist**     
+Checks if `<cDbf>` and/or `<cIndex.` exists. To check for a `<cIndex>` only, `<cDbf>` must defined as empty string `""`, otherwise RTE occurs.
+
+* **hb_dbGetFilter() -> bCode|NIL**      
+returns codeblock used as work area filter or NIL.
+
+* **hb_dbPack(`[<bBlock>, [<nEvery>]`) -> NIL**         
+packs (i.e. physically removes records marked for deletion) a `.dbf` opened in current work area. `<bBlock>` is a code Block to execute for every record or every `<nEvery>` records.
+
+* **hb_dbRename(`<cDbf>, [<cIndex>], <cNewName> [<cRDD>], [<nConnection>]`) -> lSuccess**      
+Renames a .dbf and/or index. To rename a `<cIndex>` only, `<cDbf>` must defined as empty string `""`, otherwise RTE occurs.
+
+* **hb_dbRequest(`[<cAlias>], [<lFreeArea>], [<@xCargo>], [<lWait>]`) -> lSuccess**      
+restores area from the holder and attach it to calling thread.
+
+* **hb_dbZap() -> NIL**    
+zaps (i.e physically removes all records) a `.dbf` opened in current work area.
+
+* **hb_Default(`<@xVar>, <xValue>`) -> NIL**      
+Sets the value of `<xVar>` to `<xValue>` **if either** `<xVar>` value is NIL or the types of both values doesn't match. `<xVar>` must passed by refernce!
+
+* **hb_DefaultValue(`<xValue>, <xDefaultValue>`) -> xReturn**      
+returns `<xDefaultValue>` if `<xValue>` is NIL or different type of `<xDefaultValue>`, otherwise returns `<xValue>`. It's similar to hb_Default() but **not** modifying the variable.
+
+* **hb_DirBase() -> cDirName**        
+returns the application's executable base directory (program statrtup directory).
+
+* **hb_DirBuild(`<cDir>`) -> lSuccess**      
+creates the (sub)directory hierarchy as defined by `<cDir>`. f.e.: hb_DirBuild("sub1/sub2/sub3") will create (if it doesn't exist) "sub3" below of "sub2" below of "sub1". if any of the upper-level directories (sub2 and/or sub1) doesn't exist, it will be created as well.
+
+* **hb_DirCreate(`<cDir>`) -> nSuccess**     
+attempts to create `<cDir>`. returns 0 on success, or a nFError code on failure.
+
+* **hb_DirDelete(`<cDir>`) -> nSuccess**         
+attempt to delete `<cDir>`. returns 0 on success, or a nFError code on failure.
+
+* **hb_Directory(`<cDirSpec>, [<cAttributes>]`) -> aDirectory**      
+Returns an array of files matching the `<cDirspec>` and `<cAttributes>` (if any) filters. The structure of array is identical to that of Directory() except of the `F_DATE` element, which is a timestamp value type (T) whereas in Directory() it is a date (D).
+
+* **hb_DirExists(`<cDir>`) -> lExists**          
+chcks if `<cDir>` exists. Note: it won't work with wildcards.
+
+* **hb_DirRemoveAll(`<cDir>`) -> lResult**     
+removes `<cDir>` directory. **BE CAREFUL!** This function removes recursively whole directories with it's body so 'hb_DirRemoveAll( hb_ps() )' can remove all files and directories from your disk.
+
+* **hb_DirScan(`<cPath>, [<cFileMask>], [<cAttr>]`) -> aFiles**        
+similar to 'hb_Directory()' (refer to it for more..) but scans recursively all subdirectories below `<cPath>`.
+
+* **hb_DirSepAdd(`<cDir>`) -> cDir**        
+returns `cDir` with a path separator added to the end of it. The inverse of hb_DirSepDel().
+
+* **hb_DirSepDel(`<cDir>`) -> cDir**        
+returns `cDir` with **no** path separator at the end of it (if any). The inverse of hb_DirSepAdd().
+
+* **hb_DirSepToOS(`<cFileName>`) -> cFileName**         
+replaces the path separators (if any) into `<cFileName>` with appropriate ones for the O/S used. e.g.: with `/` for *nix, `\` for Win.
+
+* **hb_DirTemp() -> tempDir**       
+returns the full name of temp dir including drive letter and a trailing path-separator (similar to hb_GetEnv("temp") which has no trailing pathseparator).
+
+* **hb_DirUnbuild(`<cDir>`) -> lSuccess**         
+(presumably the inverse of hb_DirBuild(), but accurate/detailed documentation still pending...)
+
+* **hb_DiskSpace(`[<cDrive>] [, <nType>]`) -> nDiskbytes** 
+returns space of current or `<cDrive>`. (supported types: HB_FS_AVAIL , HB_FS_FREE , HB_FS_USED , HB_FS_TOTAL. see fileio.ch)
+
+* **hb_DispBox(`<nTop>, <nLeft>, <nBottom>, <nRight>, [<cBoxChars>], [<cColor>]`) -> NIL**         
+displays a box at `<nTop>, <nLeft>, <nBottom>, <nRight>` drawn using `<cBoxChars>` or defaults box-chars and optionally colored with `<cColor>`.
+
+* **hb_DispOutAt(`<nRow>, <nCol>, <expression> [, <cColor>]`) -> NIL**     
+works like DispOutAt() but does not change cursor position.
+
+* **hb_DispOutAtBox(`<nRow>, <nCol>, <expression> [, <cColor>]`) -> NIL**        
+Same as hb_DispOutAt(), but draws with the attribute HB_GT_ATTR_BOX, so we can use it to draw graphical elements.
+
+* **hb_DtoC(`<dDate>|<tTimeStamp>` [, <cDateFormat>]`) -> cDate**      
+Harbour extension to the DtoC() function. It converts a date value `<dDate>` (or the date value of `<tTimeStamp>`) to a string. If no date format is supplied the `_SET_DATEFORMAT` format will be used.
+
+* **hb_DtoT(`<dDate> [, <cnTime>]`) -> tTimeStamp**     
+returns a `timestamp` from the date and time values. `<dDate>` is a date value and `<cnTime>` is the time part and could be a number (as from Seconds()) or a string (as from Time()), (see time string format).
