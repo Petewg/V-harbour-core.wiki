@@ -1,3 +1,4 @@
+[Back To Home](https://github.com/Petewg/harbour-core/wiki)   
 * **Date() -> dCurDate**        
 returns the current system date as reported by the system clock.
 
@@ -219,4 +220,5 @@ returns a calendar day number that specifies which day of the year `<dDate>` rep
 converts a date value to string. returned value is formatted in the current date format (default: `mm/dd/yy`).  A null date returns a string of spaces equal in length to the current date format.
 
 * **DToS( `<dDate>` ) -> cDate**         
-returns a character string in `YYYYMMDD` format. If `<dDate>` is empty returns an eight spaces long string.
+returns a character string in `YYYYMMDD` format. If `<dDate>` is empty returns an eight spaces long string.     
+[Back To Home](https://github.com/Petewg/harbour-core/wiki)   
