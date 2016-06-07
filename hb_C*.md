@@ -124,3 +124,5 @@ returns the current working disk drive as a single capital letter (e.g. `C` ) an
 
 * **hb_CWD(`[<cNewDir>]`) -> cCurrentDir**    
 returns the full current working directory (including the drive letter and a trailing path separator) and optionally changes it to `<cNewDir>`.
+
+[Back To Home](https://github.com/Petewg/harbour-core/wiki)   
