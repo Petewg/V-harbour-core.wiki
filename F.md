@@ -1,3 +1,4 @@
+[Back To Home](https://github.com/Petewg/harbour-core/wiki)   
 * **FClose(`<nHandle>`) -> lError** 
 returns true (.T.) or (.F.) if an error occured (e.g.: when an invalid handle used).
 `<nHandle>` is the file handle obtained previously from 'FOpen() or 'FCreate()'.
@@ -88,3 +89,5 @@ returns the number of bytes written and should be equal to `<nBytes>`. If it is 
 `<nHandle>` is the file handle obtained from 'FOpen()' or 'FCREATE()'.
 `<cBuffer>` is the character string to be written.
 `<nBytes>` are the number of bytes to be written beginning at the current file pointer position. If omitted, the entire content of `<cBuffer>` is written.
+
+[Back To Home](https://github.com/Petewg/harbour-core/wiki)   
