@@ -11,7 +11,8 @@ returns .T. if given `<cCPID>` exists, otherwise .F..
 * **hb_cdpInfo(`[<cCPID>]`) -> cInfo**  
 returns a short description about the current or the given `<cCPID>` code-page.
 
-* **hb_cdpIsCharIdx(`[<cCdpID>] [,<lNewMode>]`) -> lPrevMode - It returns .T. when given code-page uses custom character indexes instead of byte indexes. If `<cCdpID>` is not specified then current `HVM` code-page is used. Optional logical parameter `<lNewMode>` allows to enable/disable custom character indexes in code-pages which have such functionality, i.e. UTF8, BIG5, CP950.
+* **hb_cdpIsCharIdx(`[<cCdpID>] [,<lNewMode>]`) -> lPrevMode**      
+It returns .T. when given code-page uses custom character indexes instead of byte indexes. If `<cCdpID>` is not specified then current `HVM` code-page is used. Optional logical parameter `<lNewMode>` allows to enable/disable custom character indexes in code-pages which have such functionality, i.e. UTF8, BIG5, CP950.
 
 * **hb_cdpIsUTF8(`[<cCPID>]`) -> .T.|.F.**     
 returns .T. if the current or the given `<cCPID>` code page is UTF8 otherwise returns .F.
