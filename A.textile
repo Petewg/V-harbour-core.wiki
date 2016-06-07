@@ -69,7 +69,7 @@ Dynamically increase or decrease the size of @<aArray>@ to @<nLength>@ elements.
 Sorts an array entirely or partially. If the code block @<bSort>@ is omitted, the function expects @<aArray>@ to be a one dimensional array containing simple data types.
 
 * *@At( <cSearchFor>, <cIntoString> ) -> nPosition@*
-Returns a numeric value which is the position in @<cIntoString>@ where @<cSearchFor>@ is found. The value returned is zero when @<cSearchFor>@ is not found.
+Returns a numeric value which is the position in @<cIntoString>@ where @<cSearchFor>@ is found. The value returned is zero when @<cSearchFor>@ is not found. NOTE: Search is case sensitive!
 
 * *@ATail(<aArray>) -> xValue@*
 Returns the value stored in the last element of @<aArray>@.    
