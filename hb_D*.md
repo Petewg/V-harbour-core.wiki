@@ -1,4 +1,4 @@
-
+[Back To Home](https://github.com/Petewg/harbour-core/wiki)              
 * **hb_Date(`[<nYear>, <nMonth>, <nDay>]`) -> dDate**    
 Harbour extension to the Date() function that returns a date value from the supplied day, month and year values. If any of them is invalid or missing, an empty date is returned. If none of them is supplied, the current date is returned.
 
