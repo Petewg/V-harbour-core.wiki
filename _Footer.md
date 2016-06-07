@@ -1,1 +1,1 @@
-'Harbour function dictionary' created by Pete D.
+'Harbour function dictionary' created by Pete D. - Jun 2016
