@@ -3,13 +3,14 @@
 Flushes the buffers and causes all buffered data to be written to an opened file.
 
 * **hb_FCopy(`<cSourceFile>, <cDestinationFile>`) -> nSuccess**         
-returns 0 on success, nFError on failure.
+Low level file copy. returns 0 on success, nFError on failure.
 
 * **hb_FCreate(`<cFile>, <nCreateFlags>, <nOpenFlags>`) -> nHandle**        
-attempts to create `cFile`. retunrs handle to created file on success or nF_Error on failure.
+attempts to create `cFile`. returns handle to created file on success or nFError on failure.
+File opening flags can be defined with `<nOpenFlags>`.
 
 * **hb_FEof(`<nHandle>`) -> lEof**            
-returns .T. if the end of file (EOF) has been reached, otherwise .F.
+returns .T. if the end of file `(EOF)` has been reached, otherwise .F.
 
 * **hb_FGetAttr(`<cFileName>, @<nAttr>`) -> lSuccess**      
 retrieves attributes of a file.
@@ -36,33 +37,63 @@ Checks if `cFileName` exists. Wildcards NOT supported. DOES recognize hidden and
 (further documentation is pending..)
 
 * **hb_FLock(`<nHandle>, <nOffset>, <nBytes> [, <nType ]`) -> lSuccess**         
-Locks part or all of any file.
+Locks part or all of a file with `<nHandle>` handler.
 
 * **hb_FNameDir(`<cFileName>`) -> cDir**        
+returns full-path-name of `<cFileName>`including drive letter and trailing path-separator.
 
 * **hb_FNameExists(`<cFileName>`) -> lExists**          
+checks if a file with name `<cFileName>` exists.
 
 * **hb_FNameExt(`<cFileName>`) -> cExt**     
+returns the extension of `<cFileName>`, if any, including a leading dot separator. e.g. `.txt`        
+If no extension exists an empty string returned.
 
 * **hb_FNameExtSet(`<cFileName>, <cExt>`) -> cFileName**        
+sets the extension `<cExt>` of `<cFileName>` replacing the old one (if any).
 
 * **hb_FNameExtSetDef(`<cFileName>, <cDefExt>`) -> cFileName**           
+sets the extension `<cDefExt>` of `<cFileName>` only when it has no extension. doesn't replace an existent extension.
 
 * **hb_FNameMerge(`<cPath>, <cFileName>, <cFileExtension>`) -> cMergedName**         
+merges `<cPath>, <cFileName>, <cFileExtension>` and returns produced name.
 
 * **hb_FNameName(`<cFileName>`) -> cName**           
+returns bare name of `<cFileName>`, that is, without path and extension.
 
 * **hb_FNameNameExt(`<cFileName>`) -> cNameExt**          
+returns the full name of `<cFileName>`, that is, the file name with extension (if any) but without path.
 
-* **hb_FNameSplit(`<cFile>, [@cFullDirWithDrive], [@cName], [@cExt], [@cDriveLetter]`) -> NIL**           
+* **hb_FNameSplit(`<cFileName>`, [@cFullDirWithDrive], [@cName], [@cExt], [@cDriveLetter]`) -> NIL**   
+splits out the `<cFileName>` and fills corresponding variables, being passed by reference, with each separate component.
 
-* **hb_ForNext(`nStart, nEnd|bEnd, bCode [, nStep ]`) -> NIL**        
-a C-like `for()` function.  `bCode` receives the `nIndex` of the For...Next loop as a parameter. e.g.: { |nIndex| ...code... }
+* **hb_ForNext(`[<nStart>], <nEnd>|<bEnd>, <bCode> [, nStep ]`) -> NIL|nEnd**        
+It's similar to `for()` function in C language. Executes (evaluates) iteratively `<bCode>` code-block until iteration counter reach `<nEnd>`, starting from `<nStart>`. `<bCode>` receives the `nCounter` of the For...Next loop as a parameter. If, instead of `nEnd`, `bEnd` code-block passed as 2nd parameter, it is evaluated first and the value returned by evaluation is used as `<nEnd>`. This means that `bEnd` should return numeric value, otherwise the function will exit immediately, without neither warning or error. When needed, the value returned by hb_ForNext() can be examined to identify the result of `bEnd`.             
+NOTES:        
+(1) when 2nd parameter is not code-block hb_ForNext() returns NIL.       
+(2) If `<nStart>` is NIL or non-numeric, defaults to 0 (zero).         
+Example usage:        
+`? hb_ForNext( 1, { || Iif( .T., 15, 0 ) }, { | i | Qout( i^i ) }, 2 )`       
+`? hb_ForNext( 1, 10, { | i | Qout( Sqrt( i ) ) }, 1 )`
 
-hb_FReadLen( <nFHandle>, <nBytesToRead> ) -> cBytesRead - returns a string whith lenght equal or less than <nBytesToRead> or null string if invalid params have been passed.
-hb_FSetAttr( <cFileName>, <nAttr> ) -> <lSuccess>
-hb_FSetDateTime( <cFileName>, [<dDate>], [<cTime HH;MM;SS>] ) -> <lSuccess> - apply a new date/time to <cFileName>. If invalid date passed, the current system date/time will be used/set
-hb_FSize( <cFileName> ) -> nBytes -  returns the size of <cFileName> in bytes.
-hb_FTempCreate( [<cTempDir>], [<cPrefix>], [<nFileAttr>], [@<cFileName>] ) -> nFileHandle - Creates and opens a temporary file. The file name of the newly created file is unique with a default ".tmp" extension. To obtain the file name of the temporary file, parameter <cFileName> must be passed by reference and it can be used to remove the temporary file from disk when it is no longer needed.
-hb_FTempCreateEx( [@<cFileName>], [<cTempDir>], [<cPrefix>], [<cExtension>], [<nFileAttr>] ) -> nFileHandle - similar to 'hb_FTempCreate()'. Main differences are: added the <cExtension> parameter, so no default ".tmp" extension, and convenient alteration of position of arguments. NOTE: extension separator (i.e.: ".") is not added by default, so it must be included in the beginning of <cExtension> when passed, e.g.: ".temp", otherwise it will be concatenated with filename.
-hb_FUnlock( <nHandle>, <nOffset>, <nBytes> ) -> <lSuccess>  (Unlocks part or all of any file)
+* **hb_FReadLen(`<nFHandle>, <nBytesToRead>`) -> cBytesRead**          
+returns a string with length equal or less than <nBytesToRead> or null string if invalid params have been passed.
+
+* **hb_FSetAttr(`<cFileName>, <nAttr>`) -> lSuccess**     
+sets `<nAttr>` to `<cFileName>`.
+
+* **hb_FSetDateTime(`<cFileName>, [<dDate>], [<cTime HH;MM;SS>]`) -> lSuccess**     
+apply a new date/time to `<cFileName>`. If invalid date passed, the current system date/time will be used/set.
+
+* **hb_FSize(`<cFileName>`) -> nBytes**       
+returns the size of `<cFileName>` in bytes.
+
+* **hb_FTempCreate(`[<cTempDir>], [<cPrefix>], [<nFileAttr>], [@<cFileName>]`) -> nFileHandle**       
+Creates and opens a temporary file. The file name of the newly created file is unique with a default `.tmp` extension. To obtain the file name of the temporary file, parameter `<cFileName>` must be passed by reference and it can be used to remove the temporary file from disk when it is no longer needed.
+
+* **hb_FTempCreateEx(`[@<cFileName>], [<cTempDir>], [<cPrefix>], [<cExtension>], [<nFileAttr>]`) -> nFileHandle**    
+similar to 'hb_FTempCreate()'. Main differences are: added the `<cExtension>` parameter, so no default `.tmp` extension, and convenient alteration of position of arguments. NOTE: extension separator (i.e.: `.` (dot)) is not added by default, so it must be included in the beginning of `<cExtension>` when passed, e.g.: `".temp"`, otherwise it will be concatenated with filename.
+
+* **hb_FUnlock(`<nHandle>, <nOffset>, <nBytes>`) -> lSuccess**     
+Unlocks part or all of a file with `<nHandle>` handler.
+
