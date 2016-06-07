@@ -77,7 +77,7 @@ Example usage:
 `? hb_ForNext( 1, 10, { | i | Qout( Sqrt( i ) ) }, 1 )`
 
 * **hb_FReadLen(`<nFHandle>, <nBytesToRead>`) -> cBytesRead**          
-returns a string with length equal or less than <nBytesToRead> or null string if invalid params have been passed.
+returns a string with length equal or less than `<nBytesToRead>` or null string if invalid parameters have been passed.
 
 * **hb_FSetAttr(`<cFileName>, <nAttr>`) -> lSuccess**     
 sets `<nAttr>` to `<cFileName>`.
