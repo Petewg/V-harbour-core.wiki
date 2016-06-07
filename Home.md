@@ -1,5 +1,5 @@
 ![](https://harbour.github.io/art/harbour-button.png)             
-**Harbour documentation - Functions indexed alphabetically**               
+**Harbour documentation (sort of..) - Functions indexed alphabetically**               
 
 [**`A functions`**](https://github.com/Petewg/harbour-core/wiki/A) [**`B functions`**](https://github.com/Petewg/harbour-core/wiki/B) [**`C functions`**](https://github.com/Petewg/harbour-core/wiki/C) [**`D functions`**](https://github.com/Petewg/harbour-core/wiki/D)          
  
