@@ -1,6 +1,6 @@
 [Back To Home](https://github.com/Petewg/harbour-core/wiki)   
 
-Note: For detailed documentation about Harbour hashes please visit Juan Gamero's site: https://github.com/zgamero/sandbox/wiki/2.7-Hashes)     
+Note: For detailed documentation about Harbour hashes please visit Juan Gamero's site at https://github.com/zgamero/sandbox/wiki/2.7-Hashes     
 
 * **hb_HAllocate( `<hHash>, <nItems>`)**      
 Pre-allocates space for <nElements> hash items. Useful when you are going to add a set of new items because you will save the time spent in grabbing each new element.
