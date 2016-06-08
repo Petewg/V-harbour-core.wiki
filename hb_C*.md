@@ -82,8 +82,14 @@ returns the full command line, i.e.: all command line arguments (parameters).
 
 * **hb_comOutputState(`nPort`) -> nState**           
 
-* **hb_compileFromBuff(`<cHrbCode>, [<cSwitches>]`) -> cPrecompiledBuffer**       
-compiles `<cHrbCode>` into precompiled harbour binary and returns it, to be used by 'hb_hbr*()' functions.
+* **hb_compile(` "harbour", <cFileName>, [<cSwitches>...] `) -> nRetCode**     
+compiles the file `cFileName` with compiler switches passed. The result of compilation is a `.c` file.
+
+* **hb_compileBuf(` "harbour", <cFileName>, [<cSwitches>...] `) -> cP-Code**       
+compiles `<cFileName>` into pre-compiled harbour binary (p-code) and returns it, to be used by 'hb_hbr*()' functions and can be saved as `.hrb` file.
+
+* **hb_compileFromBuff(` <cPrg>, "harbour", [<cSwitches>...]`) -> cP-Code**       
+compiles `<cHrbCode>` into pre-compiled harbour binary (p-code) and returns it, to be used by 'hb_hbr*()' functions and be can saved as `.hrb` file.
 
 * **hb_Compiler() -> cCCompiler**        
 returns the `C` compiler used to create Harbour executable binaries.
