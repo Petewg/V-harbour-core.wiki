@@ -92,7 +92,7 @@ compiles `<cFileName>` into pre-compiled harbour binary (p-code) and returns it,
 compiles `<cHrbCode>` into pre-compiled harbour binary (p-code) and returns it, to be used by 'hb_hbr*()' functions and be can saved as `.hrb` file. Parameter <cHrbCode> must be a string buffer of plain harbour code.
 
 * **hb_Compiler() -> cCCompiler**        
-returns the `C` compiler used to create Harbour executable binaries.
+returns the `C` compiler, f.e. `MinGW GNU C 5.3 (32-bit)`, used to build Harbour executable binaries.
 
 * **hb_comRecv(`nPort, @cBuffer, [nLen = Len(cBuffer)], [nTimeout = 0]`) -> nBytesRecv**        
 
