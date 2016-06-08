@@ -1,4 +1,4 @@
-
+[Back to Home](https://github.com/Petewg/harbour-core/wiki)    
 
 * **hb_jsonDecode(`<cJSON>, <@xValue>` ) -> nLengthDecoded**     
 decodes the `<cJSON>` encoded string into the `<xValue>` variable, passed by reference. Returns the number of processed symbols. 
