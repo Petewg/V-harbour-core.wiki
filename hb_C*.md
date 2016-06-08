@@ -88,8 +88,8 @@ compiles the file `cFileName` with compiler switches passed. The result of compi
 * **hb_compileBuf(` "harbour", <cFileName>, [<cSwitches>...] `) -> cP-Code**       
 compiles `<cFileName>` into pre-compiled harbour binary (p-code) and returns it, to be used by 'hb_hbr*()' functions and can be saved as `.hrb` file.
 
-* **hb_compileFromBuff(` <cPrg>, "harbour", [<cSwitches>...]`) -> cP-Code**       
-compiles `<cHrbCode>` into pre-compiled harbour binary (p-code) and returns it, to be used by 'hb_hbr*()' functions and be can saved as `.hrb` file.
+* **hb_compileFromBuff(` <cHrbCode>, "harbour", [<cSwitches>...]`) -> cP-Code**       
+compiles `<cHrbCode>` into pre-compiled harbour binary (p-code) and returns it, to be used by 'hb_hbr*()' functions and be can saved as `.hrb` file. Parameter <cHrbCode> must be a string buffer of plain harbour code.
 
 * **hb_Compiler() -> cCCompiler**        
 returns the `C` compiler used to create Harbour executable binaries.
