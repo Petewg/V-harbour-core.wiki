@@ -1,0 +1,46 @@
+[Back to Home](https://github.com/Petewg/harbour-core/wiki)    
+* **hb_NtoS(` <nNumber> `) -> cSstring**      
+onverts any numeric value to a string, trimming all the surplus spaces, equivalent to 'LTrim(Str( nNumber ))'.
+
+* **hb_NtoT(` <nValue> `) -> tTimeStamp**      
+converts a numeric value `nValue` to a timestamp.
+
+* **hb_NumToHex(` <nNumber> [, <nHexDigits> ] `) -> cHexNumber**      
+converts a decimal number into a hexadecimal number. You can specify the length of the resulting hexadecimal number with `<nHexDigits>`.
+
+-------
+* **hb_OsPathListSeparator() -> PathListSeparator**      
+returns the character used as separator in a list of paths. It is semicolon `;` on windows, colon `:` on \*nixes.
+
+* **hb_OsPathSeparator() -> OSpathSepator**     
+returns the character used as path separator; usually backslash `\` on Windows, slash `/` on  \*nixes. Deprecated! Use `hb_ps()` instead.
+
+-----
+* **HB_PIsByRef( `<nParam>` ) -> lIsByRef**         
+returns .T. if the `nParam` is passed by reference.
+
+* **hb_PRead( `<nPipeHandle>, <@cBuffer>, [<nBytes>], [<nTimeOut>]` ) -> nBytesRead**        
+It can be used for unblocking read from pipes, i.e. using handles returned by `hb_processOpen()` function. `<nPipeHandle>` is pipe read handle, `<cBuffer>` is string variable passed by reference with read buffer, `<nBytes>` is maximum number of bytes which can be read, `<nTimeOut>` is timeout in milliseconds to wait for data to read;      
+this function returns when at least one byte can be read. Returned `<nBytesRead>` is number of bytes read from the pipe. On error return `-1`.
+
+* **hb_processClose( `<hProcess> , [lGentle]` ) -> lSuccess**        
+closes an opened process.
+
+* **hb_processOpen( `<cCommand>, [ @<cStdIn> ], [ @<cStdOut> ], [ @<cStdErr> ], [ <lDetach> ], [@PID]` ) -> hProcess**     
+
+hb_ProcessRun( `<cCommand>, [ <cStdIn> ], [ @<cStdOut> ], [ @<cStdErr> ], [ <lDetach> ]` ) -> nResult**        
+
+* **hb_processValue( `<hProcess> , [lWait]` ) -> nStatus**      
+
+* **hb_ProgName() -> cExeName**       
+returns the executable program name.
+
+* **hb_ps() -> OSpathSepator**     
+returns the character used as path separator; usually backslash `\` on Windows, slash `/` on  \*nixes.
+
+* **hb_PValue( `<nParam> [, <uNewValue> ]` ) -> uValue**       
+returns the value passed in the `<nParam>` parameter and optionally assigns a new value to it. It returns the *current* (not the original passed) parameter value.
+
+* **hb_PWrite( `<nPipeHandle>, <cBuffer>, [<nBytes>], [<nTimeOut>]` ) -> nBytesWritten**     
+
+[Back to Home](https://github.com/Petewg/harbour-core/wiki)    
