@@ -28,7 +28,7 @@ closes an opened process.
 
 * **hb_processOpen( `<cCommand>, [ @<cStdIn> ], [ @<cStdOut> ], [ @<cStdErr> ], [ <lDetach> ], [@PID]` ) -> hProcess**     
 
-hb_ProcessRun( `<cCommand>, [ <cStdIn> ], [ @<cStdOut> ], [ @<cStdErr> ], [ <lDetach> ]` ) -> nResult**        
+* **hb_ProcessRun( `<cCommand>, [ <cStdIn> ], [ @<cStdOut> ], [ @<cStdErr> ], [ <lDetach> ]` ) -> nResult**        
 
 * **hb_processValue( `<hProcess> , [lWait]` ) -> nStatus**      
 
