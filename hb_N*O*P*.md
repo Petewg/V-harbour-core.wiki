@@ -1,6 +1,6 @@
 [Back to Home](https://github.com/Petewg/harbour-core/wiki)    
 * **hb_NtoS(` <nNumber> `) -> cSstring**      
-onverts any numeric value to a string, trimming all the surplus spaces, equivalent to 'LTrim(Str( nNumber ))'.
+converts any numeric value to a string, trimming all the surplus spaces, equivalent to 'LTrim(Str( nNumber ))'.
 
 * **hb_NtoT(` <nValue> `) -> tTimeStamp**      
 converts a numeric value `nValue` to a timestamp.
