@@ -1,4 +1,4 @@
-
+[Back To Home](https://github.com/Petewg/harbour-core/wiki)     
 * **hb_idleAdd(`<bAction>`) -> nHandle**     
 adds a new background task and return its handle. `<bAction>` is the code-block being executed during each idle state.
 
@@ -12,7 +12,7 @@ it's called from user code to reset idle state.
 * **hb_idleSleep(`<nMillisecs>`) -> NIL**       
 put program execution in idle state for given `<nMillisecs>` period, expressed in milliseconds.
 
-* **hb_idleState() -> NIL**
+* **hb_idleState() -> NIL**          
 signal that the user code is in idle state which practically means, evaluates a single background task and calls the garbage collector.
 
 * **hb_IsArray(`<xExp>`) -> lResult**     
@@ -34,7 +34,7 @@ determines if `<xExp>` evaluates to a timestamp (type T) or a date (type D) valu
 determines if `<xExp>` can be evaluated with the Eval() function (f.e. returns .T. for code-blocks and symbols) (types B and S).
 
 * **hb_IsFunction(`<cFunctionName>`) -> lResult**    
-returns .T. if the symbol `<cFunctionName>` has a function/procedure pointer. can be used, f.e., to check if a given `<cFunctionName>` function has been linked within executable.
+returns .T. if the symbol `<cFunctionName>` has a function/procedure pointer; can be used, f.e., to check if a given `<cFunctionName>` function has been linked within executable.
 
 * **hb_IsHash(`<xExp>`) -> lResult**          
 determines if `<xExp>` evaluates to a hash value (type H).
@@ -64,7 +64,7 @@ determines if `<xExp>` evaluates to an object value (type O).
 determines if `<xExp>` evaluates to pointer value (type P).
 
 * **hb_IsPrinter(`[<cPrinter>]`) -> lExists**     
-returns .T. if `<cPrinter>` can be used for printing operations. If no `<cPrinter> passed, `LPT1` is assumed (default).
+returns .T. if `<cPrinter>` can be used for printing operations. If no `<cPrinter>` passed, `LPT1` is assumed (default).
 
 * **hb_IsProcess(`<cExeFile>`) -> lBoolean**   
 returns .T. if `cExeFile` is running.
@@ -78,3 +78,4 @@ determines if `<xExp>` evaluates to a symbol value (type S).
 * **hb_IsTimestamp(`<xExp>`) -> lResult**          
 determines if `<xExp>` evaluates to a timestamp (type T).
 
+[Back To Home](https://github.com/Petewg/harbour-core/wiki)    
