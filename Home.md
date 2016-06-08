@@ -10,6 +10,8 @@
 
 [**`hb_D* functions`**](https://github.com/Petewg/harbour-core/wiki/hb_D*) [**`hb_E* functions`**](https://github.com/Petewg/harbour-core/wiki/hb_E*) [**`hb_F* functions`**](https://github.com/Petewg/harbour-core/wiki/hb_F*) 
 
+[**`hb_G* functions`**](https://github.com/Petewg/harbour-core/wiki/hb_G*) 
+
 [`I functions`](https://github.com/Petewg/harbour-core/wiki/I) [`J functions`](https://github.com/Petewg/harbour-core/wiki/J) [`K functions`](https://github.com/Petewg/harbour-core/wiki/K) [`L functions`](https://github.com/Petewg/harbour-core/wiki/L)            
 
 [`M functions`](https://github.com/Petewg/harbour-core/wiki/M) [`N functions`](https://github.com/Petewg/harbour-core/wiki/N) [`O functions`](https://github.com/Petewg/harbour-core/wiki/O) [`P functions`](https://github.com/Petewg/harbour-core/wiki/P)          
