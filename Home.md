@@ -1,7 +1,7 @@
 ![](https://harbour.github.io/art/harbour-button.png)             
-**Harbour dictionary (functions documentation)**             
+**Harbour dictionary**             
 
-**Functions indexed alphabetically**               
+**Functions indexed alphabetically (along with a short syntax description)**               
 [**`A functions`**](https://github.com/Petewg/harbour-core/wiki/A) [**`B functions`**](https://github.com/Petewg/harbour-core/wiki/B) [**`C functions`**](https://github.com/Petewg/harbour-core/wiki/C) [**`D functions`**](https://github.com/Petewg/harbour-core/wiki/D)          
  
 [**`E functions`**](https://github.com/Petewg/harbour-core/wiki/E) [**`F functions`**](https://github.com/Petewg/harbour-core/wiki/F) [**`G functions`**](https://github.com/Petewg/harbour-core/wiki/G) [**`H functions`**](https://github.com/Petewg/harbour-core/wiki/H)             
