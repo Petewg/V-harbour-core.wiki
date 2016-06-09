@@ -3,7 +3,7 @@
 Harbour extension to the Date() function that returns a date value from the supplied day, month and year values. If any of them is invalid or missing, an empty date is returned. If none of them is supplied, the current date is returned.
 
 * **hb_DateTime(`[<nYear>, <nMonth>, <nDay>, <nHour>, <nMinute>, <nSecond>, <nFragment>]`) -> tTimeStamp**     
-Returns a timestamp value from the supplied day, month, year, hour, minute, second and second fragment values. If none of them is supplied, the current date and time is returned.
+Returns a timestamp value from the supplied day, month, year, hour, minute, second and second-fragment values. If none of them is supplied, the current date and time is returned.
 
 * **hb_dbCreateTemp(`<cAlias>, <aStruct>, <cRDD>, <cCodePage>, <nConnection>`) -> lSuccess**        
 Generates and opens a new `.dbf` file with a temporary filename in exclusive mode, deletes it automatically when closed. All indexes created for this table, should ideally have the temporary flag on, so those get deleted too, when closed.
@@ -30,7 +30,7 @@ Renames a .dbf and/or index. To rename a `<cIndex>` only, `<cDbf>` must defined 
 restores area from the holder and attach it to calling thread.
 
 * **hb_dbZap() -> NIL**    
-zaps (i.e physically removes all records) a `.dbf` opened in current work area.
+zaps (i.e physically removes all records of) a `.dbf` file opened in current work area.
 
 * **hb_Default(`<@xVar>, <xValue>`) -> NIL**      
 Sets the value of `<xVar>` to `<xValue>` **if either** `<xVar>` value is NIL or the types of both values doesn't match. `<xVar>` must passed by refernce!
@@ -57,10 +57,10 @@ Returns an array of files matching the `<cDirspec>` and `<cAttributes>` (if any)
 chcks if `<cDir>` exists. Note: it won't work with wildcards.
 
 * **hb_DirRemoveAll(`<cDir>`) -> lResult**     
-removes `<cDir>` directory. **BE CAREFUL!** This function removes recursively whole directories with it's body so 'hb_DirRemoveAll( hb_ps() )' can remove all files and directories from your disk.
+removes `<cDir>` directory. **BE CAREFUL!** This function removes recursively whole directories with it's body so `hb_DirRemoveAll( hb_ps() )` can remove all files and directories from your disk.
 
 * **hb_DirScan(`<cPath>, [<cFileMask>], [<cAttr>]`) -> aFiles**        
-similar to 'hb_Directory()' (refer to it for more..) but scans recursively all subdirectories below `<cPath>`.
+similar to 'hb_Directory()' (refer to it for more..) with the difference that it scans not only `<cPath>` but also all subdirectories below `<cPath>` (recursively).
 
 * **hb_DirSepAdd(`<cDir>`) -> cDir**        
 returns `cDir` with a path separator added to the end of it. The inverse of hb_DirSepDel().
@@ -77,8 +77,8 @@ returns the full name of temp dir including drive letter and a trailing path-sep
 * **hb_DirUnbuild(`<cDir>`) -> lSuccess**         
 (presumably the inverse of hb_DirBuild(), but accurate/detailed documentation still pending...)
 
-* **hb_DiskSpace(`[<cDrive>] [, <nType>]`) -> nDiskbytes** 
-returns space of current or `<cDrive>`. (supported types: HB_FS_AVAIL , HB_FS_FREE , HB_FS_USED , HB_FS_TOTAL. see fileio.ch)
+* **hb_DiskSpace(`[<cDrive>] [, <nType>]`) -> nDiskbytes**       
+returns (miscellaneous types) space of current or `<cDrive>`. (supported types: `HB_FS_AVAIL` → available space, `HB_FS_FREE` → free space, `HB_FS_USED` → used space, `HB_FS_TOTAL` → total space. (See *fileio.ch*).
 
 * **hb_DispBox(`<nTop>, <nLeft>, <nBottom>, <nRight>, [<cBoxChars>], [<cColor>]`) -> NIL**         
 displays a box at `<nTop>, <nLeft>, <nBottom>, <nRight>` drawn using `<cBoxChars>` or defaults box-chars and optionally colored with `<cColor>`.
