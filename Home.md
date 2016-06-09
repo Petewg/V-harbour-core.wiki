@@ -1,5 +1,4 @@
-![](https://harbour.github.io/art/harbour-button.png)             
-**Harbour dictionary**             
+# ![](https://harbour.github.io/art/harbour-button.png) Harbour dictionary
 
 **Functions indexed alphabetically (along with a short syntax description)**               
 
