@@ -28,7 +28,7 @@ returns the number of command line arguments passed to the application, this als
 Check if an internal switch has been set.
 
 * **hb_argShift(`[<lShift>]`) -> NIL**      
-updates 'hb_ARG*()' parameter list removing the 1-st one and replacing it by others. If `<lProgName>` is .T. then first non internal parameter is moved to hb_argv(0) (i.e. hb_progname()) and all next are shifted.
+updates 'hb_ARG*()' parameter list removing the 1-st one and replacing it by others. If `<lShift>` is .T. then first non internal parameter is moved to hb_argv(0) (i.e. hb_progname()) and all next are shifted.
 
 * **hb_argString(`<cArg>`) -> cValue**      
 returns the value of an internal switch.
