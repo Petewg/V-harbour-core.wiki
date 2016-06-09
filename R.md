@@ -19,7 +19,7 @@ set the RDD to use. (there exist also, DBSetDriver(`[<cNewDefaultRDD>]`) )
 * **ReadVar() -> cVarName**         
 
 * **RecCount() -> nRecords**       
-(It is translated into Lastrec(). So, use LastRec() )
+(It is internally translated into Lastrec(). So, prefer to use LastRec() instead).
 
 * **RecNo() -> nRecord**      
 returns the record number of the current record in a work area. If no database is open in the work area, returns zero.
