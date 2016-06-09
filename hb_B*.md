@@ -50,13 +50,13 @@ decrypts `cCipher`, using the key `cBfKey`, prepared with hb_blowfishKey(), usin
 
 * **hb_blowfishEncrypt(`<cBfKey>, <cText> [, <lRaw>]`) -> cCipher or NIL**         
 encrypts `cText`, using the key `cBfKey`, prepared with hb_blowfishKey(). The optional `lRaw` parameter, if set to TRUE (it is FALSE by default), disables ANSI X.923 padding but encode passed string in 8bytes blocks. If last block in string is smaller then it's padded to 8 bytes using Chr(0) and information about original string size is not attached to encrypted data. During decoding only strings which are well padded (N*8 bytes) are accepted and `<lRaw> := .T.` disables restoring original string size encoded in encrypted string using ANSI X.923 standard, so the size of decrypted string is the same as original one.         
-NOTE: the size of encrypted data is padded to 64bit (8 bytes) so it's bigger then original one. 
+NOTE: the size of encrypted data is padded to 64bit (8 bytes) so it's bigger than original one. 
 
 *  **hb_blowfishEncrypt_CFB(`<cBfKey>, <cText> [, <cInitSeed> ]`) -> cCipher or NIL**      
 return string encrypted using `CFB` (cipher feedback) mode or `NIL` on error (e.g. wrong parameters).
 
-* **hb_blowfishKey(`<cPasswd>`) -> cBfKey**
-gnerates a key `cBfKey` from the passed password `<cPasswd>` for use in the encryption/decryption functions.
+* **hb_blowfishKey(`<cPasswd>`) -> cBfKey**         
+generates a key `cBfKey` from the passed password `<cPasswd>` for use in the encryption/decryption functions.
 
 * **hb_BPadC(`<exp>, <nLength>, [<cFillChar>]`) -> cPaddedString**   
 same as 'PadC()', but binary (byte) oriented.
