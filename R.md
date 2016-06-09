@@ -8,7 +8,7 @@ returns RDD name in use, RTE if no database is in use.
 * **RDDSetDefault(`[<cNewDefaultRDD>]`)-> cPreviousDefaultRDD** 
 set the RDD to use. (there exist also, DBSetDriver(`[<cNewDefaultRDD>]`) )
 
-** ReadExit(`<lToggle>`) -> lCurrentState**       
+**ReadExit(`<lToggle>`) -> lCurrentState**       
 
 * **ReadInsert(`<lToggle>`) ->lCurrentMode**       
 
