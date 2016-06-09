@@ -1,3 +1,4 @@
-**coming soon...**
-(for quite relative values of "soon").        
+**coming soon...**   
+ (as soon as a J* function will appear, that is)
+
 [Back To Home](https://github.com/Petewg/harbour-core/wiki)              
