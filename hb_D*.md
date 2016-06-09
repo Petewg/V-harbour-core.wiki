@@ -78,7 +78,8 @@ returns the full name of temp dir including drive letter and a trailing path-sep
 (presumably the inverse of hb_DirBuild(), but accurate/detailed documentation still pending...)
 
 * **hb_DiskSpace(`[<cDrive>] [, <nType>]`) -> nDiskbytes**       
-returns (miscellaneous types) space of current or `<cDrive>`. (supported types: `HB_FS_AVAIL` → available space, `HB_FS_FREE` → free space, `HB_FS_USED` → used space, `HB_FS_TOTAL` → total space. (See *fileio.ch*).
+returns the free space (in bytes) of `current` or `<cDrive>` or the type of space specified by `<nType>`. Supported types: `HB_FS_AVAIL` → available space, `HB_FS_FREE` → free space, `HB_FS_USED` → used space, `HB_FS_TOTAL` → total space.      
+(See *fileio.ch* header file).
 
 * **hb_DispBox(`<nTop>, <nLeft>, <nBottom>, <nRight>, [<cBoxChars>], [<cColor>]`) -> NIL**         
 displays a box at `<nTop>, <nLeft>, <nBottom>, <nRight>` drawn using `<cBoxChars>` or defaults box-chars and optionally colored with `<cColor>`.
