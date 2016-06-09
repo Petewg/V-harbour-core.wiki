@@ -3,7 +3,7 @@
 return the error message associated with an error code using the current language selected. `<nErrorCode>` is one of the generic error codes (EG_...) defined in error.ch
 
 * **hb_langMessage(` <nMsg>[, <cLangID>] `) -> cMessage**     
-rReturns international strings messages and errors
+returns the (international) text associated with the code `<nMsg>`. Parameter `<cLangID>` is an optional language module ID; if not specified the currently selected language module is used. It is similar to `NationMsg()` but gives access to the  whole list of language messages: Day and month names, generic error messages, internal errors, and others...
 
 * **hb_langName(` [<cLangID>] `) -> cLangName**       
 returns the name of the language module in use or specified.
