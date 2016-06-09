@@ -6,7 +6,7 @@ returns the larger numeric, date, datetime or logic value. On logic value larger
 
 * **MaxRow() -> nRow**       
 
-* **MCol() -> nMouseColumn** 
+* **MCol() -> nMouseColumn**      
 returns the mouse cursor's screen column position.
 
 * **MDY( `[<dDate>]` ) -> cDateString***   
