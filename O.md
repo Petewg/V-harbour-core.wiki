@@ -1,0 +1,41 @@
+[Back to Home](https://github.com/Petewg/harbour-core/wiki)    
+* **OrdCondSet( `[<cForCondition>], [<bForCondition>], [<lAllRecords>], [<bWhileCondition>], [<bEval>], [<nInterval>], [<nStart>], [<nNext>], [<nRecord>], [<lRest>], [<lDescend>], [<reserved>], [<lAdditive>], [<lCurrent>], [<lCustom>], [<lNoOptimize>], [<cWhileCondition>], [<lTemporary>], [<lUseFilter>], [<lExclusive>]`) -> lSucces**     
+set the condition and scope for an order and returns true on success, false on error. 
+
+* **OrdCreate( `<cIndexFile>, [<cIndexName>], <cIndexExpr>, <bIndexExpr>, [<lUnique>]` ) -> NIL**     
+creates an index for the database open in the current work area.
+
+* **OrdKey( `[<nOrder>|<cIndexName>][,<cIndexFile>]` ) -> cIndexKey**     
+returns the key expression of an order.
+
+* **OrdListAdd(`<cOrderBagName>,[<cOrderName>]`) -> NIL**       
+opens an index file in a used work area and adds all contained indexes to the list of open indexes. Does not affect the controlling index, unless it is the first opening index file in the work area.
+
+* **OrdListClear() -> NIL**      
+closes all indexes opened in a work area.
+
+* **OrdName( `[<nOrder>] [,<cIndexFile>]` ) -> cIndexName**       
+returns the name of the specified order in the current order list or the specified order bag if opened in the current order list.
+
+* **OrdNumber( `[<cOrderName>] [, <cOrderBagName>]` ) -> nOrder**      
+returns an integer that represents the position of the specified order in the order list.
+
+* **OrdSetFocus(`[<cOrderName>|<nOrder>] [,<cOrderBagName>]`)-> cPrevOrderNameInFocus**      
+selects an index opened in a work area as the `controlling` index. 
+
+* **OrdSetRelation(`<nArea>|<cAlias>, <bKey>, [<cKey>]`) -> NIL**       
+creates a relation between the current work area (parent) and a secondary work area (Child) specified with `<nArea>` or `<cAlias>`. 
+
+* **OrdWildSeek( `<cWildCardString>, [<lCurrentRec>], [<lBackwards>]` ) -> lFound**       
+returns .T. if a record matching `<cWildCardString>` found in the controlling index, or .F. otherwise.
+
+* **OS() -> cOSName**       
+returns the operating system name as a character string.
+
+* **OutErr( `<exp list>` ) -> NIL**        
+writes a list of values to the standard error device
+
+* **OutStd( `<exp list>` ) -> NIL**      
+writes a list of values to the standard output device 
+
+[Back to Home](https://github.com/Petewg/harbour-core/wiki)    
