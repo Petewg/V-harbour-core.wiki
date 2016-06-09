@@ -22,7 +22,44 @@ recreates to its original structure and returns a complex value or a set of valu
 
 * **hb_SetCodepage()**  - depreciated! use hb_cdpSelect() instead.
 
+* **hb_StoD( `[ <cDate> ]` ) -> dDate**      
+converts a string representing a date with the format `YYYYMMDD` to a date value. If no `<cDate>` is supplied, an empty date string will be returned. (counterpart of the standard DtoS() function).
 
-*(to be continued...)*
+* **hb_StoT( `<cDateTime>` ) -> tTimeStamp**       
+converts a datetime string to timestamp value (T).
+
+* **hb_StrClear( `@<cVar>` ) -> lResult**        
+safely erases the content of a string variable, replacing every byte of it with `Chr(0)`.
+
+* **hb_StrFormat( `cFormat, nParam1, nParamN` ) -> cString**        
+returns a string formatted with the values of the `<nParamX>` embedded as of the `<cFormat>` string.
+It is like the `printf()` function in `C` language, but stripped down to fit the Harbour data types.
+
+* **hb_StrIsUTF8( `<cString>` ) -> .T|.F.**      
+ check if a string contains UTF8 characters(?).
+
+* **hb_StrReplace( `<cString>, [<cSource>|<acSource>|<hReplace>, [<cDest>|<acDest>]` ) -> cResult**      
+replaces different sub-strings in given string. If 2nd parameter is *string* then each character in `<cString>` which exists in `<cSource>` at `<n>` position is replaced by corresponding character at `<n>` position in `<cDest>` or string from `<acDest>[<n>]`. If 2nd parameter is *array* then each `<cString>` sub-string which exists in <acSource> at `<n>` position is replaced by corresponding character at `<n>` position in `<cDest>` or string from `<acDest>[<n>]`. If `<n>` is longer then LEN() of `<cDest>` or `<acDest>` then given character/sub-string is removed from result.
+
+* **hb_StrShrink( `<cString> [, <nCount>]` ) -> cNewString**        
+Shrinks the string by 'eating' `<nCount>` characters from right side of the string. Alike to `Left( cString, Len( cString ) - nCount )`.
+
+* **hb_StrToExp( `<cString> [, <lEscaped>]` ) -> cExpression**         
+converts string item to valid expression which can be compiled by macro compiler. String may contain any characters. However, if `<lEscaped>` passed as .T., the string returned will be prefixed by the escape literal 'e' (e.g.: e"String").
+
+* **hb_StrToHex( `<cString> [, <cSeparator> ]` ) -> cHexValues**        
+converts a string (or buffer) into a string of it's corresponding hexadecimal values optionally separated by `<cSeparator>`. f.e.: `hb_StrToHex( "harbour", ":" )` => `"68:61:72:62:6F:75:72"` or => `"686172626F7572"` when no `":"` separator given.
+
+* **hb_StrToTS( `<cTimeStamp>` ) -> tTimeStamp**        
+converts a string `cTimeStamp` to `tTimeStamp` timestamp value. The `<cTimeStamp>` must have the format: `YYYY-MM-DD [H[H][:M[M][:S[S][.f[f[f[f]]]]]]] [PM|AM]` or `YYYY-MM-DDT[H[H][:M[M][:S[S][.f[f[f[f]]]]]]] [PM|AM]`. See also the  inverse 'hb_TSToStr()' function.
+
+* **hb_strToUTF8( `<cStr> [, <cCPID> ]` ) -> cUTF8Str**     
+converts ("translate") `<cStr>' to UTF-8. <cCPID> is Harbour codepage id, f.e.: "EN", "ES", "ESWIN" in which `<cStr>` is currently encoded and will be used as basis for translation. When not given then default HVM codepage (set by hb_cdpSelect()) is used.
+
+* **hb_StrXor( `<cString>, <cnBytes>` ) -> cResult**      
+Performs a XOR operation in each character of `<cString>` with the string or number supplied in `<cnBytes>`.
+
+NOTE: there exist (in harbour-core library) a hb_socket* family of functions. They will be inserted in a separate doc. page. (TODO).
+
 
 [Back to Home](https://github.com/Petewg/harbour-core/wiki)     
