@@ -1,11 +1,11 @@
 [Back to Home](https://github.com/Petewg/harbour-core/wiki)    
 * **RAt(`<cSearch>, <cTarget>`) -> nPosition**     
-searches the string `<cString>` from right to left for the character string `<cSearch>` - **case-sensitive**.
+searches the string `<cString>` from right to left for the character string `<cSearch>` - NOTE: it is *case-sensitive*.
 
 * **RDDName() -> cRDD**    
 returns RDD name in use, RTE if no database is in use.
 
-* **RDDSetDefault(`[<cNewDefaultRDD>]`)-> cPreviousDefaultRDD** 
+* **RDDSetDefault(`[<cNewDefaultRDD>]`)-> cPreviousDefaultRDD**        
 set the RDD to use. (there exist also, DBSetDriver(`[<cNewDefaultRDD>]`) )
 
 * **ReadExit(`<lToggle>`) -> lCurrentState**       
