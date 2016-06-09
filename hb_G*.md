@@ -1,6 +1,6 @@
 [Back To Home](https://github.com/Petewg/harbour-core/wiki)    
 * **hb_gcAll() -> NIL**        
-check all memory blocks if they can be released. (further documentation is needed..)
+Scans the memory and releases all garbage memory blocks.
 
 * **hb_GetEnv(`<cEnvVar>, [<cDefaultValue>]`) -> cValue**        
 retruns the value of the `<cEnvVar>` environment variable or `<cDefaultValue>` or an empty string if `<cEnvVar>` does not exist and no `<cDefaultValue>` specified.
