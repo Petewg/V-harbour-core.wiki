@@ -31,8 +31,8 @@ converts a datetime string to timestamp value (T).
 * **hb_StrClear( `@<cVar>` ) -> lResult**        
 safely erases the content of a string variable, replacing every byte of it with `Chr(0)`.
 
-* **hb_StrFormat( `cFormat, nParam1, nParamN` ) -> cString**        
-returns a string formatted with the values of the `<nParamX>` embedded as of the `<cFormat>` string.
+* **hb_StrFormat( `<%cFormat1...%cFormatX>, <nParam1, ..., nParamN>` ) -> cString**        
+returns a string with the values of the `nParam1, ..., nParamN` embedded and formatted according to `<%cFormat1...%cFormatX>` [format specifiers.](https://en.wikipedia.org/wiki/Printf_format_string)
 It is like the `printf()` function in `C` language, but stripped down to fit the Harbour data types.
 
 * **hb_StrIsUTF8( `<cString>` ) -> .T|.F.**      
