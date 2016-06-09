@@ -1,3 +1,50 @@
-**coming soon...**
-(for quite relative values of "soon").        
-[Back To Home](https://github.com/Petewg/harbour-core/wiki)              
+[Back to Home](https://github.com/Petewg/harbour-core/wiki)    
+* **I2Bin(`<nInteger>`) -> cBinaryInteger** 
+
+* **IIf(`<lCondition>, <expTrue>, <expFalse>`) -> Value**     
+returns `<expTrue>` if `<lCondition>` is TRUE otherwise returns `<expFalse>`.
+
+* **IndexExt() -> cExtension**    
+
+* **IndexKey( `nOrder` ) -> cKeyExp**        
+
+* **IndexOrd() -> nOrder**    
+returns the ordinal position of the controlling index or `0` if no index or database is open in the work area.
+
+* **Inkey(`[<nSeconds>]`) -> nInkeyCode**    
+extracts and returns the next key code from the Harbour keyboard buffer.
+
+* **Int( `<nExp>` ) -> nInteger**         
+converts a numeric value to an integer by truncating (not rounding) all digits to the right of the decimal point.
+
+* **IsAlpha(`<cString>`) -> lBoolean**       
+returns TRUE if leftmost char of <cString> is an alphabet character i.e. not a number, punctuation, control etc.
+
+* **IsColor() -> lBoolean**      
+"once upon a time, was a little B/W monitor..."
+
+* **IsColour() -> lBoolean**      
+(same story as above -british version tho.)
+
+* **IsDigit(`<cString>`) -> lBoolean**        
+returns TRUE if leftmost char of <cString> is a number digit.
+
+* **IsLeap( `[<dDate>]` ) -> lIsLeap**       
+checks if year of `<dDate>` is a leap year. If no `<dDate>` passed, the system date is used.
+
+* **IsLeapYear( `<dDate>` ) -> lTrueOrFalse**                 
+checks if year of `<dDate>` is a leap year. If no `<dDate>` passed, result is `.F.`, which means `<dDate>` is essential, in order to get correct result.
+
+* **IsLower(`<cString>`) -> lBoolean**         
+returns TRUE if leftmost char of <cString> is lower-cased.
+
+* **IsNegative( `<cChar>` ) -> lBoolean**        
+returns TRUE if leftmost char of <cString> is a negative answer literal (e.g. 'N' as in No.)
+
+* **IsPrinter() -> lReady**          
+checks if `LPT1` is available for printing operations.
+
+* **IsUpper(`<cString>`) -> lBoolean**          
+returns TRUE if leftmost char of `<cString>` is upper-cased.
+
+[Back to Home](https://github.com/Petewg/harbour-core/wiki)    
