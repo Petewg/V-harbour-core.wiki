@@ -1,9 +1,7 @@
-[[Serial communication port API|serial]]
+[[Serial communication port API]]
 
 
 
 
 
 
-
-[[serial|Serial communication port API]]
