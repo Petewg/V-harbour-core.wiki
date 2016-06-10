@@ -1,7 +1,4 @@
-[Back To Home](https://github.com/Petewg/harbour-core/wiki)   
-
-Note: For detailed documentation about Harbour hashes please visit Juan Gamero's site at https://github.com/zgamero/sandbox/wiki/2.7-Hashes     
-
+[Back To Home](https://github.com/Petewg/harbour-core/wiki)     
 * **hb_HAllocate( `<hHash>, <nItems>`)**      
 Pre-allocates space for <nElements> hash items. Useful when you are going to add a set of new items because you will save the time spent in grabbing each new element.
 
@@ -120,5 +117,7 @@ Returns the value associated to the key at a given position in a hash. Optionall
 
 * **hb_HValues(`<hHash>`) -> aValues**          
 returns an array with all the associated values (not the keys) of a hash.
+
+Note: For detailed documentation about Harbour hashes please visit Juan Gamero's site at https://github.com/zgamero/sandbox/wiki/2.7-Hashes     
 
 [Back To Home](https://github.com/Petewg/harbour-core/wiki)   
