@@ -50,16 +50,6 @@ compiles `<cHrbCode>` into pre-compiled harbour binary (p-code) and returns it, 
 * **hb_Compiler() -> cCCompiler**        
 returns the `C` compiler, f.e. `MinGW GNU C 5.3 (32-bit)`, used to build Harbour executable binaries.
 
-* **hb_comRecv(`nPort, @cBuffer, [nLen = Len(cBuffer)], [nTimeout = 0]`) -> nBytesRecv**        
-
-* **hb_comSend(`nPort, cBuffer, [nLen = Len(cBuffer)], [nTimeout = 0]`) -> nBytesSent**        
-
-* **hb_comSendBreak(`nPort, [nDuration = 50]`) -> lSuccess**             
-
-* **hb_comSetDevice(`nPort, cDeviceName`) -> lSuccess**          
-
-* **hb_comSetError(`nPort, nError`) -> NIL**           
-
 * **hb_CRC(`<cValue> [, <nStart> ] [, <nPolynomial>]`) -> nCRC8**          
 returns the checksum of a string using the `CRC-8` algorithm. 
 
