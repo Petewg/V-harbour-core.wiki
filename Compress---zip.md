@@ -1,5 +1,7 @@
 [Back to Home](https://github.com/Petewg/harbour-core/wiki)    
 
+###Harbour-core Functions
+
 * **hb_gzClearErr(`<pGZipStream>`) -> NIL**       
 
 * **hb_gzClose(`<pGZipStream>`) -> nResult**       
@@ -44,21 +46,31 @@ returns pointer to `<hFile>` or NIL on Error.
 
 * **hb_gzWrite(`<pGZipStream>, <cData>, [<nLen>]`) -> nResult**           
 
+-----
+
+* **hb_ZLibVersion( `[<nType>]` ) -> <ZlibVersion**        
+
+* **hb_ZUncompress(`<cCompressedData>, [<nDstBufLen>|<@cBuffer>], [<@nResult>]`) -> cUnCompressedData**       
+returns uncompressed data or NIL on error.
+
+* **hb_ZUncompressLen( `<cCompressedData>, [<@nResult>]` ) -> nLen**        
+returns the length of uncompressed data or `-1` on error.
+
+* **hb_ZCompress(`<cData>, [<nDstBufLen>|<@cBuffer>], [<@nResult>], [<nLevel>]`) -> cCompressedData** 
+returns compressed data or NIL on Error.
+
+* **hb_ZCompressBound( `<cData>|<nDataLen>` ) -> nMaxCompressLen**       
+
+* **hb_ZError( `<nError>` ) -> cErrorDescription**    
+
 ---
-* **hb_GetZipComment(`<zipFileName>`) -> cComment**        
-returns the global comment stored within a zip file.
-* **hb_SetDiskZip( `<bBlock>` ) -> .T.**      
-`<bBlock>` is a Code block that will be executed when the need of changing disk are need. It always returns True.
+### hbmzip library
 
 * **hb_unzipClose( `hUnzip` ) -> nError**        
 
 * **hb_unzipExtractCurrentFile( `hUnzip, [ cFileName ], [ cPassword ]` ) -> nError**         
 
 * **hb_unzipExtractCurrentFileToHandle( `hZip, fhnd, [ cPassword ]` ) -> nError**         
-
-* **hb_UnzipFile(`<cZipFile>, <bBlock>, <lWithPath>, <cPassWord>, <cPath>, <cFile>|<nFile>|<acFiles>, <pFileProgress>`) -> lCompress**      
-Unzip a compressed file. The <cPath> is a mandatory parameter when `<lWithPath>=.T.`  Set to `".\"` to extract to the current directory. If `<cFile>`, `<nFile>` or `<acFiles>` are not provided, all files will be extracted!    
-Hint: use `hb_GetFilesInZip( <cZipFile> )` to get arraylist of files and `hb_DirBuild()` to create destination sub-folders before unziping.
 
 * **hb_unzipFileClose( `hUnzip` ) -> nError**   
 
@@ -84,18 +96,6 @@ Hint: use `hb_GetFilesInZip( <cZipFile> )` to get arraylist of files and `hb_Dir
 
 * **hb_zipDeleteFile( `cZipFile, cFileMask` ) -> nError**          
 
-* **hb_ZipDeleteFiles( `<cZipFile>, <cFiletoDelete> | <aFiles> | <nFilePos>` ) -> lDeleted**       
-deletes file(s) from an zip archive
-
-* **hb_ZipFile(`<cFile>, <cFileToCompress>|<aFiles>, [<nLevel>, <bBlock>, <lOverWrite>, <cPassword>, <lWithPath>, <lWithDrive>, <pFileProgress>]`) -> lCompress**         
-creates a zip file. If `<bBlock>` is used, every time the file is opened to compress it will evaluate bBlock. Parameters automatically passed to `bBlock` are `cFile` and `nPos`.
-
-* **hb_ZipFileByPKSpan(`<cFile>, <cFileToCompress>|<aFiles>, [<nLevel>, <bBlock>, <lOverWrite>, <cPassword>, <lWithPath>, <lWithDrive>, <pFileProgress>]`) -> lCompress**       
-creates a zip file on removable media. Before calling this function, set an 'Changedisk' codeblock by calling the 'hb_SetDiskZip()'.
-
-* **hb_ZipFileByTDSpan(`<cFile>, <cFileToCompress>|<aFiles>, [<nLevel>, <bBlock>, <lOverWrite>, <cPassword>, <iSize>, <lWithPath>, <lWithDrive>, <pFileProgress>]`) -> lCompress**        
-creates a zip file. - retruns .T. if file was created, otherwise .F.
-
 * **hb_zipFileClose( `hZip` ) -> nError**         
 
 * **hb_zipFileCRC32( `cFileName` ) -> nError**       
@@ -110,22 +110,18 @@ creates a zip file. - retruns .T. if file was created, otherwise .F.
 
 * **hb_zipStoreFileHandle( `hZip, fhnd, cZipName, [ cPassword ], [ cComment ]` ) -> nError**        
 
-* **hb_ZipTestPK( `<cFile>` ) -> nReturnCode**        
-checks if the disk inserted is the last disk of an backup set or not. On error it will return: `114=Incorrect Disk` the follow` or `103=No Call back was set with hb_ZipTestPK().`
+---
+### hbziparc library
 
-
-* **hb_ZLibVersion( `[<nType>]` ) -> <ZlibVersion**        
-
-* **hb_ZUncompress(`<cCompressedData>, [<nDstBufLen>|<@cBuffer>], [<@nResult>]`) -> cUnCompressedData**       
-returns uncompressed data or NIL on error.
-
-* **hb_ZUncompressLen( `<cCompressedData>, [<@nResult>]` ) -> nLen**        
-returns the length of uncompressed data or `-1` on error.
-
-* **hb_ZCompress(`<cData>, [<nDstBufLen>|<@cBuffer>], [<@nResult>], [<nLevel>]`) -> cCompressedData** 
-returns compressed data or NIL on Error.
-
-* **hb_ZCompressBound( `<cData>|<nDataLen>` ) -> nMaxCompressLen**       
-
-* **hb_ZError( `<nError>` ) -> cErrorDescription**    
-
+* **hb_ZipFile(`<cFile>, <cFileToCompress>|<aFiles>, <nLevel>, <bBlock>, <lOverWrite>, <cPassword>, <lWithPath>, <lWithDrive>, <bFileProgress>`) -> lSuccess**       
+creates a zip file and returns .T. on success, .F. on failure.    
+<u>ARGUMENTS</u>       
+`<cFile>` : name of the zip file to create. If the extension is omitted, `.zip` will be assumed.;        
+`<cFileToCompress>` or `<aFiles>` : name of a file or array of files to compress (can contain drive and/or path);      
+`<nLevel>` : compression level ranging from `0` (less) to `9` (max);         
+`<bBlock>` : code block evaluated while compressing. parameters passed to bBlock are `cFile` and `nPos`;      
+`<lOverWrite>` : toggle to overwrite (.T.) or not (.F.) the file if exists (default: .T.);           
+`<cPassword>` : password to encrypt the files;               
+`<lWithPath>` : toggle to store the path or not (default: .F.);        
+`<lWithDrive>` : toggle to store the Drive letter and path or not (default: .F.);            
+`<bFileProgress>` : code block for each File Progress. parameters passed to block are `nPos` and `nTotal` e.g.: `{|nPos,nTotal| GaugeUpdate( aGauge1, nPos / nTotal ) }`.        
