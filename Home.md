@@ -2,8 +2,7 @@
 
 **Functions indexed alphabetically (along with a short syntax description)**               
 
-[**`hb_A* functions`**](https://github.com/Petewg/harbour-core/wiki/hb_A*) [**`hb_B* functions`**](https://github.com/Petewg/harbour-core/wiki/hb_B*) [**`hb_C* functions`**](https://github.com/Petewg/harbour-core/wiki/hb_C*)
-[**`hb_D* functions`**](https://github.com/Petewg/harbour-core/wiki/hb_D*) 
+[**`hb_A* functions`**](https://github.com/Petewg/harbour-core/wiki/hb_A*) - [**`hb_B* functions`**](https://github.com/Petewg/harbour-core/wiki/hb_B*) [**`hb_C* functions`**](https://github.com/Petewg/harbour-core/wiki/hb_C*) [**`hb_D* functions`**](https://github.com/Petewg/harbour-core/wiki/hb_D*)
 
 [**`hb_E* functions`**](https://github.com/Petewg/harbour-core/wiki/hb_E*) [**`hb_F* functions`**](https://github.com/Petewg/harbour-core/wiki/hb_F*) [**`hb_G* functions`**](https://github.com/Petewg/harbour-core/wiki/hb_G*) [**`hb_H* functions`**](https://github.com/Petewg/harbour-core/wiki/hb_H*)
 
