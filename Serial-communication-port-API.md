@@ -1,3 +1,4 @@
+[Back To Home](https://github.com/Petewg/harbour-core/wiki)              
 * **hb_comClose(`<nPort>`)  -> lSuccess**     
 
 * **hb_comDiscardChar(`nPort, nChar|cChar`) -> lSuccess**     
@@ -51,3 +52,5 @@
 * **hb_comSetDevice(`nPort, cDeviceName`) -> lSuccess**          
 
 * **hb_comSetError(`nPort, nError`) -> NIL**           
+
+[Back To Home](https://github.com/Petewg/harbour-core/wiki)           
