@@ -1,0 +1,62 @@
+[Back to Home](https://github.com/Petewg/harbour-core/wiki)    
+* **SaveScreen(`[<nTop>], [<nLeft>], [<nBottom>], [<nRight>]`) -> cScreen**         
+saves portion or entire screen.
+
+* **Scroll(`[<nTop>], [<nLeft>], [<nBottom>], [<nRight>], [<nVert>], [<nHoriz>]`) -> NIL**     
+scrolls portion or entire screen.
+
+* **Seconds() -> nSeconds.hundredths.**      
+returns the system time as a numeric value in the form `sssss.ff` (range: `0.00 - 86399.99`), which number is in fact, the number of seconds elapsed since midnight, based on a twenty-four hour clock.
+
+* **Secs( `<cTime>` ) -> nSeconds**      
+converts `<cTime>` to seconds (integer). For empty or invalid `<cTime>` returns `0`.
+
+* **Select(`[<cAlias>]`) -> nWorkArea**         
+returns nWorkArea occupied by given `<cAlias>`. If no `<cAlias>` is given, the currently selected work area number is returned or `1` if none selected. If a non-existent or invalid `<cAlias>` is given, returns `0` zero.
+
+
+* **Set(`<nSpecifier>, [<expNewSetting>], [<lOpenMode>]`) -> lCurrentSetting**    
+returns `<nSpecifier>` setting and optionally changes it. Refer to `set.ch` header file for available settings.
+
+* **SetBlink(`[<lToggle>]`) -> lCurrentSetting**       
+toggles blink state by changes the meaning of the asterisk (*) in a color string. When `.T.` blinking is on, when `.F.` background intensity is on. (Default=.T.)
+
+
+* **SetCancel(`[<lToggle>]`) -> lCurrentSetting**      
+
+
+* **SetColor(`[<cColorString>]`) -> cCurrentColor**      
+
+* **SetCursor(`[<nCursorShape>]`) -> nCurrentSetting**        
+
+* **SetKey(`<nInkeyCode>, [<bAction>]`) -> bCurrentAction**      
+
+* **SetMode(`<nRows>, <nCols>`) -> lSuccess**        
+
+* **SetPos(`<nRow>, <nCol>`) -> NIL**         
+
+* **SetPrc(`<nRow>, <nCol>`) -> NIL**        
+
+* **SoundEx(`<cString>`) -> cSoundExString**          
+
+* **Space( <nSize> ) -> cString**         
+
+* **Sqrt( `<nNumber>` ) -> nSquareRoot**      
+returns the square root of `<nNumber>`. The precision of this evaluation is based solely on the settings of the SET DECIMAL TO command. Any negative number passed as `<nNumber>` will always return a `0`.
+
+* **StoD( `[<cDate>]` ) -> dDate**        
+converts a date string to date value formatted as `yyyymmdd`.
+
+* **Str(`<nNumber>, [<nLength>], [<nDecimals>]`) -> cNumber**        
+
+* **StrTran(`<cString>, <cLocString>, [<cRepString>], [<nPos>], [<nOccurences>]`) -> cNewString**        
+
+
+* **StrZero( `<nNumber>, [<nLength>], [<nDecimals>]` ) -> cNumber**        
+
+* **Stuff(`<cString>, <nStart>, <nDelete>, <cInsert>`) -> cNewString**       
+inserts and/or deletes characters in a string. Basically, inserts `<cInsert>` character(s) at position `<nPos>` and concurrently deletes `<nDelete>` character(s) starting from `<nStart>` and beyond. Evidently, if `<nDelete` is `0` 
+no character is deleted. Likewise if `<cInsert>` is null string `""`, nothing is inserted.
+
+* **SubStr(`<cString>, <nStart>, [<nCount>]`) -> cSubstring**      
+
