@@ -38,50 +38,6 @@ returns CPU clocks converted to seconds.
 * **hb_CmdLine() -> cString**        
 returns the full command line, i.e.: all command line arguments (parameters).
 
-* **hb_comClose(`<nPort>`)  -> lSuccess**     
-
-* **hb_comDiscardChar(`nPort, nChar|cChar`) -> lSuccess**     
-
-* **hb_comErrorChar(`nPort, nChar|cChar` ) -> lSuccess**       
-
-* **hb_comFindPort(`<cDeviceName> [,<lCreate> = .F.]`) -> nPort**        
-
-* **hb_comFlowChars(`nPort, nXONchar|cXONchar, nXOFFchar|cXOFFchar`) -> lSuccess**     
-
-* **hb_comFlowControl(`nPort, @nOldFlow [,nNewFlow]`) -> lSuccess**          
-
-* **hb_comFlowSet(`nPort, nFlow`) -> lSuccess**         
-
-* **hb_comFlush(`nPort, [ nType = HB_COM_IOFLUSH ]` ) -> lSuccess**     
-
-* **hb_comGetDevice(`nPort`) -> cDeviceName**         
-
-* **hb_comGetDeviceHandle(`nPort`) -> nHandle | F_ERROR**      
-
-* **hb_comGetError(`nPort`) -> nError**     
-
-* **hb_comGetOSError(`nPort`) -> nError**         
-
-* **hb_comInit(`nPort, nBaud, cParity, nSize, nStop`) -> lSuccess**         
-
-* **hb_comInputCount(`nPort`) -> nCount**       
-
-* **hb_comInputState(`nPort`) -> nState**         
-
-* **hb_comLastNum() -> nLastPortNumber**         
-
-* **hb_comLSR(`nPort, @nValue`) -> lSuccess**        
-
-* **hb_comMCR(`nPort, @nValue, nClear, nSet`) -> lSuccess**       
-
-* **hb_comMSR(`nPort, @nValue`) -> lSuccess**         
-
-* **hb_comOpen(`nPort`) -> lSuccess**            
-
-* **hb_comOutputCount(`nPort`) -> nCount**            
-
-* **hb_comOutputState(`nPort`) -> nState**           
-
 * **hb_compile(` "harbour", <cFileName>, [<cSwitches>...] `) -> nRetCode**     
 compiles the file `cFileName` with compiler switches passed. The result of compilation is a `.c` file.
 
