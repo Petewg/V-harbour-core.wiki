@@ -21,7 +21,7 @@ retruns Harbour version info. where `<n>` can be: 2 => HB_VERSION_MAJOR (num), 3
 
 * **hb_vfCommit( `<pHandle>` ) -> NIL**          
 
-* **hb_vfConfig( <pHandle>, <nSet>, [ <nParam> ] ) -> <nResult>
+* **hb_vfConfig( `<pHandle>, <nSet>, [ <nParam> ]` ) -> <nResult>**     
 
 * **hb_vfCopyFile( `<cFileSrc>, <cFileDst>` ) -> nResult**        
 
