@@ -82,26 +82,28 @@ returns the hour (HH) part or "member" of a tTimeStamp.
 * **hb_HPos(`<hHash>, <Key>`) -> nPosition**        
 returns the position of `<xKey>` in the hash.
 
-* **hb_hrbDo(`<cHrbPCode> [, <xparams,...> ]`) -> xValue**        
-executes `<cHrbPCode>` and returns the value produced by execution (if any).
+* **hb_hrbDo(`<pHbPCode> [, <...> ]`) -> xValue**        
+executes pre-compiled code (p-code) and returns the value resulted by execution (if any). `<pHbPCode>` is a *pointer* to harbour p-code previously loaded using `hb_hrbLoad()`. The optional 2nd parameter `<...>` is a list of parameters that is passed to and used by executable p-code.
 
 * **hb_hrbGetFunList(`<pHRB> [, <nType>]`) -> <aFuncList>**        
-returns array of functions defined into `<pHRB>`.
+returns array of functions defined into p-code that has been loaded in memory pointed by `<pHRB>`. 
+For available `<nType>` types, see HB_HRB_FUNC_* constants defined into `hbhrb.ch`.
 
 * **hb_hrbGetFunSym(`<pHRB>, <cFuncName>`) -> sFuncName**        
-returns function name as symbol, that is, the name prefixed by '@' and of 'S' type.
+returns symbolic name (type="S") of a function contained into `<pHRB>` p-code, that is, the 'cFuncName' itself with a prefix '@' and suffix `()`. e.g: "myFunc" → `@MyFunc()`
 
-* **hb_hrbLoad(`[ <nOptions>, ] <cHrbPCode> [, <xparams,...> ]`) -> pHRB**        
-returns pointer to loaded `<cHrbPCode>`.
+* **hb_hrbLoad(`[ <nOptions>, ] <cHrbFileName> [, <xparamList...> ]`) -> pHbPCode**        
+loads `<cHrbFileName>` and returns a <u>pointer</u> that can be passed to 'hb_hrbDo()' to execute loaded p-code. 
+`<cHrbFileName>` is a `.hrb` file, that is, pre-compiled harbour binary (aka 'p-code'). `<xparamList...>` is list of parameters that will be passed to the INIT PROCEDURE of loaded p-code. `<nOptions>` is optional parameter (default=cHrbFileName), which affects binding mode of loaded p-code. (inspect HB_HRB_BIND_* constants defined into `hbhrb.ch` for supported options).
 
-* **hb_hrbRun(`[ <nOptions>, ] <cHrbPCode> [, <xparams,...> ]`) -> retVal**        
-gets the data from a `.hrb` file and run the p-code contained in it.
+* **hb_hrbRun(`[ <nOptions>, ] <cHrbFileName> [, <xparams,...> ]`) -> retVal**        
+gets the the data from a `.hrb` file, as specified by `<cHrbFileName>`, runs the p-code contained in it and returns the result of execution (if any). Refer to 'hb_hrbLoad()' above for `<nOptions>` and `<xparams,...>` explanation.
 
 * **hb_hrbSignature() -> cSig**        
 returns HRB file signature.
 
 * **hb_hrbUnload(`<pHRB>`) -> NIL**      
-unloads p-code loaded by hb_hrbLoad().
+unloads p-code from memory. loaded by hb_hrbLoad().
 
 * **hb_HScan(`<hHash>, <uValue>|<bBlock> [, <nStart>, <nCount>], <lExact>`) -> nPosition**         
 Scans the hash array values searching for `<uValue>` or you can pass a codeblock `<bBlock>` that receives the key, the value and the position of each element, and returns .T. if a match is found. The range of hash items to be scanned can be limited by the `<nStart>` and `<nCount>` parameters.    
