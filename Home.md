@@ -19,7 +19,7 @@
 [**`M functions`**](https://github.com/Petewg/harbour-core/wiki/M) [**`N functions`**](https://github.com/Petewg/harbour-core/wiki/N) [**`O functions`**](https://github.com/Petewg/harbour-core/wiki/O) [**`P functions`**](https://github.com/Petewg/harbour-core/wiki/PQ) [**`Q functions`**](https://github.com/Petewg/harbour-core/wiki/PQ) [`R functions`]
 (https://github.com/Petewg/harbour-core/wiki/R) 
 
-[`S functions`](https://github.com/Petewg/harbour-core/wiki/S) [`T functions`](https://github.com/Petewg/harbour-core/wiki/T) [`U functions`](https://github.com/Petewg/harbour-core/wiki/U) [`V functions`](https://github.com/Petewg/harbour-core/wiki/V) [`W functions`](https://github.com/Petewg/harbour-core/wiki/W) [`X functions`](https://github.com/Petewg/harbour-core/wiki/X)                  
+[**`S functions`**](https://github.com/Petewg/harbour-core/wiki/S) [`T functions`](https://github.com/Petewg/harbour-core/wiki/T) [`U functions`](https://github.com/Petewg/harbour-core/wiki/U) [`V functions`](https://github.com/Petewg/harbour-core/wiki/V) [`W functions`](https://github.com/Petewg/harbour-core/wiki/W) [`X functions`](https://github.com/Petewg/harbour-core/wiki/X)                  
 
 [`Y functions`](https://github.com/Petewg/harbour-core/wiki/Y) [`Z functions`](https://github.com/Petewg/harbour-core/wiki/Z) 
 
