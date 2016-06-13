@@ -66,7 +66,7 @@ returns compressed data or NIL on Error.
 ---
 ### hbmzip library
 
-* **hb_zipOpen( `<cArchive>, [ nMode ],  [ @cGlobalComment ]` ) --> hZip**      
+* **hb_zipOpen( `<cArchive>, [ nMode ],  [ @cGlobalComment ]` ) -> hZip**      
 creates or opens a `cArchive` for further archiving operations. Whether it will be created or opened, depends on `nMode` value.         
 If `nMode=HB_ZIP_CREATE` (value:1), `cArchive` will be created (if it exists it will overwritten!).      
 If `nMode=HB_ZIP_OPEN_ADDINZIP` (value:3), `cArchive` will be opened. In this case, if `cArcive` does not exist or is invalid, function, evidently, will fail. Default value for `nMode` is `HB_ZIP_CREATE`.        
@@ -74,35 +74,49 @@ If `nMode=HB_ZIP_OPEN_ADDINZIP` (value:3), `cArchive` will be opened. In this ca
 Function returns a `hanlde` to created/opened `cArchive`.       
 
 * **hb_zipFileCreate(`<hZip>, <cFileName> [, dDate] [, cTime] [, nInternalAttr, nExternalAttr] [, nMethod ] [, nLevel ] [, cPassword, ulFileCRC32] [, cComment]`) -> nError**     
-Creates `<cFileName>` placeholder into `<hZip>` zipfile, to be used subsequently by 'hb_zipFileWrite()' for writing the compressed data of that file.
+Creates `<cFileName>` placeholder into `<hZip>` Archive, to be used subsequently by 'hb_zipFileWrite()' for writing the compressed data of that file.
 The optional `[dDate] [cTime] [nInternalAttr, nExternalAttr]` file properties will be applied, if specified.    
-`<nMethod>` is the compression method. Supported methods: `HB_ZLIB_METHOD_STORE, HB_ZLIB_METHOD_DEFLATED`. Default: `HB_ZLIB_METHOD_DEFLATED`       
-`<nLevel>` specifies the compression level ranging from 0=none to 9=max. Default=`HB_ZLIB_COMPRESSION_DEFAULT` (-1) (which means what?).        
-`<cPassword>` is password used to encrypt data and if specified must also given the `<ulFileCRC32>` i.e. CRC32 checksum of file; to obtain CRC32 checksum the `hb_zipFileCRC32()` can be used (or even `hb_CRC32()`).         
+`<nMethod>` is the compression method. Supported methods: `HB_ZLIB_METHOD_STORE, HB_ZLIB_METHOD_DEFLATED`. Default: `HB_ZLIB_METHOD_DEFLATED`.       
+`<nLevel>` specifies the compression level ranging from 0=none to 9=max. Default is `HB_ZLIB_COMPRESSION_DEFAULT` (-1), which, according to Zlib docs, is a compromise between speed and compression (equivalent to level 6).     
+`<cPassword>` is password used to encrypt data and if specified must also given the `<ulFileCRC32>` i.e. CRC32 checksum of file; to obtain CRC32 checksum the 'hb_zipFileCRC32()' can be used.         
 `<cComment>` is comment to applied for the compressed and encrypted data. It's meaningful only if `[<cPassword>, <ulFileCRC32>`] have used.          
 The function returns `nError == ZIP_OK (0)` on success, or `nError != 0` on error. 
 
 * **hb_zipFileWrite( `<hZip>, <cData> [, <nLen>]` ) -> nError**     
-compresses and writes (adds) <cData> into currently processed file, created by last 'hb_zipFileCreate()' invocation.
-<hZip> is handle to created/opened Archive. `<nLen>` is the length of `<cData>` to be compressed/written.
+compresses and writes (adds) `<cData>` into currently processed file, created by last 'hb_zipFileCreate()' invocation.
+`<hZip>` is the handler of Archive. `<nLen>` is the length of `<cData>` to be compressed/written.
 returns `nError == ZIP_OK (0)` on success, or `nError != 0` on error. 
 
 * **hb_zipFileClose( <hZip> ) -> nError**       
-closes an opened/created Archive with <hZip> handler.
+closes the current already compressed/stored file (not the Archive!), created by last 'hb_zipFileCreate()' invocation.    
+`<hZip>` is the handler of Archive, into which has been stored the file that is being closed.
 returns `nError == ZIP_OK (0)` on success, or `nError != 0` on error. 
 
-* **hb_zipStoreFile( `hZip, cFileName, [ cZipName ], [ cPassword ], [ cComment ]` ) -> nError**       
+* **hb_zipStoreFile(`<hZip>, <cFileName>, [ cZipedName ], [ cPassword, cComment ]`) -> nError**     
+directly compresses and stores entire content of `<cFileName>` file into opened Archive.
+`<hZip>` is handle to Archive.       
+`<cFileName>` is the name of file to be compressed/stored.       
+`<cZipedName>` is optional filename by which the compressed content will be (re)named into Archive. If omitted, `<cFileName>` will be used.     
+`<cPassword>` is optional password used to encrypt compressed file while `<cComment>` is optional comment for that specific file (comment ignored (i.e. not stored) if no password used).
+returns `nError == ZIP_OK (0)` on success, or `nError != 0` on error. 
 
-* **hb_zipStoreFileHandle( `hZip, fhnd, cZipName, [ cPassword ], [ cComment ]` ) -> nError**        
+* **hb_zipStoreFileHandle(`<hZip>, <hFhandle>, <cZipedName> [, cPassword, cComment]`) -> nError**        
+directly compresses and stores into Archive, entire content of an **opened** file.
+`<hZip>` is handle of Archive.      
+`<hFhandle>` is the handle of an opened (by FOpen()) file that will be compressed / stored.          
+`<cZipedName>` is the filename by which the compressed content will be named into Archive and must explicitly specified, i.e it is not optional as in 'hb_zipStoreFile()'.       
+`<cPassword>` is optional password used to encrypt compressed file while `<cComment>` is optional comment for that specific file (comment ignored (i.e. not stored) if no password used).           
+returns `nError == ZIP_OK (0)` on success, or `nError != 0` on error. 
 
-* **hb_zipClose( `hZip, [ cGlobalComment ]` ) -> nError**     
-
+* **hb_zipClose( `<hZip> [, cGlobalComment ]` ) -> nError**         
+closes an already created/opened Archive after archiving operations have finished.
+returns `nError == ZIP_OK (0)` on success, or `nError != 0` on error. 'hb_zipErrorStr( nError )' can be used to get a clue about error happened (if any).
 
 * **hb_zipDeleteFile( `cZipFile, cFileMask` ) -> nError**          
 
-* **hb_zipFileClose( `hZip` ) -> nError**         
-
-* **hb_zipFileCRC32( `cFileName` ) -> nError**       
+* **hb_zipFileCRC32( `<cFileName>` ) -> CRC32 | 0**        
+calculates and returns `CRC32` checksum for `<cFileName>` or `0` on error.
+can be used in 'hb_zipFileCreate()' to calculate, *on the fly*, checksum of file being compressed.
 
 
 
