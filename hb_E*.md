@@ -1,7 +1,7 @@
 [Back To Home](https://github.com/Petewg/harbour-core/wiki)              
 
 * **hb_eol() -> cEndOfLineMarker**    
-returns the platform/OS specific end of line marker (char or pair of chars).
+returns the platform/OS specific `EOL` (end of line marker, char or pair of chars).
 
 * **hb_ExecFromArray( `<cFuncName>|<sFuncSymbol>|<bCodeBlock> [, aParams]` ) -> xResult**             
 returns the result produced by execution of the function specified by `cFuncName` or `sFuncSymbol` or the  `bCodeBlock` code-block. The parameter `aParams` is array with parameters used by the executed function or code-block and must be of correct type and number needed for proper functioning, otherwise RTE occurs.     
