@@ -1,8 +1,5 @@
 [Back To Home](https://github.com/Petewg/harbour-core/wiki)              
 
-* **hb_EndObject() -> oSelf**          
-(TODO!)
-
 * **hb_eol() -> cEndOfLineMarker**    
 returns the platform/OS specific end of line char marker (char or pair of chars).
 
@@ -15,3 +12,5 @@ but:  `? hb_execFromArray( @Val(), {2} )` → RTE (runtime error!)  // passed {2
 * **hb_ExecMsg(`<sFuncSym>, <object>, [<params,...>]`) -> xResult**        
 Executes `<sFuncSym>` with `<object>` set as QSELF() value. 
 
+* **hb_EndObject() -> oSelf**          
+(TODO!)
