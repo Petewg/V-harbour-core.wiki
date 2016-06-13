@@ -1,4 +1,4 @@
-* [[ Compress / zip]]           
+* [[ Compress]]           
 
 * [[ Serial communication API]]
 
