@@ -163,3 +163,9 @@ creates a zip file and returns .T. on success, .F. on failure.
 `<lWithPath>` : toggle to store the path or not (default: .F.);        
 `<lWithDrive>` : toggle to store the Drive letter and path or not (default: .F.);            
 `<bFileProgress>` : code block for each File Progress. parameters passed to block are `nPos` and `nTotal` e.g.: `{|nPos,nTotal| GaugeUpdate( aGauge1, nPos / nTotal ) }`.        
+
+* **hb_GetFileCount(`<cZipFile>`) -> nFiles**        
+return number of files in `<cZipFile>` or `0` (zero) on error (e.g.: when `<cZipFile>` cannot be opened et.c).
+
+* **hb_GetFilesInZip(`<cZipFile>, [<lVerbose>]`) -> aFiles**        
+return array with filenames in `<cZipFile>`. If `<lVerbose>`=.T. then each element of array returned is a (sub)array with elements: `{ cFileName, nSize, nMethod, nCompSize, nRatio, dDate, cTime, hb_NumToHex( nCRC, 8 ), nInternalAttr /* cAttr */, lCrypted, cComment }`
