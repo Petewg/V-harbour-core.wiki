@@ -100,11 +100,25 @@ returns compressed data or NIL on Error.
 
 * **hb_zipFileCRC32( `cFileName` ) -> nError**       
 
-* **hb_zipFileCreate(`hZip, cZipName, tDateTime, cTime, nInternalAttr, nExternalAttr, [nMethod=HB_ZLIB_METHOD_DEFLATE], [nLevel=HB_ZLIB_COMPRESSION_DEFAULT], [cPassword, ulFileCRC32], [cComment]`) -> nError**        
+* **hb_zipFileCreate(`<hZip>, <cFileName> [, dDate] [, cTime] [, nInternalAttr, nExternalAttr] 
+                 [, nMethod ] [, nLevel ] 
+                 [, cPassword, ulFileCRC32 ] [, cComment]`) -> nError**       
+Creates `<cFileName>` placeholder into `<hZip>` zipfile, to be used subsequently by 'hb_zipFileWrite()' for writing the compressed data of that file.
+The `[, dDate] [, cTime] [, nInternalAttr, nExternalAttr]` attributes will be applied, if specified.    
+`<nMethod>` is the compression method. Supported methods: HB_ZLIB_METHOD_STORE, HB_ZLIB_METHOD_DEFLATED. Default: HB_ZLIB_METHOD_DEFLATED       
+`<nLevel>` specifies the compression level ranging from 0=none to 9=max. Default=HB_ZLIB_COMPRESSION_DEFAULT (-1) (which means what?).        
+`<cPassword>` is password used to encrypt data and if specified must also given the `<ulFileCRC32>` i.e. CRC32 checksum of file. to obtain CRC32 checksum the `hb_zipFileCRC32()` can be used or 'hb_CRC32()'.         
+`<cComment>` is comment to applied for the compressed and encrypted data. It's meaningfull only if `[<cPassword>, <ulFileCRC32>`] have used.          
+This function returns `nError == ZIP_OK (0)` on success, or `nError != 0` on error. 
 
 * **hb_zipFileWrite( `hZip, cData [, nLen ]` ) -> nError**       
 
-* **hb_zipOpen(`cFileName, [ iMode = HB_ZIP_CREATE ], [ @cGlobalComment ]`) -> hZip**        
+* **hb_zipOpen( `<cArchive>, [ nMode ],  [ @cGlobalComment ]` ) --> hZip**      
+creates or opens a `cArchive` for further archiving operations. Whether it will be created or opened, depends on `nMode` value.         
+If `nMode=HB_ZIP_CREATE` (value:1), `cArchive` will be created (if it exists it will overwritten!).      
+If `nMode=HB_ZIP_OPEN_ADDINZIP` (value:3), `cArchive` will be opened. In this case, if `cArcive` does not exist or is invalid, function, evidently, will fail. Default value for `nMode` is `HB_ZIP_CREATE`.        
+`<cGlobalComment>` is a general comment that will be applied to `cArchive` and must be passed by reference, in order to obtain an already existing comment (in the case of opening existing cArchive).     
+Function returns a `hanlde` to created/opened `cArchive`.       
 
 * **hb_zipStoreFile( `hZip, cFileName, [ cZipName ], [ cPassword ], [ cComment ]` ) -> nError**       
 
