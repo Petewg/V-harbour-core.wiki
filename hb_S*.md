@@ -17,9 +17,6 @@ converts `<xValue>` (can be a complex type like a timestamp or a set of data of 
 * **hb_Deserialize( `<cSerialized>, [<cCdpIN>], [<cCdpOUT>]` ) -> xValue**   
 recreates to its original structure and returns a complex value or a set of values, previously serialized by 'hb_Serialize()'.
 
-* **hb_SetBuffer( `[<nWriteBuffer>], [<nExtractBuffer>], [<nReadBuffer>]` ) -> NIL**       
-(hbziparc function) sets the size of the internal buffers for write/extract/read operation. If the sizes is smaller than the default, the function will automatically use the default values, (65535/16384/32768). This function be called before any of the compression/decompression
-
 * **hb_SetCodepage()**  - depreciated! use hb_cdpSelect() instead.
 
 * **hb_StoD( `[ <cDate> ]` ) -> dDate**      
