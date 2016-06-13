@@ -5,12 +5,6 @@ Scans the memory and releases all garbage memory blocks.
 * **hb_GetEnv(`<cEnvVar>, [<cDefaultValue>]`) -> cValue**        
 retruns the value of the `<cEnvVar>` environment variable or `<cDefaultValue>` or an empty string if `<cEnvVar>` does not exist and no `<cDefaultValue>` specified.
 
-* **hb_GetFileCount(`<cZipFile>`) -> nFiles**        
-return number of files in `<cZipFile>` or `0` (zero) on error (e.g.: when `<cZipFile>` cannot be opened et.c).
-
-* **hb_GetFilesInZip(`<cZipFile>, [<lVerbose>]`) -> aFiles**        
-return array with filenames in `<cZipFile>`. If `<lVerbose>`=.T. then each element of array returned is a (sub)array with elements: `{ cFileName, nSize, nMethod, nCompSize, nRatio, dDate, cTime, hb_NumToHex( nCRC, 8 ), nInternalAttr /* cAttr */, lCrypted, cComment }`
-
 * **hb_GetPID(`<cExeFile>`) -> nID** 
 returns integer which is the Process ID of running `<cExeFile>`.
 
