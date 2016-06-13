@@ -64,7 +64,7 @@ NOTE: there exist (in harbour-core library) a hb_socket* family of functions. Th
 returns the number of tokens in the string. See hb_Atokens().
 
 * **hb_TokenGet( `<cString>, <nToken> [, <cDelim>, <lSkipStrings>, <lDoubleQuoteOnly>]` ) -> cToken**         
-returns the <nToken>'th token in the string.
+returns the `<nToken>`'th token in the string.
 
 * **hb_TokenPtr( `<cString>, [@]<nPos> [, <cDelim>, <lSkipStrings>, <lDoubleQuoteOnly>]` ) -> cToken**        
 returns the first token found in a string. First, it will search for a token separator starting from `<nPos>` character and will return the following token (or portion of it). It is `0-based`, which means you have to pass `<nPos>=0` to get the 1st token. If `<nPos>` is passed by `@reference`, it will hold the position from which will start the next token.
