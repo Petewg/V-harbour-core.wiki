@@ -1,8 +1,8 @@
-* [[_Compress / zip]]           
+* [[ Compress / zip]]           
 
-* [[Serial communication API]]
+* [[ Serial communication API]]
 
-* [[Harbour INET API]]
+* [[ Harbour INET API]]
 
 
 
