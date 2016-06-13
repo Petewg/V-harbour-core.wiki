@@ -148,7 +148,7 @@ can be used in 'hb_zipFileCreate()' to calculate, *on the fly*, checksum of file
 
 ---
 ### hbziparc library
-
+(use of this library is not strongly recommended due to some glitches..)
 * **hb_ZipFile(`<cFile>, <cFileToCompress>|<aFiles>, <nLevel>, <bBlock>, <lOverWrite>, <cPassword>, <lWithPath>, <lWithDrive>, <bFileProgress>`) -> lSuccess**       
 creates a zip file and returns .T. on success, .F. on failure.    
 <u>ARGUMENTS</u>       
