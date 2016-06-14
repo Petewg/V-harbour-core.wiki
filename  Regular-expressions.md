@@ -7,13 +7,13 @@ Searches within `<cString>` string for a sub-string matching with `<cRegEx>` reg
 
 * **hb_RegExComp( `<cPattern> [, <lCaseSensitive>, <lMultiLine>]` ) → pCompRegex**     
 compiles a regular expression pattern.    
-<cPattern> is the regular to be compiled.    
-<lCaseSensitive> specifies whether compiled reg-expression will be case-sensitive or not. Default `.T.`      
-<lMultiLine> specifies wheter the compiled reg-expression will use the multiline mode for matching. Default `.F.`   
+`<cPattern>` is the regular to be compiled.    
+`<lCaseSensitive>` specifies whether compiled reg-expression will be case-sensitive or not. Default `.T.`      
+`<lMultiLine>` specifies wheter the compiled reg-expression will use the multiline mode for matching. Default `.F.`   
 returns `POINTER` to regex-code.
 
 * **hb_IsRegEx( `<uExp>` ) → <lIsCompRegEx>**        
-returns .T. if `<uExp>` is a *compiled* regular expression, otherwise .F.
+returns `.T.` if `<uExp>` is a *compiled* regular expression, otherwise `.F.`
 
 * **hb_RegEx(`<hRegEx>|<cRegEx>, <cText> [ , <lCaseSensitive>, <lMultiLine> ]`) → aMatch**       
 1st param is the matching pattern and can be a compiled (`<hRegEx>`) or a raw (`<cRegEx>`) regular expression.    
