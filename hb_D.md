@@ -42,7 +42,8 @@ returns `<xDefaultValue>` if `<xValue>` is NIL or different type of `<xDefaultVa
 returns the application's executable base directory (program statrtup directory).
 
 * **hb_DirBuild(`<cDir>`) -> lSuccess**      
-creates the (sub)directory hierarchy as defined by `<cDir>`. f.e.: hb_DirBuild("sub1/sub2/sub3") will create (if it doesn't exist) "sub3" below of "sub2" below of "sub1". if any of the upper-level directories (sub2 and/or sub1) doesn't exist, it will be created as well.
+attempts to create a (sub)directories hierarchy as defined by `<cDir>`. f.e.: *hb_DirBuild("sub1/sub2/sub3/")* will create successively, "sub1" (if it doesn't exist), afterwards "sub2", afterwards "sub3", each one below the other.     
+It will return `.T.` if entire directory tree was successfully created, otherwise `.F.`
 
 * **hb_DirCreate(`<cDir>`) -> nSuccess**     
 attempts to create `<cDir>`. returns 0 on success, or a nFError code on failure.
@@ -75,7 +76,9 @@ replaces the path separators (if any) into `<cFileName>` with appropriate ones f
 returns the full name of temp dir including drive letter and a trailing path-separator (similar to hb_GetEnv("temp") which has no trailing pathseparator).
 
 * **hb_DirUnbuild(`<cDir>`) -> lSuccess**         
-(presumably the inverse of hb_DirBuild(), but accurate/detailed documentation still pending...)
+attempts to remove `<cDir>` and all subdirectories inside it.      
+the operation acts down-to-top, i.e. at first, attempts to delete the lowermost subdirectory. If succeeds, will continue deleting upper directories until either all subdirectories (including topmost) have been deleted, in which case it will return `.T.`, or until a subdirectory cannot be deleted, for some reason (e.g. because it is not empty or is read-only et.c.) and hence it will return `.F.`      
+(might be seen as the inverse of hb_DirBuild())
 
 * **hb_DiskSpace(`[<cDrive>] [, <nType>]`) -> nDiskbytes**       
 returns the free space (in bytes) of `current` or `<cDrive>` or the type of space specified by `<nType>`. Supported types: `HB_FS_AVAIL` → available space, `HB_FS_FREE` → free space, `HB_FS_USED` → used space, `HB_FS_TOTAL` → total space.      
