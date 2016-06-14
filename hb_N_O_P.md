@@ -23,9 +23,6 @@ otherwise,
 *returns:* `<cPathRelative>` when it includes a drive letter or starts with a path-list separator or when `<cPathAbsolute>` is empty or not path or not string;       
 otherwise,     
 *returns:* `<cPathAbsolute>` properly joined with the `<cPathRelelative>` at the end. Both paths should be ending with path-separators, in order to be joined correctly. (to ensure this, use hb_DirSepAdd() if needed).
-otherwise
-if 
-
 
 * **hb_PIsByRef( `<nParam>` ) -> lIsByRef**         
 returns .T. if the `nParam` is passed by reference.
