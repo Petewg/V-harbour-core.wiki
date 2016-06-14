@@ -34,7 +34,7 @@ removes files which match given `<cFileMask>` (it may contain path) and returns 
 Checks if `cFileName` exists. Wildcards NOT supported. DOES recognize hidden and/or system files. If `<cFileName>` does not include a path, then it searches ONLY into current working directory (i.e. ignores any `SET DEFAULT` and `SET PATH` setting).
 
 * **hb_FileMatch(`<cFileName>, <cPattern>`) -> lMatch**    
-returns `.T.` if `cPattern` matches to `<cFileName>, otherwise `.F.`     
+returns `.T.` if `<cPattern>` matches to `<cFileName>`, otherwise returns `.F.`     
 `<cPattern>` can contain wildcards.
 
 * **hb_FLock(`<nHandle>, <nOffset>, <nBytes> [, <nType ]`) -> lSuccess**         
