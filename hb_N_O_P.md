@@ -51,18 +51,6 @@ returns the value passed in the `<nParam>` parameter and optionally assigns a ne
 
 * **hb_PWrite( `<nPipeHandle>, <cBuffer>, [<nBytes>], [<nTimeOut>]` ) -> nBytesWritten**     
 
-hb_PathNormalize()
-hb_PathRelativize()
-hb_PCodeVer()
-hb_PIsByRef()
-hb_PopupMenu()
-hb_PRead()
-hb_processClose()
-hb_processOpen()
-hb_processRun()
-hb_processValue()
-hb_ProgName()
-hb_ps()
-hb_PValue()
-hb_PWrite()
+TODO: hb_PathNormalize(), hb_PathRelativize(), hb_PCodeVer()
+
 [Back to Home](https://github.com/Petewg/harbour-core/wiki)    
