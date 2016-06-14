@@ -28,4 +28,4 @@ Structure of the array that is returned: `aMatch := { {cFullMatch1 [, cSubMatch1
 If no match found, returned array will be empty. (for details about optional params, refer to Juan's relevant page).
 
 
-[To top](#headin)
+[To top](#Harbour Regular Expressions )
