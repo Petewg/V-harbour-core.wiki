@@ -46,19 +46,20 @@ attempts to create a (sub)directories hierarchy as defined by `<cDir>`. f.e.: *h
 It will return `.T.` if entire directory tree was successfully created, otherwise `.F.`
 
 * **hb_DirCreate(`<cDir>`) -> nSuccess**     
-attempts to create `<cDir>`. returns 0 on success, or a nFError code on failure.
+attempts to create `<cDir>`. returns `0` on success, or a `nFError` code on failure.
 
 * **hb_DirDelete(`<cDir>`) -> nSuccess**         
-attempt to delete `<cDir>`. returns 0 on success, or a nFError code on failure.
+attempt to delete `<cDir>`. returns `0` on success, or a `nFError` code on failure.
 
 * **hb_Directory(`<cDirSpec>, [<cAttributes>]`) -> aDirectory**      
-Returns an array of files matching the `<cDirspec>` and `<cAttributes>` (if any) filters. The structure of array is identical to that of Directory() except of the `F_DATE` element, which is a timestamp value type (T) whereas in Directory() it is a date (D).
+Returns an array of files matching the `<cDirspec>` and `<cAttributes>` (if any) filters. The structure of array is identical to that of *'Directory()'* except of the `F_DATE` element, which is a `timestamp` value type (`T`) whereas in *'Directory()'* it is a date (`D`).
 
 * **hb_DirExists(`<cDir>`) -> lExists**          
-chcks if `<cDir>` exists. Note: it won't work with wildcards.
+checks if `<cDir>` exists. Note: it won't work with wild-cards.       
+returns `.T.` if `<cDir>` exists, otherwise `.F.` 
 
 * **hb_DirRemoveAll(`<cDir>`) -> lResult**     
-removes `<cDir>` directory. **BE CAREFUL!** This function removes recursively whole directories with it's body so `hb_DirRemoveAll( hb_ps() )` can remove all files and directories from your disk.
+removes `<cDir>` directory. **BE CAREFUL!** This function removes recursively whole directories with it's body so `hb_DirRemoveAll( hb_ps() )` can remove all files and directories from your disk!
 
 * **hb_DirScan(`<cPath>, [<cFileMask>], [<cAttr>]`) -> aFiles**        
 similar to 'hb_Directory()' (refer to it for more..) with the difference that it scans not only `<cPath>` but also all subdirectories below `<cPath>` (recursively).
@@ -67,13 +68,13 @@ similar to 'hb_Directory()' (refer to it for more..) with the difference that it
 returns `cDir` with a path separator added to the end of it. The inverse of hb_DirSepDel().
 
 * **hb_DirSepDel(`<cDir>`) -> cDir**        
-returns `cDir` with **no** path separator at the end of it (if any). The inverse of hb_DirSepAdd().
+returns `cDir` **without** path separator at the end of it (if any). The inverse of *'hb_DirSepAdd()'*.
 
 * **hb_DirSepToOS(`<cFileName>`) -> cFileName**         
 replaces the path separators (if any) into `<cFileName>` with appropriate ones for the O/S used. e.g.: with `/` for *nix, `\` for Win.
 
 * **hb_DirTemp() -> tempDir**       
-returns the full name of temp dir including drive letter and a trailing path-separator (similar to hb_GetEnv("temp") which has no trailing pathseparator).
+returns the full name of temp dir including drive letter and a trailing path-separator (similar to *'hb_GetEnv("temp")'* which has no trailing path-separator).
 
 * **hb_DirUnbuild(`<cDir>`) -> lSuccess**         
 attempts to remove `<cDir>` and all subdirectories inside it.      
