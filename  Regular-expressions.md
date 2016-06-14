@@ -1,4 +1,5 @@
 ###Harbour Regular Expressions <a name="TopOfPage"></a>
+[Back To Home](https://github.com/Petewg/harbour-core/wiki)              
 
 Note: functions found below, is a synoptic list, picked out from [Juan Gamero's site](https://github.com/zgamero/sandbox/wiki/X_RegularExpressions) and is cited here for a quick reference. For an extensive documentation about Harbour Regular Expressions please visit his site (click the above link.)
 
@@ -28,4 +29,5 @@ Structure of the array that is returned: `aMatch := { {cFullMatch1 [, cSubMatch1
 If no match found, returned array will be empty. (for details about optional params, refer to Juan's relevant page).
 
 
-[To top](#TopOfPage)
+[Back to top](#Top)         
+[Back To Home](https://github.com/Petewg/harbour-core/wiki)              
