@@ -1,7 +1,6 @@
 ###Harbour Regular Expressions
 
-Note: functions found below, is a synoptic list, picked out from [Juan Gamero's site](https://github.com/zgamero/sandbox/wiki/X_RegularExpressions) and is cited here for a quick reference.        
-For an extensive documentation about Harbour Regular Expressions please visit his site (click the above link.)
+Note: functions found below, is a synoptic list, picked out from [Juan Gamero's site](https://github.com/zgamero/sandbox/wiki/X_RegularExpressions) and is cited here for a quick reference. For an extensive documentation about Harbour Regular Expressions please visit his site (click the above link.)
 
 * **hb_AtX(`<cRegEx>, <cString>, [<lCaseSensitive>], [@<nStart>], [@<nLen>]`) -> cFoundString or NIL**   
 Searches within `<cString>` string for a sub-string matching with `<cRegEx>` regular expression.
@@ -27,3 +26,6 @@ If no match found, the returned array will be empty.
 returns array of arrays with all the matches of the pattern in the string. `<nMaxMatches>` limits the number of matches to be found.        
 Structure of the array that is returned: `aMatch := { {cFullMatch1 [, cSubMatch1, ..., cSubMatchN]}, {...} }`       
 If no match found, returned array will be empty. (for details about optional params, refer to Juan's relevant page).
+
+
+<a href="http://example.com/" target="_blank">Hello, world!</a>
