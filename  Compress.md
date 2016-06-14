@@ -85,7 +85,7 @@ can be used in 'hb_zipFileCreate()' to calculate, *on the fly*, checksum of file
 * **hb_unzipOpen( `cFileName` ) -> hUnzip**        
 
 ---
-###Harbour-core Functions
+###Harbour-core compress functions
 
 * **hb_gzClearErr(`<pGZipStream>`) -> NIL**       
 
