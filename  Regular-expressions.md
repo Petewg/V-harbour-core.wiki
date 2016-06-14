@@ -17,7 +17,7 @@ returns `.T.` if `<uExp>` is a *compiled* regular expression, otherwise `.F.`
 
 * **hb_RegEx(`<hRegEx>|<cRegEx>, <cText> [ , <lCaseSensitive>, <lMultiLine> ]`) -> aMatch**       
 1st param is the matching pattern and can be a compiled (`<hRegEx>`) or a raw (`<cRegEx>`) regular expression.    
-2nd param `<cText>` is the string that is being inspected for matches.    
+2nd param `<cText>` is the string that is being scanned for matches.    
 returns an array of strings with the first full-match text and it’s corresponding sub-matches texts, if any.    
 Structure of the array that is returned: `aMatch := { cFullMatch [, cSubMatch1, ..., cSubMatchN] }`      
 If no match found, the returned array will be empty. 
