@@ -75,4 +75,5 @@ Returns a numeric value which is the position in @<cIntoString>@ where @<cSearch
 Returns the value stored in the last element of @<aArray>@.    
 
 "Back To Home":https://github.com/Petewg/harbour-core/wiki              
+
 [To top](#TopOfPage)
