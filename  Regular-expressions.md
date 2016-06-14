@@ -1,4 +1,4 @@
-###Harbour Regular Expressions
+###Harbour Regular Expressions<a name="headin"></a>
 
 Note: functions found below, is a synoptic list, picked out from [Juan Gamero's site](https://github.com/zgamero/sandbox/wiki/X_RegularExpressions) and is cited here for a quick reference. For an extensive documentation about Harbour Regular Expressions please visit his site (click the above link.)
 
@@ -28,4 +28,4 @@ Structure of the array that is returned: `aMatch := { {cFullMatch1 [, cSubMatch1
 If no match found, returned array will be empty. (for details about optional params, refer to Juan's relevant page).
 
 
-<a href="http://example.com/" target="_blank">Hello, world!</a>
+[To top](#headin)
