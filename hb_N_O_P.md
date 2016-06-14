@@ -16,7 +16,12 @@ returns the character used as separator in a list of paths. It is semicolon `;` 
 returns the character used as path separator; usually backslash `\` on Windows, slash `/` on  \*nixes. Deprecated! Use `hb_ps()` instead.
 
 -----
-* **HB_PIsByRef( `<nParam>` ) -> lIsByRef**         
+* **hb_PathJoin(`<cPathAbsolute>, <cPathRelative>`) -> cResultPath**    
+attempts to, safely, join the given paths to form a unified one. 
+returns: `<cPathRelative>` when it includes a drive letter or starts with a path-list separator or when `<cPathAbsolute>' is empty or not path,       
+otherwise returns `<cPathAbsolute>` properly joined with the `<cPathRelelative>` at the end. Both paths should be ending with path-separators, in order to be joined correctly. (to ensure this, use hb_DirSepAdd() if needed).
+
+* **hb_PIsByRef( `<nParam>` ) -> lIsByRef**         
 returns .T. if the `nParam` is passed by reference.
 
 * **hb_PRead( `<nPipeHandle>, <@cBuffer>, [<nBytes>], [<nTimeOut>]` ) -> nBytesRead**        
@@ -43,4 +48,18 @@ returns the value passed in the `<nParam>` parameter and optionally assigns a ne
 
 * **hb_PWrite( `<nPipeHandle>, <cBuffer>, [<nBytes>], [<nTimeOut>]` ) -> nBytesWritten**     
 
+hb_PathNormalize()
+hb_PathRelativize()
+hb_PCodeVer()
+hb_PIsByRef()
+hb_PopupMenu()
+hb_PRead()
+hb_processClose()
+hb_processOpen()
+hb_processRun()
+hb_processValue()
+hb_ProgName()
+hb_ps()
+hb_PValue()
+hb_PWrite()
 [Back to Home](https://github.com/Petewg/harbour-core/wiki)    
