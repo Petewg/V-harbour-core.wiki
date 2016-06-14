@@ -150,7 +150,7 @@ returns compressed data or NIL on Error.
 
 ---
 ### hbziparc library
-(use of this library is not strongly recommended due to some glitches..)
+(The use of this library is not recommended too much, due to some glitches..)
 * **hb_ZipFile(`<cFile>, <cFileToCompress>|<aFiles>, <nLevel>, <bBlock>, <lOverWrite>, <cPassword>, <lWithPath>, <lWithDrive>, <bFileProgress>`) -> lSuccess**       
 creates a zip file and returns .T. on success, .F. on failure.    
 <u>ARGUMENTS</u>       
