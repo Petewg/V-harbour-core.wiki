@@ -20,7 +20,7 @@ returns the character used as path separator; usually backslash `\` on Windows, 
 attempts to, safely, join the given paths to form a unified one.     
 If `<cPathRelative>` is not string the returned value is null string `""`    
 otherwise,     
-*returns:* `<cPathRelative>` when it includes a drive letter or starts with a path-list separator or when `<cPathAbsolute>` is empty or not path or not string;       
+*returns:* `<cPathRelative>` when it includes a drive letter or starts with a path delimiter (e.g. `:\/`) or when `<cPathAbsolute>` is empty or not path or not string;       
 otherwise,     
 *returns:* `<cPathAbsolute>` properly joined with the `<cPathRelelative>` at the end. Both paths should be ending with path-separators, in order to be joined correctly. (to ensure this, use hb_DirSepAdd() if needed).
 
