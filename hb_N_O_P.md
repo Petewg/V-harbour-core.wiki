@@ -9,6 +9,9 @@ converts a numeric value `nValue` to a timestamp.
 converts a decimal number into a hexadecimal number. You can specify the length of the resulting hexadecimal number with `<nHexDigits>`.
 
 -------
+* **hb_osPathDelimiters() -> cPathDelimiters**       
+returns `\/:` on windows, `/` on *nixes.
+
 * **hb_OsPathListSeparator() -> PathListSeparator**      
 returns the character used as separator in a list of paths. It is semicolon `;` on windows, colon `:` on \*nixes.
 
