@@ -3,9 +3,6 @@
 
 Note: functions found below, is a synoptic list, picked out from [Juan Gamero's site](https://github.com/zgamero/sandbox/wiki/X_RegularExpressions) and is cited here for a quick reference. For an extensive documentation about Harbour Regular Expressions please visit his site (click the above link.)
 
-* **hb_AtX(`<cRegEx>, <cString>, [<lCaseSensitive>], [@<nStart>], [@<nLen>]`) -> cFoundString or NIL**   
-Searches within `<cString>` string for a sub-string matching with `<cRegEx>` regular expression.
-
 * **hb_RegExComp( `<cPattern> [, <lCaseSensitive>, <lMultiLine>]` ) -> pCompRegex**     
 compiles a regular expression pattern.    
 `<cPattern>` is the regular to be compiled.    
@@ -28,6 +25,27 @@ returns array of arrays with all the matches of the pattern in the string. `<nMa
 Structure of the array that is returned: `aMatch := { {cFullMatch1 [, cSubMatch1, ..., cSubMatchN]}, {...} }`       
 If no match found, returned array will be empty. (for details about optional params, refer to Juan's relevant page).
 
+* **hb_RegExLike(`<hRegEx>|<cRegEx>, <cText> [, <lCaseSensitive>] [, <lMultiLine>]`) -> lMatches**     
+returns .T. if a compiled (`<hRegEx>`) or a raw (`<cRegEx>`) regular expression matches the complete content 
+of `<cText>`.
+
+* **hb_RegExHas(`<hRegEx>|<cRegEx>, <cText> [, <lCaseSensitive>] [, <lMultiLine>]`) -> <lMatches**      
+returns .T. if a compiled (`<hRegEx>`) or a raw (`<cRegEx>`) regular expression is found in `<cText>`.
+
+* **hb_RegExSplit(`<hRegEx>|<cRegEx>, <cText> [, <lCaseSensitive>] [, <lMultiLine>] [, <nMaxMatches>]`) -> aChunks**   
+returns an array of strings where each element is the sub-string between matches. 
+In other words, each match of the pattern in `<cText>` will act as a separator and 
+the text not included in the match will be returned.     
+`<nMaxMatches>` are the maximum matches allowed as separators after wich there won’t be any more matches. 
+If `<nMaxMatches>` is not specified, there is no limit for separators matching.
+
+* **hb_RegExAtX(`<hRegEx>|<cRegEx>, <cText> [, <lCaseSensitive>] [, <lMultiLine>]`) -> aMatch**     
+Returns an array with the first match and the corresponding sub-matches (if any) with the starting 
+and ending position of each one (absolute positions in `<cText>`).
+
+* **hb_AtX(`<cRegEx>, <cString>, [<lCaseSensitive>], [@<nStart>], [@<nLen>]`) -> cFoundString|NIL**   
+searches within `<cString>` string for a sub-string matching with `<cRegEx>` regular expression.
+Returns `cFoundString` if found, otherwise `NIL`
 
 [Back to top](#Top)         
 [Back To Home](https://github.com/Petewg/harbour-core/wiki)              
