@@ -57,7 +57,8 @@ sets the extension `<cExt>` of `<cFileName>` replacing the old one (if any).
 sets the extension `<cDefExt>` of `<cFileName>` only when it has no extension. doesn't replace an existent extension.
 
 * **hb_FNameMerge(`<cPath>, <cFileName>, <cFileExtension>`) -> cMergedName**         
-merges `<cPath>, <cFileName>, <cFileExtension>` and returns produced name.
+merges `<cPath>, <cFileName>, <cFileExtension>` and returns produced name. (It's the inverse of hb_FNameSplit()).    
+NOTE: The validity of parameters passed are not checked, which means any invalid path, filename or extension will give invalid result.
 
 * **hb_FNameName(`<cFileName>`) -> cName**           
 returns bare name of `<cFileName>`, that is, without path and extension.
@@ -65,8 +66,14 @@ returns bare name of `<cFileName>`, that is, without path and extension.
 * **hb_FNameNameExt(`<cFileName>`) -> cNameExt**          
 returns the full name of `<cFileName>`, that is, the file name with extension (if any) but without path.
 
-* **hb_FNameSplit(`<cFileName>`, [@cFullDirWithDrive], [@cName], [@cExt], [@cDriveLetter]`) -> NIL**   
-splits out the `<cFileName>` and fills corresponding variables, being passed by reference, with each separate component.
+* **hb_FNameSplit(`<cFileName>`, [@cFullPathWithDrive], [@cName], [@cExt], [@cDriveLetter]`) -> NIL**   
+splits out the `<cFileName>` and fills corresponding variables, being passed by reference, with each separate component. (It's the inverse of hb_FNameMerge()).      
+After execution and provided that relevant parameters have been passed by reference, they will be:      
+`cFullPathWithDrive` = Full path with drive letter in front and a path-separator at end.      
+`cName` = File name without extension.       
+`cExt` = extension of filename, if any.     
+`cDriveLetter` = the drive letter as a single character without drive-delimiter (`:` in windows)       
+NOTE: The validity of `<cFileName>` is not checked, which means incorrectly formed or invalid filenames will give invalid results (effect mainly seen in cFullPathWithDrive content).
 
 * **hb_ForNext(`[<nStart>], <nEnd>|<bEnd>, <bCode> [, nStep ]`) -> NIL|nEnd**        
 It's similar to `for()` function in C language. Executes (evaluates) iteratively `<bCode>` code-block until iteration counter reach `<nEnd>`, starting from `<nStart>`. `<bCode>` receives the `nCounter` of the For...Next loop as a parameter. If, instead of `nEnd`, `bEnd` code-block passed as 2nd parameter, it is evaluated first and the value returned by evaluation is used as `<nEnd>`. This means that `bEnd` should return numeric value, otherwise the function will exit immediately, without neither warning or error. When needed, the value returned by hb_ForNext() can be examined to identify the result of `bEnd`.             
