@@ -28,7 +28,7 @@ converts a numeric value to an integer by truncating (not rounding) all digits t
 returns TRUE if leftmost char of <cString> is an alphabet character i.e. not a number, punctuation, control etc.
 
 * **IsColor() -> lBoolean**      
-"once upon a time, was a little B/W monitor..." that was returning FALSE!
+"once upon a time, was a little, doggy B/W monitor..." that was answering FALSE!
 
 * **IsColour() -> lBoolean**      
 (same story as above -british version tho.)
