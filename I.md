@@ -25,7 +25,7 @@ Returns an integer value from `-39` to `386` for keyboard events and integer val
 
 
 * **Int( `<nExp>` ) -> nInteger**         
-converts a numeric value to an integer by truncating (but not rounding) all of its decimal digits (if any).
+returns the integer part of a numeric value, by truncating (but not rounding) all of its decimal digits (if any). The decimal part is lost.
 
 * **IsAlpha(`<cString>`) -> lBoolean**       
 returns TRUE if leftmost char of <cString> is an alphabet character i.e. not a number, punctuation, control etc.
