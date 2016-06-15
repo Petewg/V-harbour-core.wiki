@@ -3,8 +3,8 @@
 
 * **IIf(`<lCondition>, <expTrue>, <expFalse>`) -> Value**     
 returns `<expTrue>` if `<lCondition>` is TRUE otherwise returns `<expFalse>`.        
-(Similar to ternary operator `?:` in `C` language).     
-f.e. *`Iif( File("foo.bar" ), "File <foo.bar> exists.", "File <foo.bar> not found!" )`*
+f.e. *`Iif( File( "foo.bar" ), "File <foo.bar> exists.", "File <foo.bar> not found!" )`*     
+(Similar to ternary operator `?:` in `C` language).
 
 * **IndexExt() -> cExtension**    
 
