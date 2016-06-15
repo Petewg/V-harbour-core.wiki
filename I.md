@@ -18,8 +18,12 @@ returns the key expression of a specified index.
 * **IndexOrd() -> nOrder**    
 returns the ordinal position of the controlling index or `0` if no index or database is open in the work area.
 
-* **Inkey(`[<nSeconds>]`) -> nInkeyCode**    
-extracts and returns the next key code from the Harbour keyboard buffer.
+* **Inkey(`[<nSeconds>] [,<nEventMask>]`) -> nInkeyCode**  
+`<nSeconds>` specifies the number of seconds waiting for a keypress or mouse event. Values in increments as small as one-tenth of a second can be specified. Specifying `0` (zero) halts the program until a key is pressed or an unmasked event occurs.  If <nSeconds> is omitted, function returns immediately, i.e. does not wait for a keypress or mouse event.       
+`<nEventMask>` specifies which events should be returned.  If `<nEventMask>` is omitted, the value represented by the
+SET EVENTMASK command will be used.  If there is no SET EVENTMASK command issued, the default value that will be used is 128 (keyboard events only).    
+Returns an integer value from `-39` to `386` for keyboard events and integer values from `1001` to `1007` for mouse events. This value identifies either the key extracted from the keyboard buffer or the  mouse event that last occurred. If the keyboard buffer is empty, and no mouse events are taking place, returns `0`. Returns values for all ASCII characters, Function keys (Fn), Alt+Function, Ctrl+Function, Alt+Letter, and Ctrl+Letter key combinations.
+
 
 * **Int( `<nExp>` ) -> nInteger**         
 converts a numeric value to an integer by truncating (not rounding) all digits to the right of the decimal point.
