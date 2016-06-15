@@ -7,8 +7,13 @@ f.e. *`Iif(File( "foo.bar" ), "File <foo.bar> exists.", "File <foo.bar> not foun
 (Similar to ternary operator `?:` in `C` language).
 
 * **IndexExt() -> cExtension**    
+returns the default index extension depending on RDD currently selected/used. f.e. it will return `".ntx"` if `DBFNTX` RDD is in use, `".cdx"` for `DFBCDX` et.c.     
+It's same as  `ordBagExt()` which, preferably, may be used instead.
 
-* **IndexKey( `nOrder` ) -> cKeyExp**        
+* **IndexKey( `<nOrder>` ) -> cKeyExp**        
+returns the key expression of a specified index.     
+`<nOrder>` is the ordinal position of the index in the list of opened index files for the current work area. A `0` (zero) value for `<nOrder>` denotes the current controlling index. If there is no corresponding index or if no database is in use, a null string (`""`) returned.  ( See also *ordKey()* function for more options. )
+
 
 * **IndexOrd() -> nOrder**    
 returns the ordinal position of the controlling index or `0` if no index or database is open in the work area.
