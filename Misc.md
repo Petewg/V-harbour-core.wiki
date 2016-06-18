@@ -1,5 +1,7 @@
 * [[ Compress]]           
 
+* [[ Harbour socket API]]
+
 * [[ Serial communication API]]
 
 * [[ Harbour INET API]]
