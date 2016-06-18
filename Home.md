@@ -6,7 +6,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | [**`hb_F `**](https://github.com/Petewg/harbour-core/wiki/hb_F) | [**`hb_G `**](https://github.com/Petewg/harbour-core/wiki/hb_G) | [**`hb_H `**](https://github.com/Petewg/harbour-core/wiki/hb_H) | [**`hb_I `**](https://github.com/Petewg/harbour-core/wiki/hb_I) | [**`hb_J_K `**](https://github.com/Petewg/harbour-core/wiki/hb_J_K) |
 | [**`hb_L_M `**](https://github.com/Petewg/harbour-core/wiki/hb_L_M) | [**`hb_N_O_P `**](https://github.com/Petewg/harbour-core/wiki/hb_N_O_P) | [**`hb_R `**](https://github.com/Petewg/harbour-core/wiki/hb_R) | [**`hb_S `**](https://github.com/Petewg/harbour-core/wiki/hb_S) | [**`hb_T `**](https://github.com/Petewg/harbour-core/wiki/hb_T)  | 
-|[**`hb_U `**](https://github.com/Petewg/harbour-core/wiki/hb_U)|[**`hb_V `**](https://github.com/Petewg/harbour-core/wiki/hb_V) |[**`hb_W `**](https://github.com/Petewg/harbour-core/wiki/hb_W) |[**`Miscellaneous`**](https://github.com/Petewg/harbour-core/wiki/Misc)|
+|[**`hb_U `**](https://github.com/Petewg/harbour-core/wiki/hb_U)|[**`hb_V `**](https://github.com/Petewg/harbour-core/wiki/hb_V) |[**`hb_W `**](https://github.com/Petewg/harbour-core/wiki/hb_W) |[**`Miscellaneous`**](https://github.com/Petewg/harbour-core/wiki/ Miscellaneous)|
 
 ---
 |[**`A functions`**](https://github.com/Petewg/harbour-core/wiki/A)| [**`B functions`**](https://github.com/Petewg/harbour-core/wiki/B)| [**`C functions`**](https://github.com/Petewg/harbour-core/wiki/C)| [**`D functions`**](https://github.com/Petewg/harbour-core/wiki/D)| 
