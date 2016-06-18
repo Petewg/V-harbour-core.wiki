@@ -1,6 +1,6 @@
 * [[ Compress]]           
 
-* [[ Harbour socket API]]
+* [[ Harbour Socket API]]
 
 * [[ Serial communication API]]
 
