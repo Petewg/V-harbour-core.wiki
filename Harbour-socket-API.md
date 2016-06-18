@@ -1,3 +1,4 @@
+###Harbour Socket API
 
 [Back To Home](https://github.com/Petewg/harbour-core/wiki)              
 * **hb_socketGetError() -> nSocketError**
