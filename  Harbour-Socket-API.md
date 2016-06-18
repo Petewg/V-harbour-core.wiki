@@ -2,7 +2,7 @@
 
 [Back To Home](https://github.com/Petewg/harbour-core/wiki)              
 
-TODO: Add brief descriptions. (little to nothing have been found so far - *help is needed...*)
+TODO: Add brief descriptions. (little to nothing docs have been found so far - *help is needed...*)
 * **hb_socketGetError() -> nSocketError**
 
 * **hb_socketGetError() -> nSocketError**
