@@ -19,7 +19,7 @@ TODO: Add brief descriptions. (little to nothing have been found so far - *help 
 
 * **hb_socketClose( `hSocket` ) -> nSuccess**
 
-* **hb_socketsSutdown( `hSocket, [nMode = HB_SOCKET_SHUT_RDWR]` ) -> nSuccess**
+* **hb_socketsShutdown( `hSocket, [nMode = HB_SOCKET_SHUT_RDWR]` ) -> nSuccess**
 
 * **hb_socketBind( `hSocket, aAddr` ) -> nSuccess**
 
