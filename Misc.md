@@ -2,11 +2,11 @@
 
 * [[ Harbour Socket API]]
 
-* [[ Serial communication API]]
+* [[ Serial Communication API]]
 
 * [[ Harbour INET API]]
 
-* [[ Regular expressions]]
+* [[ Regular Expressions]]
 
 
 [Back to Home](https://github.com/Petewg/harbour-core/wiki)     
