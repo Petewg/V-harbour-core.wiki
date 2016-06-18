@@ -1,6 +1,8 @@
 ###Harbour Socket API
 
 [Back To Home](https://github.com/Petewg/harbour-core/wiki)              
+
+TODO: Add brief descriptions. (little to nothing have been found so far - *help wanted!*)
 * **hb_socketGetError() -> nSocketError**
 
 * **hb_socketGetError() -> nSocketError**
