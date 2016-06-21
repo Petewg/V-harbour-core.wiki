@@ -1,11 +1,15 @@
 [Back to Home](https://github.com/Petewg/harbour-core/wiki)    
-* **hb_NtoS(` <nNumber> `) -> cSstring**      
+
+* **hb_ntoc( `<nValue>` ) -> cValue**     
+it converts numeric value to string trying to keep all significant digits in double numbers.
+
+* **hb_ntos(` <nValue> `) -> cSstring**      
 converts any numeric value to a string, trimming all the surplus spaces, equivalent to 'LTrim(Str( nNumber ))'.
 
 * **hb_NtoT(` <nValue> `) -> tTimeStamp**      
 converts a numeric value `nValue` to a timestamp.
 
-* **hb_NumToHex(` <nNumber> [, <nHexDigits> ] `) -> cHexNumber**      
+* **hb_NumToHex(` <nDecNumber> [, <nHexDigits> ] `) -> cHexNumber**      
 converts a decimal number into a hexadecimal number. You can specify the length of the resulting hexadecimal number with `<nHexDigits>`.
 
 -------
