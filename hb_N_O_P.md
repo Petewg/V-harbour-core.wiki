@@ -1,10 +1,13 @@
 [Back to Home](https://github.com/Petewg/harbour-core/wiki)    
 
 * **hb_ntoc( `<nValue>` ) -> cValue**     
-it converts numeric value to string trying to keep all significant digits in double numbers.
+it converts numeric value to string trying to keep all significant digits in double numbers.      
+Returns converted value or `null` string, if the nValue passed is not numeric (or not passed).       
+(new function, available after [2016-06-20 commit, revision: 19525](https://github.com/harbour/core/commit/6df7fc613290427f49d24f08fef6836d374e9eb4))
 
 * **hb_ntos(` <nValue> `) -> cSstring**      
-converts any numeric value to a string, trimming all the surplus spaces, equivalent to 'LTrim(Str( nNumber ))'.
+converts any numeric value to a string, trimming all the surplus spaces, equivalent to 'LTrim(Str( nNumber ))'.   
+Returns converted value or `null` string, if the nValue passed is not numeric (or not passed).     
 
 * **hb_NtoT(` <nValue> `) -> tTimeStamp**      
 converts a numeric value `nValue` to a timestamp.
