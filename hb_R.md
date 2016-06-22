@@ -23,8 +23,10 @@ scans (right to left) for `<uValue>` into `<aArray>` and returns `<nPosition>` o
 * **hb_RAt( `<cSearchFor>, <cIntoString>, [<nStart>], [<nEnd>]` ) -> nPosition**       
 It finds the last (rightmost) match of `<cSearchFor>` into `<cIntoString>` in the range `<nStart>`-`<nEnd>`. IOW, the search is performed from the right to left.
 
-* **hb_RDDInfo( `<nConstandIndex>, [<xNewSetting>], [<xcRDDName>], [<nConnection>]` ) -> cCurrentRDDInfo**     
-returns various useful infos regarding RRD used. (for Info constants see dbinfo.ch)
+* **hb_rddInfo( `<nConstandIndex>, [<xNewSetting>], [<xcRDDName>], [<nConnection>]` ) -> xCurrentRDDInfo**     
+retrieves and optionally sets configuration settings for RDD used.    
+For a complete list of settings refer to `dbinfo.ch`. Not all settings are supported by all RDDs.        
+Returns the current setting, i.e. the value which is / was current, *before* the new setting, (if any applied).
 
 * **hb_releaseCPU() -> NIL**        
 release a CPU time slice. (further documentation/explanation needed..)
