@@ -23,13 +23,13 @@ scans (right to left) for `<uValue>` into `<aArray>` and returns `<nPosition>` o
 * **hb_RAt( `<cSearchFor>, <cIntoString>, [<nStart>], [<nEnd>]` ) -> nPosition**       
 It finds the last (rightmost) match of `<cSearchFor>` into `<cIntoString>` in the range `<nStart>`-`<nEnd>`. IOW, the search is performed from the right to left.
 
-* **hb_rddInfo( `<nConstandIndex>, [<xNewSetting>], [<xcRDDName>], [<nConnection>]` ) -> xCurrentRDDInfo**     
+* **hb_rddInfo( `<nConstandIndex>, [<xNewSetting>], [<xcRDDName>], [<nConnection>]` ) -> xCurrentSetting**     
 retrieves and optionally sets configuration settings for RDD used.    
 For a complete list of settings refer to `dbinfo.ch`. Not all settings are supported by all RDDs.        
-Returns the current setting, i.e. the value which is / was current, *before* the new setting, (if any applied).
+Returns the current setting, i.e. the value which is / was current, *before* the new setting (if any) applied.
 
 * **hb_releaseCPU() -> NIL**        
-release a CPU time slice. (further documentation/explanation needed..)
+release a CPU time slice. causes current thread (or application) to relinquish the remainder of its time slice (and become stalled (un-runnable) for about 20 milliseconds).
 
 * **hb_Run( `<cCommand>` ) -> nErrorLevel**     
 returns the exit-code (or OS errorlevel) that results by executing (running) of `<cCommand>`.
