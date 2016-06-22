@@ -1,5 +1,6 @@
 ### Multi threading
-*for a quite detailed reference about Harbour multithreading programming, see* [Alexander's Kresin pages.](http://www.kresin.ru/en/hrbfaq_3.html#Doc11)        
+*for a quite detailed reference about Harbour multi thread programming, see* [Alexander's Kresin pages.](http://www.kresin.ru/en/hrbfaq_3.html#Doc11).      
+Also refer to **Harbour\doc\xhb-diff.txt,** ---section *MULTI THREAD SUPPORT* and forwards---.       
 
 * **hb_threadStart(`[<nThreadAttrs>], <@sStart()>|<bStart>|<cStart> [, <params,...>]` ) -> pThreadID**    
 
@@ -22,6 +23,8 @@
 * **hb_threadOnce(`@<onceControl> [, <bAction>|<@sAction()>]` ) -> lFirstCall**   
 
 * **hb_threadOnceInit(`@<item>, <value>`) -> lInitialized**       
+
+* **__vmCountThreads(`[@<nStacks>], [@<nThreads>]`) -> nThreads**     
 
 * **hb_mutexCreate() -> pMutex**       
 
