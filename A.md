@@ -6,7 +6,7 @@ adds an element to the end of `<aArray>` and assigns the value `<xValue>` to thi
 returns the absolute value of the passed argument. The result is always greater than or equal to `0` (zero).
 
 * **AChoice(`<nTop>, <nLeft>, <nBottom>, <nRight>, <acMenuItems>, [<alSelectableItems>/<lSelectableItems>], [<cUserFunction>/<bUserBlock>], [<nInitialItem>], [<nWindowRow>]`) -> nItemSelected**       
-displays a pop-up menu withe selectable menu-items. Returns the n-MenuItem selected, or `0` (zero) if no selection  made (e.g. the `Esc` key pressed).
+displays a pop-up menu with selectable menu-items. Returns the n-MenuItem selected, or `0` (zero) if no selection  made (e.g. the `Esc` key pressed).
 
 
 * **AClone( `<aSource>` ) -> aDuplicate**       
