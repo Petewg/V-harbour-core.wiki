@@ -29,7 +29,7 @@ For a complete list of settings refer to `dbinfo.ch`. Not all settings are suppo
 Returns the current setting, i.e. the value which is / was current, *before* the new setting (if any) applied.
 
 * **hb_releaseCPU() -> NIL**        
-releases a CPU time slice. causes current thread (or application) to relinquish the remainder of its time slice, becoming un-runnable (stop running) for about 20 milliseconds.
+releases a CPU time slice, that is, causes current thread (or application) to relinquish the remainder of its time slice, becoming un-runnable (stop running) for about 20 milliseconds (32 on OS/2).
 
 * **hb_Run( `<cCommand>` ) -> nErrorLevel**     
 returns the exit-code (or OS errorlevel) that results by executing (running) of `<cCommand>`.
