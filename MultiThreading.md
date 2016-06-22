@@ -1,6 +1,5 @@
 ### Multi threading
-*for a quite detailed reference about Harbour multi thread programming, see* [Alexander's Kresin pages.](http://www.kresin.ru/en/hrbfaq_3.html#Doc11).      
-Also refer to **Harbour\doc\xhb-diff.txt,** ---section *MULTI THREAD SUPPORT* and forwards---.       
+*for a quite detailed reference about Harbour multi thread programming, see* [Alexander's Kresin pages.](http://www.kresin.ru/en/hrbfaq_3.html#Doc11).  Also refer to **Harbour\doc\xhb-diff.txt,** ---section *MULTI THREAD SUPPORT* and forwards---.       
 
 * **hb_threadStart(`[<nThreadAttrs>], <@sStart()>|<bStart>|<cStart> [, <params,...>]` ) -> pThreadID**    
 
