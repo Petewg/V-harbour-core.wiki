@@ -40,11 +40,14 @@ returns the number of active threads.
 
 * **hb_mutexCreate() -> pMutex**       
 creates [<u>a mutex</u>](http://stackoverflow.com/questions/34524/what-is-a-mutex) and returns its handle (pointer).    
-In general, a *mutex* is a kind of a *flag* visible and respected by all running threads. It used by a thread (which holds the mutex by locking it) to "inform" the other threads, that it is entering into a critical stage during which it will use (and may alter!) some shared resources (usually variables having application-wide scope) and because of this, they do not permitted accessing/utilizing of those resources, therefore have to wait until the mutex be unlocked. This mechanism prevents the so called "race conditions" that may happen in a multi-threading application.
+In general, a *mutex* is a kind of a *flag* visible and respected by all running threads. It used by a thread (which holds the mutex by locking it) to "inform" the other threads, that it is entering into a critical stage during which it will use and probably alter(!) some shared resources (usually variables with application-wide scope) and because of this, they do not permitted accessing/utilizing of those resources, therefore have to wait until the mutex be unlocked. This mechanism prevents the so called ["race conditions"](http://stackoverflow.com/questions/34510/what-is-a-race-condition) that may happen in a multi-threading application.
 
 * **hb_mutexLock(`<pMutex> [, <nTimeOut>]`) -> lLocked**      
+locks the `<pMutex>` for the thread that invokes the lock. Practically this means that the thread will have exclusive access of any shared resource contained in the code following the mutex-locking, until either explicitly unlocks the mutex (by 'hb_mutexUnlock()')  or the `<nTimeOut>` (in milliseconds) elapsed.    
+Returns .T. on successful locking, .F. otherwise.
 
 * **hb_mutexUnlock(`<pMutex>`) -> lOK**       
+unlocks a previously locked mutex. Returns .T. on successful unlocking, .F. otherwise.
 
 * **hb_mutexNotify(`<pMutex> [, <xVal>]`) -> NIL**        
 
@@ -59,6 +62,6 @@ In general, a *mutex* is a kind of a *flag* visible and respected by all running
 * **hb_mutexQueueInfo(`<pMutex>, [ @<nWaitersCount>] [, @<nQueueLength>]`) -> .T.**      
 
 * **hb_mtvm() -> lMultiThreadVM**  
-checks if the application is multi-thread ready (i.e. it is compiled with `-mt` switch).
+checks if the application is multi-thread ready, which, btw, can be achieved by compiling with `-mt` switch.
 
 
