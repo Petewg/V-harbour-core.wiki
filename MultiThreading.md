@@ -6,7 +6,7 @@ attempts to create a new thread and start executing the code specified by `<@sSt
 Returns either a `pointer` to the newly created thread or `NIL` on failure. 
 
 * **hb_threadSelf() -> pThreadID> | NIL**  
-returns either the `pointer` of thread from which it is the 'hb_threadSelf()' invoked or `NIL` if this pointer happens to be NULL. 
+returns either the `pointer` of thread, from inside which, it is invoked or `NIL` if this pointer happens to be NULL. 
 
 * **hb_threadID(`[<pThreadID>]`) -> nThreadNo**        
 returns the numeric ID of the the current or `<pThreadID>` thread into the threads' stack. 
@@ -15,14 +15,21 @@ returns the numeric ID of the the current or `<pThreadID>` thread into the threa
 suspends execution of the current thread, until the thread pointed by `<pThreadID>` ends executing (exit). If `@<xRetCode>` passed (by reference), obtains the exit (?) code of that thread.
 
 * **hb_threadDetach(`<pThreadID>`) -> lOK**        
+detaches (disconnects) the `<pThreadID>` thread from current process, leaving it running separately. it will release all of its resources automatically upon ending running.
 
 * **hb_threadQuitRequest(`<pThreadID>`) -> lOK**      
+sends a QUIT request to given `<pThreadID>` thread, while suspends the current thread, waiting for the implementation of request.
 
 * **hb_threadTerminateAll() -> NIL**      
+sends to all threads a request to complete (terminate) their running and waits till it happens. It can be called only from the main thread. 
 
 * **hb_threadWaitForAll() -> NIL**     
+waits until all the threads have finished running. 
 
-* **hb_threadWait(`<pThreadID>|<apThreadID>, [<nTimeOut>] [, <lAll>]`) -> nThreadNo | nThreadCount | 0**     
+
+* **hb_threadWait(`<pThreadID>|<apThreadID>, [<nTimeOut>] [, <lAll>]`) -> `nThreadNo | nThreadCount | 0`**     
+waits `<nTimeOut>` seconds (or unlimited period of time, if no time-out specified) for the completion of either the `<pThreadID>` thread, or `one` of the threads in the array of pointers `<apThreadID>`, or `all` the threads of this array when `<lAll>`==.T.   
+returns the `ID` number of the thread completed, or the total number of the threads completed in the given period (if `<lAll>`==.T.) or `0` (zero) if none completed and the time-out has elapsed.
 
 * **hb_threadOnce(`@<onceControl> [, <bAction>|<@sAction()>]` ) -> lFirstCall**   
 
@@ -48,5 +55,7 @@ suspends execution of the current thread, until the thread pointed by `<pThreadI
 
 * **hb_mutexQueueInfo(`<pMutex>, [ @<nWaitersCount>] [, @<nQueueLength>]`) -> .T.**      
 
-* **hb_mtvm() -> lMultiThreadVM**       
+* **hb_mtvm() -> lMultiThreadVM**  
+checks if the application is multi-thread ready (i.e. it is compiled with `-mt` switch).
+
 
