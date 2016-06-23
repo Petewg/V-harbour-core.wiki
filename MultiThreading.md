@@ -18,7 +18,7 @@ suspends execution of the current thread, until the thread pointed by `<pThreadI
 detaches (disconnects) the `<pThreadID>` thread from current process, leaving it running separately. it will release all of its resources automatically upon ending running.
 
 * **hb_threadQuitRequest(`<pThreadID>`) -> lOK**      
-sends a QUIT request to given `<pThreadID>` thread, while suspends the current thread, waiting for the implementation of request.
+sends a QUIT request to given `<pThreadID>` thread, while suspends the current thread, waiting for the implementation of request (that is, the termination of `<pThreadID>` thread).
 
 * **hb_threadTerminateAll() -> NIL**      
 sends to all threads a request to complete (terminate) their running and waits till it happens. It can be called only from the main thread. 
@@ -36,8 +36,11 @@ Returns the `ID` number of the thread completed, or the total number of the thre
 * **hb_threadOnceInit(`@<item>, <value>`) -> lInitialized**       
 
 * **__vmCountThreads(`[@<nStacks>], [@<nThreads>]`) -> nThreads**     
+returns the number of active threads.
 
 * **hb_mutexCreate() -> pMutex**       
+creates [<u>a mutex</u>](http://stackoverflow.com/questions/34524/what-is-a-mutex) and returns its handle (pointer).    
+In general, a *mutex* is a kind of a *flag* visible and respected by all running threads. It used by a thread (which holds the mutex by locking it) to "inform" the other threads, that it is entering into a critical stage during which it will use (and may alter!) some shared resources (usually variables having application-wide scope) and because of this, they do not permitted accessing/utilizing of those resources, therefore have to wait until the mutex be unlocked. This mechanism prevents the so called "race conditions" that may happen in a multi-threading application.
 
 * **hb_mutexLock(`<pMutex> [, <nTimeOut>]`) -> lLocked**      
 
