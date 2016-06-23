@@ -28,8 +28,8 @@ waits until all the threads have finished running.
 
 
 * **hb_threadWait(`<pThreadID>|<apThreadID>, [<nTimeOut>] [, <lAll>]`) -> `nThreadNo | nThreadCount | 0`**     
-waits `<nTimeOut>` seconds (or unlimited period of time, if no time-out specified) for the completion of either the `<pThreadID>` thread, or `one` of the threads in the array of pointers `<apThreadID>`, or `all` the threads of this array when `<lAll>`==.T.   
-returns the `ID` number of the thread completed, or the total number of the threads completed in the given period (if `<lAll>`==.T.) or `0` (zero) if none completed and the time-out has elapsed.
+suspends execution of the current thread for `<nTimeOut>` seconds (or forever, if no time-out specified), waiting for the completion of either the `<pThreadID>` thread, or `one` of the threads in the array of pointers `<apThreadID>`, or `all` the threads of that array when `<lAll>` passed as `.T.`.   
+Returns the `ID` number of the thread completed, or the total number of the threads completed in the given period (if `<lAll>`==.T.) or `0` (zero) if none completed and the time-out has elapsed.
 
 * **hb_threadOnce(`@<onceControl> [, <bAction>|<@sAction()>]` ) -> lFirstCall**   
 
