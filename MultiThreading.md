@@ -6,22 +6,22 @@ attempts to create a new thread and start executing the code specified by `<@sSt
 Returns either a `pointer` to the newly created thread or `NIL` on failure. 
 
 * **hb_threadSelf() -> pThreadID> | NIL**  
-returns either the `pointer` of thread, from inside which, it is invoked or `NIL` if this pointer happens to be NULL. 
+returns either the `pointer` of thread, from inside which, this function is invoked or `NIL` if this pointer happens to be NULL. 
 
 * **hb_threadID(`[<pThreadID>]`) -> nThreadNo**        
 returns the numeric ID of the the current or `<pThreadID>` thread into the threads' stack. 
 
 * **hb_threadJoin(`<pThreadID> [, @<xRetCode>]`) -> lOK**    
-suspends execution of the current thread, until the thread pointed by `<pThreadID>` ends executing (exit). If `@<xRetCode>` passed (by reference), obtains the exit (?) code of that thread.
+suspends execution of the current thread, until the thread pointed by `<pThreadID>` ends executing (exit). If `@<xRetCode>` passed (by reference), obtains the exit (?) code of the joined thread.
 
 * **hb_threadDetach(`<pThreadID>`) -> lOK**        
-detaches (disconnects) the `<pThreadID>` thread from current process, leaving it running separately. it will release all of its resources automatically upon ending running.
+detaches (disconnects) the `<pThreadID>` thread from current process, leaving it running separately. Detached thread will release all of its resources automatically upon ending running.
 
 * **hb_threadQuitRequest(`<pThreadID>`) -> lOK**      
-sends a QUIT request to given `<pThreadID>` thread, while suspends the current thread, waiting for the implementation of request (that is, the termination of `<pThreadID>` thread).
+sends a QUIT request to given `<pThreadID>` (child) thread, while suspends the execution of current (sender) thread, waiting for the implementation of request (that is, the termination of `<pThreadID>` thread).
 
 * **hb_threadTerminateAll() -> NIL**      
-sends to all threads a request to complete (terminate) their running and waits till it happens. It can be called only from the main thread. 
+sends to all threads a request to complete (terminate) their running and waits until it happens. It can be called only from the main thread. 
 
 * **hb_threadWaitForAll() -> NIL**     
 waits until all the threads have finished running. 
