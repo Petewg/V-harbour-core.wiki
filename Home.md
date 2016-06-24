@@ -18,4 +18,4 @@
 |[**`U functions`**](https://github.com/Petewg/harbour-core/wiki/U)| [**`V functions`**](https://github.com/Petewg/harbour-core/wiki/V)| [**`W functions`**](https://github.com/Petewg/harbour-core/wiki/W)| [**`X functions`**](https://github.com/Petewg/harbour-core/wiki/X)|
 |[**`Y functions`**](https://github.com/Petewg/harbour-core/wiki/Y)| [`Z functions`](https://github.com/Petewg/harbour-core/wiki/Z) 
 
-* [**Documents of interest and references**](https://github.com/Petewg/harbour-core/wiki/References)
+* [**Documents of interest and references**](https://github.com/Petewg/harbour-core/wiki/ References)
