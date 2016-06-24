@@ -25,4 +25,4 @@ name to symbol
 pointer to name
 
 * **__dynsVerify() -> nResult**     
-internal function used to debug dynamic symbol integrity. `0`=Ok, `< 0`=Problem?
+internal function used to debug dynamic symbol integrity. Returns `0`=Ok, `< 0`=Problem?
