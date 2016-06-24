@@ -9,7 +9,6 @@
 | [**`hb_L_M `**](https://github.com/Petewg/harbour-core/wiki/hb_L_M) | [**`hb_N_O `**](https://github.com/Petewg/harbour-core/wiki/hb_N_O)| [**`hb_P `**](https://github.com/Petewg/harbour-core/wiki/hb_P) | [**`hb_R `**](https://github.com/Petewg/harbour-core/wiki/hb_R) | [**`hb_S `**](https://github.com/Petewg/harbour-core/wiki/hb_S) | 
 |[**`hb_T `**](https://github.com/Petewg/harbour-core/wiki/hb_T) | [**`hb_U `**](https://github.com/Petewg/harbour-core/wiki/hb_U)|[**`hb_V `**](https://github.com/Petewg/harbour-core/wiki/hb_V) |[**`hb_W `**](https://github.com/Petewg/harbour-core/wiki/hb_W) |[**`Miscellaneous`**](https://github.com/Petewg/harbour-core/wiki/Miscellaneous)|
 
----
 |[**`A functions`**](https://github.com/Petewg/harbour-core/wiki/A)| [**`B functions`**](https://github.com/Petewg/harbour-core/wiki/B)| [**`C functions`**](https://github.com/Petewg/harbour-core/wiki/C)| [**`D functions`**](https://github.com/Petewg/harbour-core/wiki/D)| 
 | :--- | :--- | :--- | :--- | :--- |
 |[**`E functions`**](https://github.com/Petewg/harbour-core/wiki/E)|[**`F functions`**](https://github.com/Petewg/harbour-core/wiki/F)|[**`G functions`**](https://github.com/Petewg/harbour-core/wiki/G)| [**`H functions`**](https://github.com/Petewg/harbour-core/wiki/H)|
@@ -18,3 +17,5 @@
 |[**`Q functions`**](https://github.com/Petewg/harbour-core/wiki/PQ)| [`R functions`](https://github.com/Petewg/harbour-core/wiki/R)| [**`S functions`**](https://github.com/Petewg/harbour-core/wiki/S)| [**`T functions`**](https://github.com/Petewg/harbour-core/wiki/T)| 
 |[**`U functions`**](https://github.com/Petewg/harbour-core/wiki/U)| [**`V functions`**](https://github.com/Petewg/harbour-core/wiki/V)| [**`W functions`**](https://github.com/Petewg/harbour-core/wiki/W)| [**`X functions`**](https://github.com/Petewg/harbour-core/wiki/X)|
 |[**`Y functions`**](https://github.com/Petewg/harbour-core/wiki/Y)| [`Z functions`](https://github.com/Petewg/harbour-core/wiki/Z) 
+
+* [**Documents of interest and references**](https://github.com/Petewg/harbour-core/wiki/References)
