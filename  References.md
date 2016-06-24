@@ -1,15 +1,13 @@
 <u>**Must read**</u> documents found into Harbour repository
  * **ChangeLog.txt**    
-(9+ Mbytes and more than 16 years harbour development/evolution logging file)
-
+Some 9+ Mbytes of text and more than 16 years of harbour development/evolution logging file.     
+[(see also the on-line version in Harbour repository at GitHub)](https://raw.githubusercontent.com/harbour/core/master/ChangeLog.txt)
  * **doc/xhb-diff.txt**    
- (differences between official Harbour-project and xHarbour fork (along with references to Cl*pper and other xBase dialects) with important documenting records, mostly written/maintained by Przemyslaw Czerpak)
-
- * **doc/oldnews.txt**    
-   (possibly 'old' but 'worth read' notes)
-
+differences between official Harbour-project and xHarbour fork (along with references to Cl*pper and other xBase dialects) with several high-elucidatory and instructive chapters, mostly written/maintained by Przemyslaw Czerpak.   
+[(read it on-line at GitHub)](https://raw.githubusercontent.com/harbour/core/master/doc/xhb-diff.txt)
  * **doc/en/1stread.txt**    
-(as well as, **every `.txt`** found into `Harbour/doc/en/*` and into `Harbour/contrib/*` sub-folders)
+as well as, **every `.txt`** found into `Harbour/doc/*` and into `Harbour/contrib/*` sub-folders.    
+[browse the /doc/* sub-folder at GitHub](https://github.com/harbour/core/tree/master/doc)
 
 ***
 
