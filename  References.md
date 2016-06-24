@@ -3,12 +3,12 @@
 (9+ Mbytes and more than 16 years harbour development/evolution logging file)
 
  * **Harbour/doc/xhb-diff.txt**    
- (differences between official Harbour-project and xHarbour fork (along with references to Cl`*pper and other xBase dialects) with important documenting records, mostly written/maintained by Przemyslaw Czerpak)
+ (differences between official Harbour-project and xHarbour fork (along with references to Cl*pper and other xBase dialects) with important documenting records, mostly written/maintained by Przemyslaw Czerpak)
 
  * **Harbour/doc/oldnews.txt**    
    (possibly 'old' but 'worth read' notes)
 
- * **Harbour/doc/en/1stread.txt** (as well as, **everything** found into Harbour/doc/en/)
+ * **Harbour/doc/en/1stread.txt** (as well as, **every `.txt`** found into Harbour/doc/en/ and into Harbour/contrib/* sub-folders)
 
 ***
 
