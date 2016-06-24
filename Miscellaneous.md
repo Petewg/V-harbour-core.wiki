@@ -8,7 +8,7 @@
 
 * [[ Regular Expressions]]
 
-* [[MultiThreading]]
+* [[ MultiThreading]]
 
 [Back to Home](https://github.com/Petewg/harbour-core/wiki)     
 
