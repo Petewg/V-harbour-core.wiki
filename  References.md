@@ -1,4 +1,4 @@
-[Back to Home](..)
+[Back to Home](../wiki)
 
 <u>**Must read**</u> documents found into Harbour repository
  * **ChangeLog.txt**    
