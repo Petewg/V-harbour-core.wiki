@@ -18,14 +18,13 @@ converts `<xValue>` (can be a complex type like a timestamp or a set of data of 
 recreates to its original structure and returns a complex value or a set of values, previously serialized by 'hb_Serialize()'.
 
 * **hb_SetCodepage()**  - depreciated! use **hb_cdpSelect()** instead.
+* **hb_SetKeyCP(`<cTermCP> [, <cHostCP>]`)**    
+set automatic input character translation. (see params description below).
+* **hb_SetDispCP(`<cTermCP> [, <cHostCP>] [,<lBoxChar>]`)**    
+set automatic output character translation.(see params description below).
+* **hb_SetTermCP(`<cTermCP> [, <cHostCP>] [,<lBoxChar>]`)**    
+set both, input and output automatic character translation.      
 
-* **hb_SetDispCP(`<cTermCP> [,<cHostCP>] [,<lBoxChar>]`)**        
-set automatic output character translation. (see params description below).
-* **hb_SetKeyCP(`<cTermCP> [,<cHostCP>]`)**        
-   set automatic input character translation.  (see params description below).
-* **hb_SetTermCP(`<cTermCP> [,<cHostCP>] [,<lBoxChar>]`)**      
-   set both, input and output automatic character translation.      
-  
 <u>PARAMS of above three functions:</u>      
 `<cTermCP>` is encoding used on external (terminal) side.            
 `<cHostCP>` is encoding used internally, if not given then current code page is used.
