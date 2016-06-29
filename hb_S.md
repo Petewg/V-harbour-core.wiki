@@ -17,7 +17,24 @@ converts `<xValue>` (can be a complex type like a timestamp or a set of data of 
 * **hb_Deserialize( `<cSerialized>, [<cCdpIN>], [<cCdpOUT>]` ) -> xValue**   
 recreates to its original structure and returns a complex value or a set of values, previously serialized by 'hb_Serialize()'.
 
-* **hb_SetCodepage()**  - depreciated! use hb_cdpSelect() instead.
+* **hb_SetCodepage()**  - depreciated! use **hb_cdpSelect()** instead.
+
+* **hb_SetDispCP(`<cTermCP> [,<cHostCP>] [,<lBoxChar>]`)**        
+set automatic output character translation. (see params description below).
+* **hb_SetKeyCP(`<cTermCP> [,<cHostCP>]`)**        
+   set automatic input character translation.  (see params description below).
+* **hb_SetTermCP(`<cTermCP> [,<cHostCP>] [,<lBoxChar>]`)**      
+   set both, input and output automatic character translation.      
+  
+<u>PARAMS of above three functions:</u>      
+`<cTermCP>` is encoding used on external (terminal) side.            
+`<cHostCP>` is encoding used internally, if not given then current code page is used.
+some of GTs which uses unicode output may ignore `<cTermCP>`.     
+`<lBoxChar>` is optional parameter which interacts with dispbox() output disabling switching to alternate character
+set in some GTs. It effectively causes that if internal (host) code page contains some letters on the box char
+positions then they will be shown also by box drawing functions like dispbox() instead of CP437 characters.
+In some cases it could be useful. By default `lBoxChar` is not set and GTs which can switch between standard
+and alternate character set (GTCRS, GTSLN) will try to use alternate character set for box drawing functions.    
 
 * **hb_StoD( `[ <cDate> ]` ) -> dDate**      
 converts a string representing a date with the format `YYYYMMDD` to a date value. If no `<cDate>` is supplied, an empty date string will be returned. (counterpart of the standard DtoS() function).
