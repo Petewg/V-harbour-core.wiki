@@ -18,6 +18,9 @@ converts `<xValue>` (can be a complex type like a timestamp or a set of data of 
 recreates to its original structure and returns a complex value or a set of values, previously serialized by 'hb_Serialize()'.
 
 * **hb_SetCodepage()**  - depreciated! use **hb_cdpSelect()** instead.
+
+* **hb_setEnv( `<cEnvName>, [<cNewVal>]`) -> lOK**    
+sets or deletes (when `<cNewVal>` is NIL) <u>process</u> environment variable `<cEnvName>`.
 * **hb_SetKeyCP(`<cTermCP> [, <cHostCP>]`)**    
 set automatic input character translation. (see params description below).
 * **hb_SetDispCP(`<cTermCP> [, <cHostCP>] [,<lBoxChar>]`)**    
