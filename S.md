@@ -38,8 +38,8 @@ toggles blink state by changes the meaning of the asterisk (*) in a color string
 * **SetPrc(`<nRow>, <nCol>`) -> NIL**        
 
 * **SoundEx(`<cString>`) -> cSoundExString**        
-converts `<cString>` to a four-character code used to find similar-sounding words or names. The first character of the code is the first character of `<cString>` and the rest three are numbers. Vowels are ignored unless they are the first letter of the string.
-*It's possibly useful function to search for sound-alike* **english** *words.  does NOT support characters with codes above 127 in ASCII table.*
+converts `<cString>` to a four-character code used to find similar-sounding words or names. The first character of the code is the first character of `<cString>` and the rest three are coded numbers. Vowels are ignored unless they are the first letter of the string.
+It's possibly useful function to search for sound-alike [**english words**](https://en.wikipedia.org/wiki/Soundex).  Does NOT support characters with codes above 127 in ASCII table.
 
 * **Space( `<nNumber>` ) -> cSpaceChars**         
 returns a string that contains `nNumber` space character(s) (ASCII character 32). 
