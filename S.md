@@ -52,9 +52,9 @@ converts a numeric expression `<nNumber>` to a character string.
 `<nLength>` is the length of the character string to return, including decimal digits, decimal point, and sign.
 `<nDecimals>` is the number of decimal places to return.
 
-* **StrTran(`<cString>, <cFindString>, [<cReplaceWith>], [<nPos>], [<nOccurences>]`) -> cNewString**        
-searches `<cString>` for any occurrence of `<cFindString>`, and replaces it with `<cReplaceWith>`. If `<cRepLaceWith>` is not specified, a NULL byte will replace the `<cFindString>` or in other words the `<cFindString>` will be **removed.**
-`<nPos>` is the starting occurrence to be replaced (default is **1st* occurence). `<nOccurrences>` is the number of occurrences to be replaced (default is **all** occurences).
+* **StrTran(`<cString>, <cFindString>, [<cReplaceWith>], [<nStart>], [<nOccurences>]`) -> cNewString**        
+it searches into `<cString>` for any occurrence of `<cFindString>`, and replaces it with `<cReplaceWith>`. If `<cRepLaceWith>` is not specified, a NULL byte will replace the `<cFindString>` or in other words the `<cFindString>` will be **removed.**
+`<nStart>` is the starting occurrence to be replaced (default is **1st* occurence). `<nOccurrences>` is the number of occurrences to be replaced (default is **all** occurences).
 
 
 * **StrZero( `<nNumber>, [<nLength>], [<nDecimals>]` ) -> cNumber**    
