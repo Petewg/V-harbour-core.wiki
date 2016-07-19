@@ -48,15 +48,25 @@ returns the square root of `<nNumber>`. The precision of this evaluation is base
 converts a date string to date value formatted as `yyyymmdd`.
 
 * **Str(`<nNumber>, [<nLength>], [<nDecimals>]`) -> cNumber**        
+converts a numeric expression `<nNumber>` to a character string.    
+`<nLength>` is the length of the character string to return, including decimal digits, decimal point, and sign.
+`<nDecimals>` is the number of decimal places to return.
 
-* **StrTran(`<cString>, <cLocString>, [<cRepString>], [<nPos>], [<nOccurences>]`) -> cNewString**        
+* **StrTran(`<cString>, <cFindString>, [<cReplaceWith>], [<nPos>], [<nOccurences>]`) -> cNewString**        
+searches `<cString>` for any occurrence of `<cFindString>`, and replaces it with `<cReplaceWith>`. If `<cRepLaceWith>` is not specified, a NULL byte will replace the `<cFindString>` or in other words the `<cFindString>` will be **removed.**
+`<nPos>` is the starting occurrence to be replaced (default is **1st* occurence). `<nOccurrences>` is the number of occurrences to be replaced (default is **all** occurences).
 
 
-* **StrZero( `<nNumber>, [<nLength>], [<nDecimals>]` ) -> cNumber**        
+* **StrZero( `<nNumber>, [<nLength>], [<nDecimals>]` ) -> cNumber**    
+converts a numeric expression `<nNumber>` to a character string, padded with *leading* zero(s).    
+`<nNumber>` is the numeric expression to be converted to a character string.
+`<nLength>` is the length of the character string to return, including decimal digits, decimal point, and sign.
+`<nDecimals>` is the number of decimal places to return.
 
 * **Stuff(`<cString>, <nStart>, <nDelete>, <cInsert>`) -> cNewString**       
 inserts and/or deletes characters in a string. Basically, inserts `<cInsert>` character(s) at position `<nPos>` and concurrently deletes `<nDelete>` character(s) starting from `<nStart>` and beyond. Evidently, if `<nDelete` is `0` 
 no character is deleted. Likewise if `<cInsert>` is null string `""`, nothing is inserted.
 
 * **SubStr(`<cString>, <nStart>, [<nCount>]`) -> cSubstring**      
-
+returns a sub-string extracted from the string `<cString>`.
+`<nStart>` is the position of `<cString>` from which it'll start. `<nCount>` is the number of characters to be returned and if not given, all characters from `<nStart>` up to the end of `<cString>` will be returned.
