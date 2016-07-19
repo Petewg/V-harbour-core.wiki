@@ -10,7 +10,7 @@ converts any numeric value to a string, trimming all the surplus spaces, equival
 Returns converted value or `null` string, if the nValue passed is not numeric (or not passed).     
 
 * **hb_NtoT(` <nValue> `) -> tTimeStamp**      
-converts a numeric value `nValue` to a timestamp.
+converts a numeric value `nValue` (which is evaluated as if being a [Unix time](https://en.wikipedia.org/wiki/Unix_time) value) to a timestamp.
 
 * **hb_NumToHex(` <nDecNumber> [, <nHexDigits> ] `) -> cHexNumber**      
 converts a decimal number into a hexadecimal number. You can specify the length of the resulting hexadecimal number with `<nHexDigits>`.
