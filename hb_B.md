@@ -11,16 +11,16 @@ encodes data into BASE64-encoded format.
 return 1 byte string with `<nCode>` value.
 
 * **hb_BCode(`<cText>`) -> nCode**      
-return value of 1-st byte in given string.
+returns value of 1-st byte in given string.
 
 * **hb_BitAnd(`<nVal1>, <nVal2> [, <nVal3>, ... ]`) -> nResult**    
-performs a bitwise AND operation, equivalent of `&` operator in `C language`.
+performs a bitwise AND operation, same as `&` operator in `C language`.
 
 * **hb_BitNot(`<nVal>`) -> nResult**        
-returns the bitwise compliment of `<nVal>` (all bits are flipped), equivalent of `~` operator in `C` language.
+returns the bitwise complement of `<nVal>` (all bits are flipped), same as `~` operator in `C` language.
 
 * **hb_BitOr(`<nVal1>, <nVal2> [, <nVal3>, ... ]`) -> nResult**     
-performs a bitwise OR operation, equivalent of `|` operator in `C` language.
+performs a bitwise OR operation, same as `|` operator in `C` language.
 
 * **hb_BitReset(`<nVal>, <nBit>`) -> nResult**      
 returns the result of setting the bit `<nBit>` of `<nVal>` to `0`. (`<nBit>` is ZERO based).
