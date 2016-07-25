@@ -76,6 +76,6 @@ converts ("translate") `<cStr>` to UTF-8. It's similar to 'hb_Translate( cStr, c
 * **hb_StrXor( `<cString>, <cnBytes>` ) -> cResult**      
 Performs a XOR operation in each character of `<cString>` with the string or number supplied in `<cnBytes>`.
 
-NOTE: there exist (in harbour-core library) a hb_socket* family of functions. See [Harbour Socket API](https://github.com/Petewg/V-harbour-core/wiki/%C2%A0Compress)
+NOTE: there exist (in harbour-core library) a hb_socket* family of functions. See [Harbour Socket API](https://github.com/Petewg/V-harbour-core/wiki/%C2%A0Harbour-Socket-API)
 
 [Back to Home](https://github.com/Petewg/harbour-core/wiki)     
