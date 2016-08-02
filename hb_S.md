@@ -6,8 +6,19 @@
 returns the second (ss) "member" of a tTimeStamp.
 
 * **hb_SecondsCPU( `[<n>]` ) -> nTime**       
-reports how many CPU and/or System seconds have elapsed since the beginning of the program execution. possible values and meaning for `<n>`: 1=user CPU time of the current process,  2=system CPU time behalf of the current process,  3=sum of (1+2) (default value),  11=sum of the user CPU time of the current + child process,  12=sum of the system CPU time of the current + child process,  13=sum of (11+12)
+reports how many CPU and/or System seconds have elapsed since the beginning of the program execution. See the table for possible value of `<n>` and the returned values:
 
+|Value of `<n>`|Returned Value|
+|------:|:--------:|
+| 1 | User CPU time of the current process|
+| 2 | System CPU time on behalf of the current process|
+| 3 | Sum of (1+2) (default value)|
+|11 | Sum of the user CPU time of the current + child process|
+|12 | Sum of the system CPU time of the current + child process|
+|13 | Sum of (11+12)|
+
+            
+         
 * **hb_SecToT( `<nSeconds>` ) -> tTime**    
 converts `<nSeconds>` seconds to tTimestamp value.
 
