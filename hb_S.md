@@ -1,4 +1,4 @@
-[Back to Home](https://github.com/Petewg/harbour-core/wiki)     
+[Back to Home](https://github.com/Petewg/harbour-docs)     
 
 * **hb_Scroll( `nTop, nLeft, nBottom, nRight, cnColor, cFillChar` ) -> NIL**     
 
