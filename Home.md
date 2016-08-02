@@ -1,7 +1,6 @@
 # ![](https://harbour.github.io/art/harbour-button.png) [ Harbour dictionary ](https://github.com/harbour/core)
 
-<u>**Functions indexed alphabetically**</u> along with a *short* syntax description, mainly intended as a quick reference.   
-(work on progress and certainly "not complete"..)        
+<u>**Functions indexed alphabetically**</u> along with a *short* syntax description, mainly intended as a quick reference. (work on progress and certainly "not complete"..)        
 
 |[**`hb_A`**](https://github.com/Petewg/harbour-core/wiki/hb_A) |[**`hb_B`**](https://github.com/Petewg/harbour-core/wiki/hb_B) |[**`hb_C`**](https://github.com/Petewg/harbour-core/wiki/hb_C) |[**`hb_D`**](https://github.com/Petewg/harbour-core/wiki/hb_D) |[**`hb_E`**](https://github.com/Petewg/harbour-core/wiki/hb_E) | [**`hb_F `**](https://github.com/Petewg/harbour-core/wiki/hb_F) | [**`hb_G `**](https://github.com/Petewg/harbour-core/wiki/hb_G) | [**`hb_H `**](https://github.com/Petewg/harbour-core/wiki/hb_H) |
 |:---|:---|:---|:---|:---|:---|:---|:---|
