@@ -1,2 +1,2 @@
-"Harbour function dictionary". Most of the herein entries have been gathered from various sources (see [References](https://github.com/Petewg/V-harbour-core/wiki/%C2%A0References)), while few of them have been written from scratch. Since it's a work on progress, may contain errors and/or inaccuracies. 
+"Harbour functions dictionary". Most of the herein entries have been gathered from various sources (see [References](https://github.com/Petewg/V-harbour-core/wiki/%C2%A0References)), while few of them have been written from scratch. Since it's a work on progress, may contain errors and/or inaccuracies. 
 Pete D. - Jun 2016
