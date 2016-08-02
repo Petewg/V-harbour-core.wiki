@@ -13,8 +13,8 @@ reports how many CPU and/or System seconds have elapsed since the beginning of t
 | 1 | User CPU time of the current process|
 | 2 | System CPU time on behalf of the current process|
 | 3 | Sum of (1+2) (default value)|
-|11 | Sum of the user CPU time of the current + child process|
-|12 | Sum of the system CPU time of the current + child process|
+|11 | Sum of the *user* CPU time of the current + child process|
+|12 | Sum of the *system* CPU time of the current + child process|
 |13 | Sum of (11+12)|
 
             
