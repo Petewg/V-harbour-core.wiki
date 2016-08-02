@@ -1,2 +1,2 @@
-'Harbour function dictionary' - Jun 2016         
-Most of the herein entries have been gathered from various sources, (some of them have been written from scratch), edited and indexed  by Pete D.)
+"Harbour function dictionary"   
+Most of the herein entries have been gathered from various sources, while few them have been written from scratch.  Pete D. - Jun 2016
