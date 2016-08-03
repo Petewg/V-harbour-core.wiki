@@ -25,7 +25,7 @@ returns `nCode` of last key pressed. similar to LastKey()
 * **hb_keyMod(` <nExtKey> `) -> nModifiers**        
 extracts keyboard modifiers (HB_KF_*) from extended key code.
 
-* **hb_keyNext(` [<nEventMask>] `) -> <nKey>**        
+* **hb_keyNext(` [<nEventMask>] `) -> nKey**        
 returns next key of keyboard buffer without removing it.
 
 * **hb_keyPut(`<xValue>`) -> NIL**    
