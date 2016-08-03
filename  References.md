@@ -4,7 +4,8 @@
  * [Harbour Reference Guide](https://harbour.github.io/doc/index.html)   
  * [A starters guide to Harbour -by gTxBase] (http://www.gtxbase.org/index.php/en/harbour-project-en/19-hrg-es-es)       
  * [Harbour Manual -by marinas-gui] (http://www.marinas-gui.org/projects/harbour_manual/)
- * [Viktor's installation/build/usage guide -scroll down to Readme.md] (https://github.com/vszakats/harbour-core)    
+ * [Viktor's installation/build/usage guide](https://github.com/vszakats/harbour-core) (scroll down to Readme.md)    
+
    (more to come..)   
 
 ***
