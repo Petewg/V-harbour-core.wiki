@@ -1,3 +1,14 @@
+<u> **Must visit**</u> sites with valuable Harbour documentation   
+ * [Juan Luis Gamero's sandbox](https://github.com/zgamero/sandbox/wiki)     
+ * [Alexander Kresin's  Harbour for beginners (and not only!) pages](http://www.kresin.ru/en/hrbfaq.html)   
+ * [Harbour Reference Guide](https://harbour.github.io/doc/index.html)   
+ * [A starters guide to Harbour -by gTxBase] (http://www.gtxbase.org/index.php/en/harbour-project-en/19-hrg-es-es)       
+ * [Harbour Manual -by marinas-gui] (http://www.marinas-gui.org/projects/harbour_manual/)
+ * [Viktor's installation/build/usage guide -scroll down to Readme.md] (https://github.com/vszakats/harbour-core)    
+   (more to come..)   
+
+***
+
 <u>**Must read**</u> documents found into Harbour repository
  * **ChangeLog.txt**    
 Some 9+ Mbytes of text and more than 16 years of harbour development/evolution logging file. 
@@ -10,14 +21,5 @@ as well as, **every `.txt`** found into `Harbour/doc/*` and into `Harbour/contri
 [(browse the /doc/* sub-folder at GitHub)](https://github.com/harbour/core/tree/master/doc)
 
 ***
-
-<u> **Must visit**</u> sites with valuable Harbour documentation   
- * [Harbour Reference Guide](https://harbour.github.io/doc/index.html)
- * [Juan Luis Gamero's sandbox](https://github.com/zgamero/sandbox/wiki)     
- * [Alexander Kresin's  Harbour for beginners (and not only!) pages](http://www.kresin.ru/en/hrbfaq.html)   
- * [A starters guide to Harbour -by gTxBase] (http://www.gtxbase.org/index.php/en/harbour-project-en/19-hrg-es-es)       
- * [Harbour Manual -by marinas-gui] (http://www.marinas-gui.org/projects/harbour_manual/)
- * [Viktor's installation/build/usage guide -scroll down to Readme.md] (https://github.com/vszakats/harbour-core)    
-   (more to come..)   
 
 [Back to Home](../wiki)
