@@ -27,7 +27,7 @@ packs (i.e. physically removes records marked for deletion) a `.dbf` opened in c
 Renames a .dbf and/or index. To rename a `<cIndex>` only, `<cDbf>` must defined as empty string `""`, otherwise RTE occurs.
 
 * **hb_dbRequest(`[<cAlias>], [<lFreeArea>], [<@xCargo>], [<lWait>]`) -> lSuccess**      
-restores area from the holder and attach it to calling thread.
+restores area from the holder (see `hb_dbDetach()`) and attach it to calling thread. 
 
 * **hb_dbZap() -> NIL**    
 zaps (i.e physically removes all records of) a `.dbf` file opened in current work area.
