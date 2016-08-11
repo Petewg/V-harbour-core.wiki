@@ -74,6 +74,9 @@ Returns number of bytes printed or negative value on error.
 * **win_SysRefresh(`<nMilisecs>`) -> 0**     
 Forces system events processing which may means that it "dispatches incoming sent messages, checks the thread message queue for a posted message, and retrieves the message (if any exist)" (MS). Can (must?) be used/invoked inside heavy processing loops to avoid the application stops responding. (That's the best I did conclude from its sources :-) any better documentation is welcome)
 
+* **win_Unicode() -> .T.|.F.**   
+checks if UNICODE encoding is in use or not.
+
 -----------      
 
 * **wapi_CreateDC(`[<cDriver>], [<cDeviceName>], [<cOUtput>], <pDeviceMode>`) -> hDC**   
@@ -83,6 +86,13 @@ Forces system events processing which may means that it "dispatches incoming sen
 
 * **wapi_GetACP() -> nCodePage**    
 * **wapi_GetActiveWindow() -> hWnd**      
+
+* **wapi_GetLastError() -> nErrorCode**      
+returns the calling thread's last-error code value. 
+ As stated [by MS](https://msdn.microsoft.com/en-us/library/windows/desktop/ms679360(v=vs.85).aspx) "The last-error code is maintained on a per-thread basis. Multiple threads do not overwrite each other's last-error code." 
+
+* **wapi_SetLastError(`<nErrorCode>`) -> NIL**   
+Sets the last-error code for the calling thread.
 
 * **wapi_GetLongPathName( `<cShortPath>, [@cLongPath] [, nLengthLimit]` ) -> nLongLength**      
    Converts the specified `<cShortPath>` path to its long form.   
