@@ -72,10 +72,7 @@ Returns number of bytes printed or negative value on error.
 * **win_ShellNotifyIcon(`[<hWnd>], [<nUID>], [<nMessage>], [<hIcon>], [<cTooltip>], [<lAddDel>]`) -> lOK**    
 
 * **win_SysRefresh(`<nMilisecs>`) -> 0**     
-Forces system events processing which may means that it "dispatches incoming sent messages, checks the thread message queue for a posted message, and retrieves the message (if any exist)" (MS). Can (must) used in heavy processing loops to avoid the application stops responding. (That's the best I did conclude from its sources :-) any better documentation is welcome)
-
-
-[does anybody (other than its creator) knows what it supposed doing? :-) ]
+Forces system events processing which may means that it "dispatches incoming sent messages, checks the thread message queue for a posted message, and retrieves the message (if any exist)" (MS). Can (must?) be used in heavy processing loops to avoid the application stops responding. (That's the best I did conclude from its sources :-) any better documentation is welcome)
 
 -----------      
 
