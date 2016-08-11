@@ -72,7 +72,7 @@ Returns number of bytes printed or negative value on error.
 * **win_ShellNotifyIcon(`[<hWnd>], [<nUID>], [<nMessage>], [<hIcon>], [<cTooltip>], [<lAddDel>]`) -> lOK**    
 
 * **win_SysRefresh(`<nMilisecs>`) -> 0**     
-(who knows (other than creator) what it supposed doing? :-) )
+[does anybody (other than its creator) knows what it supposed doing? :-) ]
 
 -----------      
 
