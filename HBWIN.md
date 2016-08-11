@@ -74,9 +74,62 @@ Returns number of bytes printed or negative value on error.
 * **win_SysRefresh(`<nMilisecs>`) -> 0|1**     
 
 -----------      
+
+* **wapi_CreateDC(`[<cDriver>], [<cDeviceName>], [<cOUtput>], <pDeviceMode>`) -> hDC**   
+
+* **wapi_FindWindow(`[cClassName], [cWindowName]`) -> hWnd**    
+ returns a handle to the top-level window whose window name (i.e. title) match the `cWindowName`.
+
+* **wapi_GetACP() -> nCodePage**    
+* **wapi_GetActiveWindow() -> hWnd**      
+
 * **wapi_GetLongPathName( `<cShortPath>, [@cLongPath] [, nLengthLimit]` ) -> nLongLength**      
    Converts the specified `<cShortPath>` path to its long form.   
    
 * **wapi_GetShortPathName( `<cLongPath>, [@cShortPath] [, nLengthLimit]` ) -> nShortLenght**     
    Retrieves the short path form of the specified `<cLongPath>` path.
+
+* **wapi_GetOEMCP() -> nOEMCodePage**   
+
+* **wapi_GetSystemDirectory() -> cSystemDirectoryFullPath**     
+retrieves the path of the system directory (f.e. *C:\Windows\system32*)
+
+* **wapi_GetVolumeInformation(`<cRootPath>, @<cVolumeName>, @<nSerial>, @<nMaxComponentLength>, @<nFileSystemFlags>, @<cFileSystemName>`) -> lSuccess**    
+stores volume informations to (by ref) params.
+
+* **wapi_GetWindowsDirectory() -> cWindowsDirectoryFullPath**    
+retrieves the path of the windows directory (f.e. *C:\Windows*)
+
+* **wapi_IsIconic(`<hWnd>`) -> .T.|.F.**      
+
+* **wapi_IsUserAnAdmin() -> .T.|.F.**    
+
+* **wapi_IsWindow(`<hWnd>`) -> .T.|.F.**     
+
+* **wapi_IsZoomed(`<hWnd>`) -> .T.|.F.**     
+
+* **wapi_LoadImage(`[<hInstance>], <cName>, [<nType>], [<nWidth>], [<nHeight>], [<nFlags>]`) -> hImage**   
+
+* **wapi_MessageBeep(`<nType>`) -> lOk**   
+Plays a waveform sound of a certain type. refer to `hbwin.ch` for nTypes.
+
+* **wapi_MessageBox(`[<hWnd>], [<cMessageText>], [<cCaption>], [<nType>]`) -> nButtonClicked**    
+returns the **constant** integer value, assigned to button clicked.
+NOTE:  this value is not the positional number of the button (as is f.e in Alert() function).   
+--[refer to MSDN](https://msdn.microsoft.com/en-us/library/windows/desktop/ms645505(v=vs.85).aspx) for more. 
+Also, refer to `hbwin.ch` for supported nTypes. 
+
+
+* **wapi_SetFocus(`<hWnd>`) -> prevhWnd**  
+Sets the keyboard focus to the specified window. Returns the handle to the window that 
+previously had the keyboard focus. If the `hWnd` parameter is invalid or the window is not attached 
+to the calling thread's message queue, the return value is NULL.
+
+* **wapi_ShellExecute(`[<hWnd>], [<cOperation>], [<cFile>], [<cParameters>], [<cWorkDirectory>], [<nShowCmd>]`) -> nResult**    
+(shell) executes the cOperation on cFile passing to it cParameters.
+On success, returns a value >= 32, on failure < 32. 
+possible values for <cOperation> is 'edit', 'explore', 'open', 'print', 'play(?)', 'properties(?)'.
+
+* **wapi_Sleep(`<nMilliseconds>`) -> NIL**    
+suspends the execution of the current thread until the time-out interval <nMilliseconds> elapses.
 
