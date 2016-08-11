@@ -18,6 +18,62 @@ opening file dialog, returns *cFullPathFilename* if only one file selected, or a
 * **win_GetSaveFileName(`[[@]<nFlags>], [<cTitle>], [<cInitDir>], [<cDefExt>], [<acFilter>], [[@]<nFilterIndex>], [<nBufferSize>], [<cDefName>]`) -> cFilePath | cPath + e"\0" + <cFile1> [ + e"\0" + cFileN ] | ""**    
 saving file dialog, returns same value(s) as the above *win_GetOpenFileName()* function.
 
+* **win_LoadBitmapFile(`<cBMPFile>`) -> cBMPbuffer**    
+* **win_LoadResource(` [<cResourceName>]|[, <cResourceType>]`) -> hResourceHanle**      
+
+* **win_N2P(`<nNum>`) -> pPointer**    
+converts an unsigned numeric value to a value of type pointer.
+
+* **win_P2N(`<pPointer>`) -> nNum**      
+converts a value of type pointer to unsigned numeric value.
+
+* **win_osIsVistaOrUpper() -> .T. | .F.**   
+   check if windows version is **Vista** or a later (higher) version.
+* **win_osIsWinXPOrUpper()  -> .T. | .F.**     
+   check if windows version is **XP** or a later version
+* **win_osIsXP()  -> .T. | .F.**     
+   check if windows version is **XP** (*but no lower/higher*).
+
+* **win_osVersionInfo() -> aInfo**     
+returns array with version info elements: `{ nMajorVersion, nMinorVersion, nBuildNumber, nPlatformId, cServicePack}`. 
+for more see [OSVERSIONINFO @ msdn](https://msdn.microsoft.com/en-us/library/windows/desktop/ms724834(v=vs.85).aspx) 
+
+* **win_PrintDataRaw(`<cPrinter>, <cData> [,<cDocName>]`) -> nBytesPrinted**    
+ It's similar to 'win_PrintFileRaw()' but sends to given printer passed in 2-nd parameter `<cData>` instead of file body. On error it returns negative value.
+
+* **win_PrintDlgDC(`[@<cDevice>],[<nFromPage>],[<nToPage>],[<nCopies>]`)-> hDC**   
+
+* **win_printerExists(`<cPrinterName>`) -> lExists**    
+checks if `cPrinterName` printer is present. Won't check (i.e. returns .F.) legacy device names like `"LPTn[:]"`, `"COMn[:]"`.
+
+* **win_printerGetDefault() -> cDefaultPrinterName**   
+
+* **win_printerList(`[lPrinterNamesOnly] [, lLocalPrintersOnly]`) -> aPrinterList**    
+returns 1-dim array with PrinterNames if 1st par==.F., or array of array(s) for each printer 
+with struct: `{ "PrinterName", "Port", "Type"(LOCAL/NETWORK), "DriverName", "ShareName", "ServerName" }`
+NOTE: "Type" value is not always accurate. f.e.: network printer connected to ip-port is referred as LOCAL.
+
+* **win_printerPortToName(`<cPort>`) -> cPrinterName**   
+returns the name of printer connected to `cPort`. empty string will be returned if no printer 
+is connected or on error. `cPort` can be a plain port name such as `"LPT1:"`, `"USB001"` or ip address 
+like `"192.168.1.50"` et.c.
+
+* **win_printerSetDefault(`<cPrinterName>`) -> lSuccess**     
+sets `cPrinterName` as default printer.
+
+* **win_printerStatus(`[<cPrinterName>]`) -> nStatus**    
+returns status of `cPrinterName` printer, or status of default printer if no `cPrinterName` specified.
+`nStatus==0` means no error (?), any other value denotes some kind of error; evidently, wrong/invalid printer names will return error (`-1`).
+
+* **win_PrintFileRaw(`<cPrinterName>, <cFileName>`) -> nBytesWritten**    
+sends contents of file `cFileName` to printer `cPrinterName`. 
+Returns number of bytes printed or negative value on error.
+
+* **win_ShellNotifyIcon(`[<hWnd>], [<nUID>], [<nMessage>], [<hIcon>], [<cTooltip>], [<lAddDel>]`) -> lOK**    
+
+* **win_SysRefresh(`<nMilisecs>`) -> 0|1**     
+
+-----------      
 * **wapi_GetLongPathName( `<cShortPath>, [@cLongPath] [, nLengthLimit]` ) -> nLongLength**      
    Converts the specified `<cShortPath>` path to its long form.   
    
