@@ -126,9 +126,11 @@ previously had the keyboard focus. If the `hWnd` parameter is invalid or the win
 to the calling thread's message queue, the return value is NULL.
 
 * **wapi_ShellExecute(`[<hWnd>], [<cOperation>], [<cFile>], [<cParameters>], [<cWorkDirectory>], [<nShowCmd>]`) -> nResult**    
-(shell) executes the cOperation on cFile passing to it cParameters.
-On success, returns a value >= 32, on failure < 32. 
-possible values for <cOperation> is 'edit', 'explore', 'open', 'print', 'play(?)', 'properties(?)'.
+(shell) performs the `cOperation` on `cFile` while passes to the operation the `cParameters` if any.
+returns a value `>=32` on success, or `<32` on failure. 
+possible values for `<cOperation>` is 'edit', 'explore', 'open', 'print', 'play(?)', 'properties(?)'.
+See complete documentation of [ShellExecute at MSDN](https://msdn.microsoft.com/en-us/library/windows/desktop/bb762153(v=vs.85).aspx)
+
 
 * **wapi_Sleep(`<nMilliseconds>`) -> NIL**    
 suspends the execution of the current thread until the time-out interval <nMilliseconds> elapses.
