@@ -10,6 +10,6 @@ When optional parameter `<lExact>` is TRUE, then it will check if whole `<cValue
 * **hb_WildMatchI(`<cPattern>, <cValue>`) -> lMatch**       
 similar to above *'hb_WildMatch()'* but case insensitive.
 
-**NOTE: For hb_wapi\* and hb_win\* family functions see [[Contribs]]**
+**NOTE: For hb_wapi\* and hb_win\* family functions see [[Contribs]] - [[HBWIN]]**
 
 [Back to Home](https://github.com/Petewg/harbour-core/wiki)     
