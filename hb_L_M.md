@@ -15,7 +15,7 @@ dynamically creates new lang module, translating an existing one then registers 
 set a default language module for date/month names, internal warnings, NatMsg messages and internal errors. You must REQUEST the language module you intend to use (e.g.: REQUEST HB_LANG_PT for Portuguese) otherwise RTE occurs.
 
 * **hb_LeftEq(` <cString>, <cSubString> `) -> lEqual**    
- returns .T. when all characters (with the given order) of `<cSubString>` matching to leftmost (same length) part of `<cString>`. IOW, checks if `<cString>` begins with `<cSubString>`. **Case sensitive!**
+ returns .T. when all characters (with the given order) of `<cSubString>` matching to leftmost (same length) part of `<cString>`. Basicaly it's equivalent to: `( Left( <cString1>, Len( <cString2> ) ) == <cString2> )`, but faster and shorter. Can be used f.e. to check if `<cString>` *begins with* `<cSubString>`.  **NOTE: Case sensitive!**
 
 * **hb_LeftEqI(` <cString>, <cSubString> `) -> lEqual**      
 returns .T. when all characters (with the given order) of `<cSubString>` matching to leftmost (same length) part of `<cString>`. Same as 'hb_LeftEq()' but **case insensitive!**
