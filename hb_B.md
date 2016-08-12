@@ -74,6 +74,7 @@ return value of n-th byte in given string.
 change n-th byte in given string to `<nVal>` and return modified text.
 
 * **hb_BRAt(`<cSubString>, <cString>, [<nFrom>], [<nTo>]`) -> nPosition**     
+Same as hb_RAt() but for raw/binary strings.
 
 * **hb_BRight(`<cString>, <nCount>`) -> cSubstring**      
 
