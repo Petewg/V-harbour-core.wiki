@@ -24,8 +24,8 @@ returns .T. when all characters (with the given order) of `<cSubString>` matchin
 * **hb_MemoRead(` <cFile> `) -> cString**      
 is identical to MemoRead() except it won't truncate the last byte (on non-UNIX compatible systems) if it's an `EOF` char.
 
-* **hb_MemoWrit(` <cFileName>, <cString>, [<lWriteEof>] `) -> lSuccess**      
-same as MemoWrit() except `<lWriteEof>` which is a logic flag that determines if the `EOF` character Chr(26) is written to disk. (by default it's .T.)
+* **hb_MemoWrit(` <cFileName>, <cString>`) -> lSuccess**      
+same as MemoWrit() except it never adds an EOF character at the end of file.
 
 * **hb_Minute(` <tTimeStamp> `) -> nMinute**    
  returns the minute (mm) part (or "member") of a tTimeStamp.
