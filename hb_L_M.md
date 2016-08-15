@@ -25,7 +25,10 @@ returns .T. when all characters (with the given order) of `<cSubString>` matchin
 is identical to MemoRead() except it won't truncate the last byte (on non-UNIX compatible systems) if it's an `EOF` char.
 
 * **hb_MemoWrit(` <cFileName>, <cString>`) -> lSuccess**      
-same as MemoWrit() except it never adds an EOF character at the end of file.
+writes (or save) a memo field or character string to a text file on disk. If not specified a path, `<cFileName>` is written to the current directory (ignores SET DEFAULT). If `<cFileName>` already exists, it is overwritten.
+returns `.T.` on success or `.F.` on failure.   
+*NOTE: unlike MemoWrit(), this function* **never* *adds an EOF Chr( 26 ) character at the end of the created file.*
+
 
 * **hb_Minute(` <tTimeStamp> `) -> nMinute**    
  returns the minute (mm) part (or "member") of a tTimeStamp.
