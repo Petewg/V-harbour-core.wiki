@@ -46,7 +46,8 @@ for more see [OSVERSIONINFO @ msdn](https://msdn.microsoft.com/en-us/library/win
 * **win_printerExists(`<cPrinterName>`) -> lExists**    
 checks if `cPrinterName` printer is present. Won't check (i.e. returns .F.) legacy device names like `"LPTn[:]"`, `"COMn[:]"`.
 
-* **win_printerGetDefault() -> cDefaultPrinterName**   
+* **win_printerGetDefault() -> cDefaultPrinterName**    
+returns the name of the default printer for the current user on the local computer.  
 
 * **win_printerList(`[lPrinterNamesOnly] [, lLocalPrintersOnly]`) -> aPrinterList**    
 returns 1-dim array with PrinterNames if 1st par==.F., or array of array(s) for each printer 
