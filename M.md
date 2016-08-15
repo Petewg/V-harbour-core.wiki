@@ -26,7 +26,7 @@ returns an integer value representing (in Kbytes) the amount of memory used/avai
 returns a copy of `<cString>` where all `CR/LF` (carriage return / line feed) pairs are replaced. If `<cReplaceHardCR>` not specified defaults to semicolon. If `<cReplaceSoftCR>` not specified, defaults to single space.
 
 * **MemoWrit( `<cFileName>, <cString>` ) -> lSuccess**      
-writes (or save) a memo field or character string to a text file on disk. If not specified a path, `<cFileName>` is  written to the current directory (ignores SET DEFAULT). If `<cFileName>` already exists, it is overwritten.
+writes (or save) a memo field or character string to a text file on disk. If not specified a path, `<cFileName>` is  written to the current directory (ignores SET DEFAULT). If `<cFileName>` already exists, it is overwritten. *NOTE: this function **always** adds an EOF `Chr( 26 )` character at the end of the created file.*
 
 * **MemvarBlock(`<cMemvarName>`) -> bMemvarBlock**       
 returns a set-get code block for a given memory variable.
