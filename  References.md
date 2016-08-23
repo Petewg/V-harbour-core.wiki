@@ -13,10 +13,10 @@
  * **ChangeLog.txt**    
 More than 16 years of harbour development have yielded a huge logging file (9+ MiB) of text.
 [(try to read the on-line version in Harbour repository at GitHub)](https://raw.githubusercontent.com/harbour/core/master/ChangeLog.txt)
- * **doc/xhb-diff.txt**    
+ * [**doc/xhb-diff.txt**](https://raw.githubusercontent.com/harbour/core/master/doc/xhb-diff.txt)    
 differences between official Harbour-project and xHarbour fork (along with references to Cl*pper and other xBase dialects) with several enlightening and instructive chapters, mostly written/maintained by Przemyslaw Czerpak. 
 [(read it on-line at GitHub)](https://raw.githubusercontent.com/harbour/core/master/doc/xhb-diff.txt)
- * **doc/en/1stread.txt**    
+ * [**doc/en/1stread.txt**](https://github.com/harbour/core/blob/master/doc/en/1stread.txt)    
 as well as, **every `.txt`** found into `Harbour/doc/*` and into `Harbour/contrib/*` sub-folders. 
 [(browse the /doc/* sub-folder at GitHub)](https://github.com/harbour/core/tree/master/doc)
 
