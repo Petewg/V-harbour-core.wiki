@@ -1,12 +1,13 @@
 FOR EACH
 =========
-Harbour supports `For Each` enumeration loop with the following syntax:
-
-.. code::
+Harbour supports ``For Each ... Next`` enumeration loop with the following syntax::
 
    FOR EACH <var1> [, <varN>] IN <expr1> [, <exprN>] [DESCEND]
-      [EXIT]
-      [LOOP]
+      ...
+      <if condition>
+         [EXIT]
+      <if condition>
+         [LOOP]
       ...
    NEXT
 
@@ -16,6 +17,7 @@ Harbour supports `For Each` enumeration loop with the following syntax:
 - enumerator variable <varN> stores a reference to the element of
   an hash, array or a string specified by <exprN> thus assignments
   to the enumerator changes the value of given element of iterated item. 
+- Up to 255 <var> <exp> pairs can be used.
 
 - the enumerator variable supports the following properties:
 
