@@ -63,18 +63,20 @@ Harbour supports `For Each` enumeration loop with the following syntax:
                   //         3 c
                   //         4 d
       NEXT
-     ? a, b       // prints: A B (the values they had before 'For Each .. Next' loop)
-     
-     and..
+      ? a, b       // prints: A B (the values they had before 'For Each .. Next' loop)
 
-        arr := { 1, 2, 3 }
-        str := "abc"
-        FOR EACH a, b IN arr, str
-           a *= 2
-           str := Upper( str )
-        NEXT
-        // now     'arr' stores { 2, 4, 6 }
-        // however 'str' still stores "abc"
+
+and
+  .. code::
+
+      arr := { 1, 2, 3 }
+      str := "abc"
+      FOR EACH a, b IN arr, str
+         a *= 2
+         str := Upper( str )
+      NEXT
+      // now     'arr' stores { 2, 4, 6 }
+      // however 'str' still stores "abc"
 
 - By default FOR EACH iterate all object instance variables
   but you can use EXIT statement inside the loop to stop iteration 
