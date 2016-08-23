@@ -103,6 +103,51 @@ and
         NEXT
 
 
+SWITCH 
+=======
+
+.. code::
+
+       SWITCH <Var>
+
+          CASE <val>
+             ...
+
+          CASE <val>
+             ...
+             [EXIT] 
+
+          [OTHERWISE] 
+             ...
+
+       END[SWITCH]
+
+In Harbour it uses jump table with predefined values what gives
+significant speed improvement in comparison to sequential PCODE
+evaluation just like in DO CASE statements.
+In xHarbour SWITCH does not use such jump table and generated
+PCODE is similar to the one used for DO CASE or IF / ELSEIF
+and only the main switch value calculation is optimized and
+reused for all statements so speed improvement is relatively
+small.
+
+In xHarbour instead of OTHERWISE the DEFAULT clause is used.
+
+As SWITCH values Harbour supports integer numbers and strings, f.e.:
+
+.. code::
+
+      switch x
+         case 1         ; [...]
+         case 10002     ; [...]
+         case "data"    ; [...]
+         otherwise      ; [...]
+      endswitch
+
+xHarbour supports only integer numbers and one character length strings
+like ``"A", "!", "x", " ", ...``
+
+
 WITH OBJECT
 ===========
 Harbour supports the following statement:
@@ -165,46 +210,6 @@ Example usage:
       ? :__withobject := bar():new()
       ? :name                 // prints 'BAR'
    ENDWITH
-
-
-SWITCH 
-=======
-
-.. code::
-
-       SWITCH <Var>
-          CASE <val>
-             ...
-            [EXIT] 
-          CASE ... 
-             ...
-          [OTHERWISE] 
-       END[SWITCH]
-
-In Harbour it uses jump table with predefined values what gives
-significant speed improvement in comparison to sequential PCODE
-evaluation just like in DO CASE statements.
-In xHarbour SWITCH does not use such jump table and generated
-PCODE is similar to the one used for DO CASE or IF / ELSEIF
-and only the main switch value calculation is optimized and
-reused for all statements so speed improvement is relatively
-small.
-
-In xHarbour instead of OTHERWISE the DEFAULT clause is used.
-
-As SWITCH values Harbour supports integer numbers and strings, f.e.:
-
-.. code::
-
-      switch x
-         case 1         ; [...]
-         case 10002     ; [...]
-         case "data"    ; [...]
-         otherwise      ; [...]
-      endswitch
-
-xHarbour supports only integer numbers and one character length strings
-like ``"A", "!", "x", " ", ...``
 
 
 BEGIN SEQUENCE
