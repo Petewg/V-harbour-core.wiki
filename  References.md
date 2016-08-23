@@ -1,19 +1,18 @@
-<u> **Must visit**</u> sites with valuable Harbour documentation   
+###<u>**Must visit** sites</u>  with valuable Harbour documentation   
  * [Juan Luis Gamero's sandbox](https://github.com/zgamero/sandbox/wiki)     
  * [Alexander Kresin's  Harbour for beginners (and not only!) pages](http://www.kresin.ru/en/hrbfaq.html)   
  * [Harbour Reference Guide](https://harbour.github.io/doc/index.html)   
- * [A starters guide to Harbour -by gTxBase] (http://www.gtxbase.org/index.php/en/harbour-project-en/19-hrg-es-es)       
+ * [A starters guide to Harbour -by gTxBase] (http://www.gtxbase.org/index.php/en/harbour-project-en/19-hrg-es-es)
  * [Harbour Manual -by marinas-gui] (http://www.marinas-gui.org/projects/harbour_manual/)
- * [Viktor's installation/build/usage guide](https://github.com/vszakats/harbour-core) (scroll down to Readme.md)    
-
-   (more to come..)   
+ * [Viktor's installation/build/usage guide](https://github.com/vszakats/harbour-core) (scroll down to Readme.md)
+ * (more to come..)   
 
 ***
 
-<u>**Must read**</u> documents found into Harbour repository
+###<u>**Must read** documents</u> found into Harbour repository
  * **ChangeLog.txt**    
-Some 9+ Mbytes of text and more than 16 years of harbour development/evolution logging file. 
-[(see also the on-line version in Harbour repository at GitHub)](https://raw.githubusercontent.com/harbour/core/master/ChangeLog.txt)
+More than 16 years of harbour development have yielded a huge logging file (9+ MiB) of text.
+[(try to read the on-line version in Harbour repository at GitHub)](https://raw.githubusercontent.com/harbour/core/master/ChangeLog.txt)
  * **doc/xhb-diff.txt**    
 differences between official Harbour-project and xHarbour fork (along with references to Cl*pper and other xBase dialects) with several enlightening and instructive chapters, mostly written/maintained by Przemyslaw Czerpak. 
 [(read it on-line at GitHub)](https://raw.githubusercontent.com/harbour/core/master/doc/xhb-diff.txt)
