@@ -1,3 +1,5 @@
+[[Home]]
+
 ### Dynamicaly created #defines
 Harbour creates some #defines which hold special internal information about code being executed et so.
 These #defines can then accessed from inside user code by their literal definitions.
@@ -22,3 +24,4 @@ f.e.: `__FILE__ and __LINE__` --> `C:\dev\myapp\main.prg  32`
 (can be particularly useful f.e. in debugging)
 
 ------
+[[Home]]
