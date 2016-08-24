@@ -2,16 +2,18 @@
 
 <u>**Functions indexed alphabetically**</u> along with a *short* syntax description, mainly intended as a quick reference. (work on progress and certainly "not complete"..)        
 
-|[**`hb_A`**](https://github.com/Petewg/harbour-core/wiki/hb_A) |[**`hb_B`**](https://github.com/Petewg/harbour-core/wiki/hb_B) |[**`hb_C`**](https://github.com/Petewg/harbour-core/wiki/hb_C) |[**`hb_D`**](https://github.com/Petewg/harbour-core/wiki/hb_D) |[**`hb_E`**](https://github.com/Petewg/harbour-core/wiki/hb_E) | [**`hb_F `**](https://github.com/Petewg/harbour-core/wiki/hb_F) | [**`hb_G `**](https://github.com/Petewg/harbour-core/wiki/hb_G) | [**`hb_H `**](https://github.com/Petewg/harbour-core/wiki/hb_H) |
+| [[hb_A]] | [[hb_B]] | [[hb_C]] | [[hb_D]] | [[hb_E]] | [[hb_F]] | [[hb_G]] | [[hb_H]] |
 |:---|:---|:---|:---|:---|:---|:---|:---|
-| [**`hb_I `**](https://github.com/Petewg/harbour-core/wiki/hb_I) | [**`hb_J_K `**](https://github.com/Petewg/harbour-core/wiki/hb_J_K) | [**`hb_L_M `**](https://github.com/Petewg/harbour-core/wiki/hb_L_M) | [**`hb_N_O `**](https://github.com/Petewg/harbour-core/wiki/hb_N_O)| [**`hb_P `**](https://github.com/Petewg/harbour-core/wiki/hb_P) |[**`hb_R `**](https://github.com/Petewg/harbour-core/wiki/hb_R) | [**`hb_S `**](https://github.com/Petewg/harbour-core/wiki/hb_S) |[**`hb_T `**](https://github.com/Petewg/harbour-core/wiki/hb_T) 
-| [**`hb_U `**](https://github.com/Petewg/harbour-core/wiki/hb_U)|[**`hb_V `**](https://github.com/Petewg/harbour-core/wiki/hb_V) |[**`hb_W `**](https://github.com/Petewg/harbour-core/wiki/hb_W) |||[[Statements]]|[[Contribs]]|[**`APIs etc`**](https://github.com/Petewg/harbour-core/wiki/Miscellaneous)|
+| **[[hb_I]]** | [[hb_J_K]] | [[hb_L_M]] | [[hb_N_O]] | [[hb_P]] | [[hb_R]] | [[hb_S]] | [[hb_T]] | [[hb_U]] |
+| [[hb_V]] | [[hb_W]] | | | [[Statements]] | [[Contribs]] | [[APIs et.c]] |
 
-|[**`A`**](https://github.com/Petewg/harbour-core/wiki/A)| [**`B`**](https://github.com/Petewg/harbour-core/wiki/B)| [**`C`**](https://github.com/Petewg/harbour-core/wiki/C)| [**`D`**](https://github.com/Petewg/harbour-core/wiki/D)|[**`E`**](https://github.com/Petewg/harbour-core/wiki/E)|[**`F`**](https://github.com/Petewg/harbour-core/wiki/F)|[**`G`**](https://github.com/Petewg/harbour-core/wiki/G)|[**`H`**](https://github.com/Petewg/harbour-core/wiki/H)|
+
+| [[A]] | [[B]] | [[C]] | [[D]] | [[E]] | [[F]] | [[G]] | [[H]] | [[I]] | [[J]] | [[K]] | [[L]] | [[M]] |
 |:---| :---|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
-|[**`I`**](https://github.com/Petewg/harbour-core/wiki/I)|[`J`](https://github.com/Petewg/harbour-core/wiki/J)|[`K`](https://github.com/Petewg/harbour-core/wiki/K)|[**`L`**](https://github.com/Petewg/harbour-core/wiki/L)|[**`M`**](https://github.com/Petewg/harbour-core/wiki/M)|[**`N`**](https://github.com/Petewg/harbour-core/wiki/N)|[**`O`**](https://github.com/Petewg/harbour-core/wiki/O)|[**`P`**](https://github.com/Petewg/harbour-core/wiki/PQ)|
+|[**`N`**](https://github.com/Petewg/harbour-core/wiki/N)|[**`O`**](https://github.com/Petewg/harbour-core/wiki/O)|[**`P`**](https://github.com/Petewg/harbour-core/wiki/PQ)|
 |[**`Q`**](https://github.com/Petewg/harbour-core/wiki/PQ)|[`R`](https://github.com/Petewg/harbour-core/wiki/R)|[**`S`**](https://github.com/Petewg/harbour-core/wiki/S)|[**`T`**](https://github.com/Petewg/harbour-core/wiki/T)|[**`U`**](https://github.com/Petewg/harbour-core/wiki/U)| [**`V`**](https://github.com/Petewg/harbour-core/wiki/V)| [**`W`**](https://github.com/Petewg/harbour-core/wiki/W)| [**`X`**](https://github.com/Petewg/harbour-core/wiki/X)|
-|[**`Y`**](https://github.com/Petewg/harbour-core/wiki/Y)| [[Z]]
+|[**`Y`**](https://github.com/Petewg/harbour-core/wiki/Y)| <s>[[Z]]</s>
+
 
 See Also:
 * [**Documents of interest and references (links)**](https://github.com/Petewg/harbour-core/wiki/ References)
