@@ -11,7 +11,7 @@
 |:---| :---|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
 |[**`I`**](https://github.com/Petewg/harbour-core/wiki/I)|[`J`](https://github.com/Petewg/harbour-core/wiki/J)|[`K`](https://github.com/Petewg/harbour-core/wiki/K)|[**`L`**](https://github.com/Petewg/harbour-core/wiki/L)|[**`M`**](https://github.com/Petewg/harbour-core/wiki/M)|[**`N`**](https://github.com/Petewg/harbour-core/wiki/N)|[**`O`**](https://github.com/Petewg/harbour-core/wiki/O)|[**`P`**](https://github.com/Petewg/harbour-core/wiki/PQ)|
 |[**`Q`**](https://github.com/Petewg/harbour-core/wiki/PQ)|[`R`](https://github.com/Petewg/harbour-core/wiki/R)|[**`S`**](https://github.com/Petewg/harbour-core/wiki/S)|[**`T`**](https://github.com/Petewg/harbour-core/wiki/T)|[**`U`**](https://github.com/Petewg/harbour-core/wiki/U)| [**`V`**](https://github.com/Petewg/harbour-core/wiki/V)| [**`W`**](https://github.com/Petewg/harbour-core/wiki/W)| [**`X`**](https://github.com/Petewg/harbour-core/wiki/X)|
-|[**`Y`**](https://github.com/Petewg/harbour-core/wiki/Y)| [[`Z`]]
+|[**`Y`**](https://github.com/Petewg/harbour-core/wiki/Y)| [[Z]]
 
 See Also:
 * [**Documents of interest and references (links)**](https://github.com/Petewg/harbour-core/wiki/ References)
