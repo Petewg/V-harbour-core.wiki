@@ -4,8 +4,7 @@ These #defines can then accessed from inside user code by their literal definiti
 Most usual of them are:
 
 **\__HARBOUR\__**  
-holds the decimal representation of the hexadecimal harbour version. (Three bytes: Major + Minor + Release.)     
-for example:    
+holds the decimal representation of the hexadecimal harbour version. (Three bytes: Major + Minor + Release). For example:    
 `? __HARBOUR__`       
 for `harbour 3.2` it will return `197120` which is `0x030200` in Hexadecimal notation      
 which means : MajorVersion=03.MinorVersion=02.Release=00      
