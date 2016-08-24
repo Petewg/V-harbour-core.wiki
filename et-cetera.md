@@ -22,6 +22,7 @@ f.e.: `? __DATE__ , __TIME__` -->  `20160824 12:27:30`
 The full pathname of compiled source file as well as the line *being executed*.     
 f.e.: `? __FILE__ , __LINE__` --> `C:\dev\myapp\main.prg  32`      
 (can be particularly useful f.e. in debugging)
+(*see also: ProcName() & ProcLine() functions*)
 
 ------
 [[Home]]
