@@ -8,9 +8,18 @@ creates an index for the database open in the current work area.
 * **OrdKey( `<nOrder>|<cOrderName> [, <cOrderBagName>]` ) -> cIndexKey**     
 returns the key expression of an order.      
 `<nOrder>` is the position in the order list or alternatively `<cOrderName>` is the name of the order.      
-`<cOrderBagName>` is the name of index file in the disk that contains one or more orders. Is required only when multiple index files are opened and contain indexes with the same `<cOrderName>`.
+`<cOrderBagName>` is the name of index file in the disk that contains one or more orders. Is required only when multiple index files are opened and contain indexes with the same `<cOrderName>`.      
 
+* **ordKeyCount(`[cOrderName] [, cOrderBagName]`) -> nOrderKeys**     
 
+* **ordKeyGoto(`<nOrderKeyPos>`) -> lOk**       
+moves order key-pointer to a new order position.
+
+* **OrdKeyNo(`[cOrderName] [, cOrderBagName]`) -> nOrderKeyPos**     
+returns the current key number (positional).      
+
+* **ordKeyRelPos( [nNewPos] ) -> nOldPos**      
+returns relative position in index file (in a range from 0.0 to 1.0).
 
 
 * **OrdListAdd(`<cOrderBagName>,[<cOrderName>]`) -> NIL**       
