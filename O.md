@@ -10,7 +10,14 @@ returns the key expression of an order.
 `<nOrder>` is the position in the order list or alternatively `<cOrderName>` is the name of the order.      
 `<cOrderBagName>` is the name of index file in the disk that contains one or more orders. Is required only when multiple index files are opened and contain indexes with the same `<cOrderName>`.      
 
-* **ordKeyCount(`[cOrderName] [, cOrderBagName]`) -> nOrderKeys**     
+* **ordKeyAdd(`[cOrderName] [, cOrderBagName], <xKeyVal>`) -> lOk**     
+(!documentation needed!)
+
+* **ordKeyDel(`[cOrderName] [, cOrderBagName], <xKeyVal>`) -> lOk**     
+(!documentation needed!)
+
+* **ordKeyCount(`[cOrderName] [, cOrderBagName]`) -> TotalKeys**     
+returns total number of order keys.
 
 * **ordKeyGoto(`<nOrderKeyPos>`) -> lOk**       
 moves order key-pointer to a new order position.
