@@ -5,15 +5,15 @@ set the condition and scope for an order and returns true on success, false on e
 * **OrdCreate( `<cIndexFile>, [<cIndexName>], <cIndexExpr>, <bIndexExpr>, [<lUnique>]` ) -> NIL**     
 creates an index for the database open in the current work area.
 
-* **OrdKey( `<nOrder>|<cOrderName> [, <cOrderBagName>]` ) -> cIndexKey**     
+* **OrdKey( `<cOrderName>|<nOrder> [, <cOrderBagName>]` ) -> cIndexKey**     
 returns the key expression of an order.      
-`<nOrder>` is the position in the order list or alternatively `<cOrderName>` is the name of the order.      
+`<cOrderName>` is the name of the order or alternatively `<nOrder>` is the position in the order list.      
 `<cOrderBagName>` is the name of index file in the disk that contains one or more orders. Is required only when multiple index files are opened and contain indexes with the same `<cOrderName>`.      
 
-* **ordKeyAdd(`[cOrderName] [, cOrderBagName], <xKeyVal>`) -> lOk**     
+* **ordKeyAdd(`[cOrderName|nOrder] [, cOrderBagName], <xKeyVal>`) -> lOk**     
 (!documentation needed!)
 
-* **ordKeyDel(`[cOrderName] [, cOrderBagName], <xKeyVal>`) -> lOk**     
+* **ordKeyDel(`[cOrderName|nOrder] [, cOrderBagName], <xKeyVal>`) -> lOk**     
 (!documentation needed!)
 
 * **ordKeyCount(`[cOrderName] [, cOrderBagName]`) -> TotalKeys**     
