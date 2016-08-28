@@ -1,4 +1,5 @@
-[Back To Home](https://github.com/Petewg/harbour-core/wiki)     
+[[Home]]    
+
 * **hb_idleAdd(`<bAction>`) -> nHandle**     
 adds a new background task and return its handle. `<bAction>` is the code-block being executed during each idle state.
 
@@ -78,4 +79,4 @@ determines if `<xExp>` evaluates to a symbol value (type S).
 * **hb_IsTimestamp(`<xExp>`) -> lResult**          
 determines if `<xExp>` evaluates to a timestamp (type T).
 
-[Back To Home](https://github.com/Petewg/harbour-core/wiki)    
+[[Home]]    
