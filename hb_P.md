@@ -1,4 +1,4 @@
-[Back to Home](https://github.com/Petewg/harbour-core/wiki)    
+[[Home]]    
 
 * **hb_PathJoin(`<cPathAbsolute>, <cPathRelative>`) -> cResultPath**    
 attempts to, safely, join the given paths to form a unified one.     
@@ -37,4 +37,4 @@ returns the value passed in the `<nParam>` parameter and optionally assigns a ne
 
 TODO: hb_PathNormalize(), hb_PathRelativize(), hb_PCodeVer()
 
-[Back to Home](https://github.com/Petewg/harbour-core/wiki)    
+[[Home]]    
