@@ -1,4 +1,4 @@
-[Back to Home](https://github.com/Petewg/harbour-core/wiki)    
+[[Home]]    
 
 * **hb_Val( `<cStr> [, <nLen>` ] ) -> nVal**        
 similar to Val() but set length for numeric result to passed string length or `<nLen>` parameter if is large enough. 
@@ -92,4 +92,4 @@ creates temp file and stores the name of created file into (by ref) `cFileName`.
 
 * **hb_vfWriteAt( `<pHandle>, <cBuff>, [ <nToWrite> ], [ <nAtOffset> ]` ) -> nWritten**     
 
-[Back to Home](https://github.com/Petewg/harbour-core/wiki)    
+[[Home]]    
