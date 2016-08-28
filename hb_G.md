@@ -1,4 +1,5 @@
-[Back To Home](https://github.com/Petewg/harbour-core/wiki)    
+[[Home]]    
+
 * **hb_gcAll() -> NIL**        
 Scans the memory and releases all garbage memory blocks.
 
@@ -24,4 +25,4 @@ unlocks previously locked console output.
 * **hb_GtVersion() -> cGtID**       
 returns GT identifier, e.g.: `WVT`
 
-[Back To Home](https://github.com/Petewg/harbour-core/wiki)    
+[[Home]]    
