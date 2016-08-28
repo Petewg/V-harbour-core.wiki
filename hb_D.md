@@ -1,4 +1,4 @@
-[Back To Home](https://github.com/Petewg/harbour-core/wiki)              
+[[Home]]    
 * **hb_Date(`[<nYear>, <nMonth>, <nDay>]`) -> dDate**    
 Harbour extension to the Date() function that returns a date value from the supplied day, month and year values. If any of them is invalid or missing, an empty date is returned. If none of them is supplied, the current date is returned.
 
@@ -100,4 +100,4 @@ Harbour extension to the DtoC() function. It converts a date value `<dDate>` (or
 * **hb_DtoT(`<dDate> [, <cnTime>]`) -> tTimeStamp**     
 returns a `timestamp` from the date and time values. `<dDate>` is a date value and `<cnTime>` is the time part and could be a number (as from Seconds()) or a string (as from Time()), (see time string format).
 
-[Back To Home](https://github.com/Petewg/harbour-core/wiki)   
+[[Home]]    
