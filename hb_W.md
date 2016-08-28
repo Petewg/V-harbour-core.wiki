@@ -1,4 +1,4 @@
-[Back to Home](https://github.com/Petewg/harbour-core/wiki)     
+[[Home]]    
 
 * **hb_WAEval( `<pBlock>` ) -> NIL**     
 evaluates given `<pBlock>` in each used worakrea.
@@ -12,4 +12,4 @@ similar to above *'hb_WildMatch()'* but case insensitive.
 
 **NOTE: For hb_wapi\* and hb_win\* family functions see [[Contribs]] - [[HBWIN]]**
 
-[Back to Home](https://github.com/Petewg/harbour-core/wiki)     
+[[Home]]    
