@@ -1,4 +1,5 @@
-[Back To Home](https://github.com/Petewg/harbour-core/wiki)              
+[[Home]]    
+
 * **hb_FCommit(`<hFileHandle>`) -> NIL**         
 Flushes the buffers and causes all buffered data to be written to an opened file.
 
@@ -105,4 +106,4 @@ similar to 'hb_FTempCreate()'. Main differences are: added the `<cExtension>` pa
 * **hb_FUnlock(`<nHandle>, <nOffset>, <nBytes>`) -> lSuccess**     
 Unlocks part or all of a file with `<nHandle>` handler.
 
-[Back To Home](https://github.com/Petewg/harbour-core/wiki)   
+[[Home]]    
