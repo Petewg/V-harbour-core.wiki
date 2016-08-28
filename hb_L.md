@@ -1,4 +1,5 @@
-[Back to Home](https://github.com/Petewg/harbour-core/wiki)    
+[[Home]]
+
 * **hb_langErrMsg(` <nErrorCode> `) -> cErrorMessage**      
 return the error message associated with an error code using the current language selected. `<nErrorCode>` is one of the generic error codes (EG_...) defined in error.ch
 
@@ -22,4 +23,4 @@ sets `<cNewLang>` as default language module for national messages like date/mon
 * **hb_LeftEqI(` <cString>, <cSubString> `) -> lEqual**      
 returns .T. when all characters (with the given order) of `<cSubString>` matching to leftmost (same length) part of `<cString>`. Same as 'hb_LeftEq()' but **case insensitive!**
 
-[Back to Home](https://github.com/Petewg/harbour-core/wiki)    
+[[Home]]
