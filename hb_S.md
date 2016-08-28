@@ -1,4 +1,4 @@
-[Back to Home](https://github.com/Petewg/harbour-docs)     
+[[Home]]    
 
 * **hb_Scroll( `nTop, nLeft, nBottom, nRight, cnColor, cFillChar` ) -> NIL**     
 
@@ -16,7 +16,6 @@ reports how many CPU and/or System seconds have elapsed since the beginning of t
 |11 | Sum of the *user* CPU time of the current + child process|
 |12 | Sum of the *system* CPU time of the current + child process|
 |13 | Sum of (11+12)|
-
             
          
 * **hb_SecToT( `<nSeconds>` ) -> tTime**    
@@ -89,4 +88,4 @@ Performs a XOR operation in each character of `<cString>` with the string or num
 
 NOTE: there exist (in harbour-core library) a hb_socket* family of functions. See [Harbour Socket API](https://github.com/Petewg/V-harbour-core/wiki/%C2%A0Harbour-Socket-API)
 
-[Back to Home](https://github.com/Petewg/harbour-core/wiki)     
+[[Home]]    
