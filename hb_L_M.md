@@ -12,7 +12,9 @@ returns the name of the language module in use or specified.
 dynamically creates new lang module, translating an existing one then registers it. (for usage example, see Harbour's ChangeLog.txt).
 
 * **hb_langSelect(` [<cNewLang>][, <cCodepage>] `) -> cOldLang**      
-set a default language module for date/month names, internal warnings, NatMsg messages and internal errors. You must REQUEST the language module you intend to use (e.g.: REQUEST HB_LANG_PT for Portuguese) otherwise RTE occurs.
+sets `<cNewLang>` as default language module for national messages like date/month names, internal warnings and errors, etc. Before calling the function, the language module `<cNewLang>` must have been REQUESTed (e.g.: REQUEST HB_LANG_PT , for Portuguese), otherwise RTE occurs. `<cCodepage>`  is the optional code-page ID into which the language module strings will be automatically converted (encoded) by Harbour. Returns the previous used language ID.    
+
+--------------------------------------------
 
 * **hb_LeftEq(` <cString>, <cSubString> `) -> lEqual**    
  returns .T. when all characters (with the given order) of `<cSubString>` matching to leftmost (same length) part of `<cString>`. Basicaly it's equivalent to: `( Left( <cString1>, Len( <cString2> ) ) == <cString2> )`, but faster and shorter. Can be used f.e. to check if `<cString>` *begins with* `<cSubString>`.  **NOTE: Case sensitive!**
@@ -44,6 +46,6 @@ converts milliseconds to tTimestamp value.
 restores saved memory variables (public, privates). Returns: 1st restored value or NIL if no value restored or .F. on error.
 
 * **hb_mvSave(` <cFileName>, [cMask] [, lIncludeMask] `) -> NIL**      
-saves memory variables (public, privates), visible within the current procedure or user-defined function, to a memory file (`.hbv`). Supports variable names lengthier than 10 chars.
+saves memory variables (public, privates), visible within the current procedure or user-defined function, to a memory file (`.hbv`). *Supports variable names lengthier than 10 chars.*
 
 [Back to Home](https://github.com/Petewg/harbour-core/wiki)    
