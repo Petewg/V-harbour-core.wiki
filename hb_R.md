@@ -1,4 +1,4 @@
-[Back to Home](https://github.com/Petewg/harbour-core/wiki)     
+[[Home]]    
 
 * **hb_Rand32() -> nRandomInt**      
 returns a randomly grabbed integer between `0` and `0xFFFFFFFF` inclusive. - (0xFFFFFFFF = 4.294.967.295)
@@ -34,4 +34,4 @@ releases a CPU time slice, that is, causes current thread (or application) to re
 * **hb_Run( `<cCommand>` ) -> nErrorLevel**     
 returns the exit-code (or OS errorlevel) that results by executing (running) of `<cCommand>`.
 
-[Back to Home](https://github.com/Petewg/harbour-core/wiki)     
+[[Home]]    
