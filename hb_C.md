@@ -1,4 +1,4 @@
-[Back To Home](https://github.com/Petewg/harbour-core/wiki)              
+[[Home]]    
 * **hb_CDay(`<nDay>`) -> cDayName**           
 returns the name of day specified by `<nDay>`. Valid range [ 1 ... 7 ]. Returns empty string if `<nDay>` is out of valid range. RTE occurs if `<nDay>` is NIL (i.e. not passed).
 
@@ -77,4 +77,4 @@ returns the current working disk drive as a single capital letter (e.g. `C` ) an
 * **hb_CWD(`[<cNewDir>]`) -> cCurrentDir**    
 returns the full current working directory (including the drive letter and a trailing path separator) and optionally changes it to `<cNewDir>`.
 
-[Back To Home](https://github.com/Petewg/harbour-core/wiki)   
+[[Home]]    
