@@ -1,4 +1,4 @@
-[Back to Home](https://github.com/Petewg/harbour-core/wiki)    
+[[Home]]    
 
 * **hb_UAt( `<cSubString>, <cString>, [<nFrom>], [<nTo>]` ) -> nAt**        
 Unicode counterpart of 'hb_At()'.
@@ -86,4 +86,4 @@ same as 'SubStr()' but applicable to UTF8 encoded text.
 * **hb_utf8ToStr( `<cUTF8Str> [, <cCPID>]` ) -> cStr**       
 translation from UTF-8. `<cCPID>` is Harbour codepage id, f.e.: "EN", "ES", "ESWIN" etc. When not given then default HVM codepage (set by hb_cdpSelect()) is used.
 
-[Back to Home](https://github.com/Petewg/harbour-core/wiki)    
+[[Home]]    
