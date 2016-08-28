@@ -1,4 +1,4 @@
-[Back To Home](https://github.com/Petewg/harbour-core/wiki)   
+[[Home]]
 * **hb_base64Decode(`<cBase64Encoded>`) -> cDecoded**       
 decodes and returns a BASE64 encoded binary or string.
 
@@ -100,4 +100,4 @@ same as 'hb_ByteSwapL()' but returns a 32 bits unsigned integer.
 * **hb_ByteSwapW(`<nValue>`) -> nNewValue**       
 same as 'hb_ByteSwapI()' but returns a 16 bits unsigned integer. In both cases the binary representation of the returned value is exactly the same.
 
-[Back To Home](https://github.com/Petewg/harbour-core/wiki)   
+[[Home]]
