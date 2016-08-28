@@ -1,4 +1,4 @@
-[Back to Home](https://github.com/Petewg/harbour-core/wiki)     
+[[Home]]    
 
 * **hb_TokenCount( `<cString> [, <cDelim>, <lSkipStrings>, <lDoubleQuoteOnly> ]` ) -> nTokens**       
 returns the number of tokens in the string. See hb_Atokens().
@@ -30,4 +30,4 @@ converts a date or timestamp value to numeric value. The integer part of returne
 * **hb_TtoS( `<dDate>|<tTimeStamp>` ) -> cDateTime**      
 converts a date or timestamp value to string formated as `YYYYMMDDHHMMSSFFF`.
 
-[Back to Home](https://github.com/Petewg/harbour-core/wiki)     
+[[Home]]    
