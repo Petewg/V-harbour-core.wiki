@@ -1,4 +1,5 @@
-[Back To Home](https://github.com/Petewg/harbour-core/wiki)     
+[[Home]]    
+
 * **hb_HAllocate( `<hHash>, <nItems>`)**      
 Pre-allocates space for <nElements> hash items. Useful when you are going to add a set of new items because you will save the time spent in grabbing each new element.
 
@@ -120,4 +121,4 @@ returns an array with all the associated values (not the keys) of a hash.
 
 Note: For detailed documentation about Harbour hashes please visit Juan Gamero's site at https://github.com/zgamero/sandbox/wiki/2.7-Hashes     
 
-[Back To Home](https://github.com/Petewg/harbour-core/wiki)   
+[[Home]]    
