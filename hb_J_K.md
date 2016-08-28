@@ -1,4 +1,4 @@
-[Back to Home](https://github.com/Petewg/harbour-core/wiki)    
+[[Home]]    
 
 * **hb_jsonDecode(`<cJSON>, <@xValue>` ) -> nLengthDecoded**     
 decodes the `<cJSON>` encoded string into the `<xValue>` variable, passed by reference. Returns the number of processed symbols. 
@@ -6,6 +6,7 @@ decodes the `<cJSON>` encoded string into the `<xValue>` variable, passed by ref
 * **hb_jsonEncode(`<xValue> [, <lHuman>]` ) -> cJSON**          
 encodes `<xValue>` to JSON format. `<lHuman>` if set to .T., makes the output string more human-readable, (default is .F.). Code-blocks are stored as "null", object as arrays (methods are not recorded). 
 
+---
 * **hb_keyChar(` <nKey> `) -> <cChar>**     
 
 * **hb_keyClear() - NIL**       
@@ -38,3 +39,4 @@ can be used instead of KEYBOARD/__KEYBOARD(), for adding Inkey() codes to the ke
 
 * **hb_keyVal(`<nExtKey>`) -> nKeyVal | nCharVal**        
 
+[[Home]]    
