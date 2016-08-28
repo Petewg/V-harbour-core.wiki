@@ -1,4 +1,4 @@
-[Back To Home](https://github.com/Petewg/harbour-core/wiki)              
+[[Home]]    
 
 * **hb_eol() -> cEndOfLineMarker**    
 returns the platform/OS specific `EOL` (end of line marker, char or pair of chars).
@@ -14,3 +14,5 @@ Executes `<sFuncSym>` with `<object>` set as QSELF() value.
 
 * **hb_EndObject() -> oSelf**          
 (TODO!)
+
+[[Home]]    
