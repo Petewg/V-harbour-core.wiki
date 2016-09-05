@@ -21,11 +21,13 @@ reports how many CPU and/or System seconds have elapsed since the beginning of t
 * **hb_SecToT( `<nSeconds>` ) -> tTime**    
 converts `<nSeconds>` seconds to tTimestamp value.
 
-* **hb_Serialize(` <xValue>, [<lNumSize>], [<cCdpIN>], [<cCdpOUT>] `) -> cSerialized**      
-converts `<xValue>` (can be a complex type like a timestamp or a set of data of different types like an array or object) into a sequence of bytes that can be used in various ways, (e.g.: save to disk, transmit across a network et.c.). It can be rebuilt, later, to its original form using 'hb_Deserialze()'.
+* **hb_Serialize(`<xValue>, [<lNumSize>], [<cCdpIN>], [<cCdpOUT>]`) -> cSerialized**      
+converts `<xValue>` into a **sequence of bytes** that can be used in various ways, (e.g.: save to disk, transmit across a network et.c.).     
+`<xValue>` can be a set of data of different types like an *array* or *object* or a complex type like *timestamp*.   
+The important thing is that the serialized data can be **rebuilt**, later, to **its original form** using the supplementary function *hb_Deserialize()* (see below).
 
 * **hb_Deserialize( `<cSerialized>, [<cCdpIN>], [<cCdpOUT>]` ) -> xValue**   
-recreates to its original structure and returns a complex value or a set of values, previously serialized by 'hb_Serialize()'.
+reconstructs the `<cSerialized> byte sequence, previously created (serialized) by 'hb_Serialize()', and returns the data in their original structure, (f.e. array, timestamp, object etc).
 
 * **hb_SetCodepage()**  - depreciated! use **hb_cdpSelect()** instead.
 
