@@ -28,6 +28,9 @@ The important thing is that the serialized data can be **rebuilt**, later, to **
 
 * **hb_Deserialize( `<cSerialized>, [<cCdpIN>], [<cCdpOUT>]` ) -> xValue**   
 reconstructs the `<cSerialized> byte sequence, previously created (serialized) by 'hb_Serialize()', and returns the data in their original structure, (f.e. array, timestamp, object etc).
+The optional parameters `<cCdpIN>` and `<cCdpOUT>` used for code-page translation in serialization and deserialization operations. By default VM CP is used.
+
+
 
 * **hb_SetCodepage()**  - depreciated! use **hb_cdpSelect()** instead.
 
