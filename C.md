@@ -15,7 +15,8 @@ returns an integer numeric value in the range 0 to Maxcol(), representing the cu
 activates the specified color pair from the current list of color attributes (established by SETCOLOR()). see Color.ch for `<nColorIndex>` values.
 
 * **CtoD( `<cDateString>` ) -> dDate**          
-converts a character string into a Date value.  If `<cDateString>` is not a valid date string or is empty, an empty date is returned.
+converts a character string into a Date value.  If `<cDateString>` is not a valid date string or is empty, an empty date is returned.   
+<u>NOTE:</u> The result is affected by the current SET DATE/SET DATE FORMAT and SET EPOCH settings, which may lead to unexpected/incorrect results. For conversions between DATE to CHARACTER and vice-versa, use DtoS()/StoD() that are independent of those settings.
 
 * **CToDoW( `<cName>` ) -> nOrdinal**                   
 converts name of day of the week to its ordinal number.
