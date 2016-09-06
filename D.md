@@ -3,16 +3,16 @@
 returns the current system date as reported by the system clock.
 
 * **Day( `<dDate>` ) -> nDay**        
-returns the numeric day of the month of <dDate>. When <dDate> is an empty date, the function returns zero. 
+returns the numeric day of the month of `<dDate>`. When `<dDate>` is an empty date, the function returns zero. 
 
 * **Days( `<nSecs>` ) -> nDay**        
 converts `<nSecs>` seconds to the equivalent number of days
 
-* **DaysInMonth( `<nMonth>, <lLeapYear>` ) -> nDaysInMonth**        
+* **DaysInMonth( `<nMonth>`, `<lLeapYear>` ) -> nDaysInMonth**        
 returns the number of days in month.
 
 * **DaysToMonth( `<nMonth>, <lLeapYear>` ) -> nDaysToMonth**        
-return total number of days from first of Jan to beginning of <nMonth>.
+return total number of days from first of Jan to beginning of `<nMonth>`.
 
 * **dbAppend( `[<lUnLockAll>]` ) -> <lSuccess>**        
 adds a new empty record to the end of the database in the current or aliased work area. By default
@@ -217,7 +217,8 @@ returns the day of the week as a number between `1` and `7` or `0` if `<dDate>` 
 returns a calendar day number that specifies which day of the year `<dDate>` represents. If dDate is NULL, the system date is used. An empty or invalid date returns `0`.
 
 * **DToC(`<dDate>`) -> cDate**         
-converts a date value to string. returned value is formatted in the current date format (default: `mm/dd/yy`).  A null date returns a string of spaces equal in length to the current date format.
+converts a date value to string. returned value is formatted in the current date format (default: `mm/dd/yy`).  A null date returns a string of spaces equal in length to the current date format.   
+<u>NOTE:</u> The result is affected by the current SET DATE/SET DATE FORMAT and SET EPOCH settings, which may lead to unexpected/incorrect results. For conversions between DATE to CHARACTER and vice-versa, use DtoS()/StoD() that are independent of those settings.
 
 * **DToS( `<dDate>` ) -> cDate**         
 returns a character string in `YYYYMMDD` format. If `<dDate>` is empty returns an eight spaces long string.     
