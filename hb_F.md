@@ -4,7 +4,7 @@
 Flushes the buffers and causes all buffered data to be written to an opened file.
 
 * **hb_FCopy(`<cSourceFile>, <cDestinationFile>`) -> nSuccess**         
-Low level file copy. returns 0 on success, nFError on failure.
+Low level file copy. returns 0 on success, nFError on failure. (see also: `hb_vfCopyFile()`)
 
 * **hb_FCreate(`<cFile>, <nCreateFlags>, <nOpenFlags>`) -> nHandle**        
 attempts to create `cFile`. returns handle to created file on success or nFError on failure.
