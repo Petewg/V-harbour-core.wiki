@@ -37,6 +37,7 @@ returns an array of files matching the `<cDirspec>` and `[<cAttributes>]` (if an
 * **hb_vfDirMake( `<cDirName>` ) -> nSuccess**      
 
 * **hb_vfDirRemove( `<cDirName>` ) -> nSuccess**        
+attempts to remove `<cDirName>`. It returns `0` on success otherwise `-1`. If `<cDirName>` is in use by other application or it is not empty hb_vfDirRemove() will fail with `-1`.
 
 * **hb_vfDirSpace( `<cDirName>, [<nInfoType>]` ) -> nFreeSpace**       
 
