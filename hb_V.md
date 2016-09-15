@@ -25,7 +25,7 @@ retruns Harbour version info. where `<n>` can be: 2 => HB_VERSION_MAJOR (num), 3
 
 * **hb_vfCopyFile( `<cFileSrc>, <cFileDst>` ) -> nResult**        
 returns `0` on success, nFError on failure.    
-If <cDestinationFile> exists, it will be overwritten, unless it is "read only",   
+If `<cDestinationFile>` exists, it will be overwritten, unless it is "read only",   
 in which case hb_FCopy() will fail with -1.  (see also: `hb_FCopy()`)
 
 
