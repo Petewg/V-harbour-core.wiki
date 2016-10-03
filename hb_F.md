@@ -44,7 +44,11 @@ returns `.T.` if `<cPattern>` matches to `<cFileName>`, otherwise returns `.F.`
 Locks part or all of a file with `<nHandle>` handler.
 
 * **hb_FNameDir(`<cFileName>`) -> cDir**        
-returns full-path-name of `<cFileName>`including drive letter and trailing path-separator.
+returns full-path-name of `<cFileName>`including drive letter and trailing path-separator.   
+f.e. : 
+> cMyfile := hb_CWD() + "mydbf.dbf"    
+> ? cMyFile ->  C:\Appls\bin\data\mydbf.dbf    
+> ? hb_FNameDir( cMyFile ) -> C:\Appls\bin\data\    
 
 * **hb_FNameExists(`<cFileName>`) -> lExists**          
 return true if **any kind** of directory entry exists with the given name. It doesn't matter if it's regular file, directory, device, symbolic link or whatever is considered as directory entry, in the file system of current OS. It is somehow similar to *hb_FileExists()*, which however doesn't take into account directories.
