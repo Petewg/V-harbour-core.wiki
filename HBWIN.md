@@ -83,7 +83,10 @@ checks if UNICODE encoding is in use or not.
 * **wapi_CreateDC(`[<cDriver>], [<cDeviceName>], [<cOUtput>], <pDeviceMode>`) -> hDC**   
 
 * **wapi_FindWindow(`[cClassName], [cWindowName]`) -> hWnd**    
- returns a handle to the top-level window whose window name (i.e. title) match the `cWindowName`.
+ returns a handle to the top-level window whose window name (i.e. title) match the `cWindowName`.   
+<u><em>**NOTE:**</em></u> The `hWnd` returned by this function is actually a pointer. 
+Use `win_P2N( hWnd )`, if needed, to convert it to a usable (numeric) handler. The same apply for all the hbwin functions that return a `hWnd`.
+
 
 * **wapi_GetACP() -> nCodePage**    
 * **wapi_GetActiveWindow() -> hWnd**      
