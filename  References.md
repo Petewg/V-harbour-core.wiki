@@ -1,12 +1,12 @@
 [Back to Home](../wiki)
-###<u>**Must visit** sites</u>  with (original) valuable Harbour documentation   
+###<u>**Must visit** sites</u>  with valuable Harbour documentation   
  * [Juan Luis Gamero's sandbox](https://github.com/zgamero/sandbox/wiki)     
  * [Alexander Kresin's  Harbour for beginners (and not only!) pages](http://www.kresin.ru/en/hrbfaq_3.html#Doc)   
  * [Harbour Reference Guide (old, in raw text format)](https://harbour.github.io/doc/index.html)   
+ * [Harbour Reference Guide (by Giovanni Di Maria)](http://www.elektrosoft.it/tutorials/Harbour-Reference-Guide/harbour-reference-guide.htm)
  * [A starters guide to Harbour -by gTxBase] (http://www.gtxbase.org/index.php/en/harbour-project-en/19-hrg-es-es)
  * [Harbour Manual -by marinas-gui] (http://www.marinas-gui.org/projects/harbour_manual/)
  * [Viktor's installation/build/usage guide](https://github.com/vszakats/harbour-core) (scroll down to Readme.md)
- * [Harbour Reference Guide (by Giovanni Di Maria)](http://www.elektrosoft.it/tutorials/Harbour-Reference-Guide/harbour-reference-guide.htm)
  * [Harbourdoc (by José Quintas, -be patient on loading page)](http://www.harbourdoc.com.br/)
  * (more to come..)   
 
