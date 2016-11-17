@@ -1,5 +1,6 @@
 [Back to Home](../wiki)
-###<u>**Must visit** sites</u>  with valuable Harbour documentation   
+###<u>**Must visit** sites</u>  with valuable Harbour documentation  
+ * [Harbour documentation](https://harbour.github.io/doc/)    
  * [Juan Luis Gamero's sandbox](https://github.com/zgamero/sandbox/wiki)     
  * [Harbour for beginners (by Alexander Kresin)](http://www.kresin.ru/en/hrbfaq_3.html#Doc)   
  * [Harbour Reference Guide (by Giovanni Di Maria)](http://www.elektrosoft.it/tutorials/Harbour-Reference-Guide/harbour-reference-guide.htm)
