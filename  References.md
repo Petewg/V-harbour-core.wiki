@@ -1,22 +1,24 @@
 [Back to Home](../wiki)
 ###<u>**Must visit** sites</u>  with valuable Harbour documentation
 
- * [Harbour Reference Guide (official)](https://harbour.github.io/doc/) greatly overhauled by Viktor Szakats.  
- Seems that finally "Habemus Docs!" :-)
+ * [**Harbour Reference Guide**](https://harbour.github.io/doc/)    
+   Recently greatly overhauled by Viktor Szakats. --seems that finally, *"Habemus Docs!"* :-)  
 
- * [Juan Luis Gamero's sandbox](https://github.com/zgamero/sandbox/wiki)     
- * [Harbour for beginners (by Alexander Kresin)](http://www.kresin.ru/en/hrbfaq_3.html#Doc)   
+ ------   
+ * [Harbour for beginners (by Alexander Kresin)](http://www.kresin.ru/en/hrbfaq_3.html#Doc)
+ * [Juan Luis Gamero's sandbox](https://github.com/zgamero/sandbox/wiki)
+ * [Viktor's **Welcome to Harbour** (all about Harbour installation/build/usage etc.)](https://github.com/vszakats/harbour-core#welcome-to-harbour)
 
- * [Harbour Reference Guide (old, in raw text format)](https://harbour.github.io/doc/index.html)
+See also: 
  * [Harbour Reference Guide (by Giovanni Di Maria)](http://www.elektrosoft.it/tutorials/Harbour-Reference-Guide/harbour-reference-guide.htm)
  * [A starters guide to Harbour (by gTxBase)] (http://www.gtxbase.org/index.php/en/harbour-project-en/19-hrg-es-es)
  * [Harbour Manual (by marinas-gui)] (http://www.marinas-gui.org/projects/harbour_manual/)
- * [Harbourdoc (by José Quintas)](http://www.harbourdoc.com.br/)
- * [The Oasis! (the legendary repository of Phil Barnett (r.i.p.), from early Cl*pper times)] (https://harbour.github.io/the-oasis/)    
-(mirrored into harbour's github repository, thanks to Viktor!)
+ * [Harbourdoc (by José Quintas)](http://www.harbourdoc.com.br/)   
 
-See also: 
- * [Viktor's installation/build/usage guide](https://github.com/vszakats/harbour-core) (scroll down to Readme.md)   
+And don't miss this:
+ * [The Oasis! (the legendary repository of Phil Barnett (r.i.p.), from early Cl*pper times)] (https://harbour.github.io/the-oasis/)    
+(transferred into harbour's github repository, thanks to Viktor!)
+
 
  * \[more to come...\]   
 
