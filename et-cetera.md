@@ -13,7 +13,7 @@ f.e.: `? __FILE__ , __LINE__` --> `C:\dev\myapp\main.prg           32`
 (*see also: ProcName() & ProcLine() functions*)
 
 **\_\_DATE_\_** and  **\_\_TIME__**      
-the build date and time, that is, the date-time when the executable was created, in the form: **`YYYYMMDD`** and **`HH:MM:SS`** respectively.       
+the build date and time, that is, the date-time when the particular .prg file (into which the \_\_DATE_\_ and/or \_\_TIME__ literals are encountered), was compiled, in the form: **`YYYYMMDD`** and **`HH:MM:SS`** respectively.       
 f.e.: `? __DATE__ , __TIME__` -->  `20160824 12:27:30`    
 (potentially useful f.e. in application versioning). 
 
