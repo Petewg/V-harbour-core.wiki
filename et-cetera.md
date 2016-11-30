@@ -25,6 +25,7 @@ for `harbour 3.2` it will return `197120` which is `0x030200` in Hexadecimal not
 whereas for `harbour 3.4` (Viktor's fork) it will be: `197632` or `0x030400` in Hexadecimal.     
 (*see also hb_Version() & Version() functions*)
 
+----
 
 ### Dos Error Codes          
 
