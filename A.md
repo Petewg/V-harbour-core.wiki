@@ -44,7 +44,7 @@ displays a simple modal dialog box with a message and one or more options the us
 `<aOptions>` defines a list of up to 4 possible options.
 the function returns a numeric value indicating which option was chosen. If the `Esc` key was pressed, returns `0` (zero).
 
-* **Alias(`[<nWorkarea>]`) -> cAlias | <"">**       
+* **Alias(`[<nWorkarea>]`) -> cAlias | ""**       
 returns the alias of the `<nWorkArea>` or the alias of the current work area if `<nWorkArea>` is not provided.
 If no database file is opened in current or given work area, it returns `null` string.
 
