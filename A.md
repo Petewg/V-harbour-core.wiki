@@ -55,7 +55,7 @@ removes leading and trailing spaces from `<cString>`.
 Invokes debugger.
 
 * **AMPM(`[<cTime>]`) -> cTime**       
-converts a time string to 12-hour `HH:MM:SS pm/am` format, where `HH` `<=` `12` suffixed by either `am` if `[<cTime>]` represents an 'ante meridiem' (before midday) hour or `pm` if it is 'post meridiem' (after midday). If `[<cTime>]` is not given it returns `12 am`.
+returns the `[<cTime>]` time string in 12-hour format (`HH:MM:SS pm/am`), that is, the hour (`HH`) part is displayed as  a `<=` `12` value and an added suffix which is either ` am` if `[<cTime>]` is an 'ante meridiem' (before midday) hour or ` pm` if it is 'post meridiem' (after midday). If `[<cTime>]` is not given the function returns `12 am`.
 
 * **AMonths() -> aMonths**       
 returns an array with all the months names in the selected current language.
