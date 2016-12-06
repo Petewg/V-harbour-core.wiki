@@ -1,6 +1,7 @@
 [[Home]]    
 * **hb_CDay(`<nDay>`) -> cDayName**           
-returns the name of day specified by `<nDay>`. Valid range [ 1 ... 7 ]. Returns empty string if `<nDay>` is out of valid range. RTE occurs if `<nDay>` is NIL (i.e. not passed).
+returns the name of day specified by `<nDay>`. Valid range [ 1 ... 7 ]. Returns empty string if `<nDay>` is out of valid range. RTE occurs if `<nDay>` is NIL (i.e. not passed).    
+Worth noting that the returned value is identical to that of `CDoW()` but the later accepts a date value as parameter.
 
 * **hb_cdpCharMax(`[<cCPID>]`) -> nChars**           
 returns the total characters included in current or given `<cCPID>` code-page character table. Basically, `65535` for Unicode or `255` for non-Unicode code-pages.
