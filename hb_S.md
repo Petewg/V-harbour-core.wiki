@@ -47,7 +47,7 @@ set automatic output character translation.(see params description below).
 * **hb_SetTermCP(`<cTermCP> [, <cHostCP>] [,<lBoxChar>]`)**    
 set both, input and output automatic character translation.    
   
-   <u>PARAMS of above three hb_Set*CP functions:</u> :point_up:   
+   <u>PARAMS</u> of above:point_up: three hb_Set*CP functions:    
 `<cTermCP>` is encoding used on external (terminal) side.            
 `<cHostCP>` is encoding used internally, if not given then current code page is used.
 some of GTs which uses unicode output may ignore `<cTermCP>`.     
