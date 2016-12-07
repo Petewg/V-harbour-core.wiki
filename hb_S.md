@@ -21,7 +21,7 @@ reports how many CPU and/or System seconds have elapsed since the beginning of t
 * **hb_SecToT( `<nSeconds>` ) -> tTime**    
 converts `<nSeconds>` seconds to tTimestamp value.
 
-* **hb_Serialize(`<xValue>, [<lNumSize>], [<cCdpIN>], [<cCdpOUT>]`) -> cSerialized**      
+* **[hb_Serialize](`<xValue>, [<lNumSize>], [<cCdpIN>], [<cCdpOUT>]`) -> cSerialized**      
 converts `<xValue>` into a **sequence of bytes** that can be used in various ways, (e.g.: save to disk, transmit across a network et.c.).     
 `<xValue>` can be a set of data of different types like an *array* or *object* or a complex type like *timestamp*.   
 The optional parameters `<cCdpIN>` and `<cCdpOUT>`, if defined, are used for code-page translation in serialization and de-serialization operations. By default `VM's` code-page is used.    
