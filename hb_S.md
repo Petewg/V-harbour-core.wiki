@@ -21,7 +21,7 @@ reports how many CPU and/or System seconds have elapsed since the beginning of t
 * **hb_SecToT( `<nSeconds>` ) -> tTime**    
 converts `<nSeconds>` seconds to tTimestamp value.   
 
-      :star::star::star:   
+       :gem:   
 * **hb_Serialize(`<xValue>, [<lNumSize>], [<cCdpIN>], [<cCdpOUT>]`) -> cSerialized**   
 converts `<xValue>` into a **sequence of bytes** that can be used in various ways, (e.g.: save to disk, transmit across a network et.c.).     
 `<xValue>` can be a set of data of different types like an *array* or *object* or a complex type like *timestamp*.   
@@ -32,7 +32,7 @@ The serialized data can be **rebuilt**, later, to **its original form** using th
 reconstructs the `<cSerialized>` byte sequence, previously created (serialized) by 'hb_Serialize()', and returns the data in their original structure, (f.e. array, timestamp, object etc).
 The optional parameters `<cCdpIN>` and `<cCdpOUT>`, if defined, are used for code-page translation in serialization and de-serialization operations. By default `VM's` code-page is used.   
 
-    :star::star::star:   
+     :gem:   
 
 * **hb_SetCodepage()**   :-1: depreciated! use **hb_cdpSelect()** instead.
 
