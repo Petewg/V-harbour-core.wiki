@@ -38,8 +38,8 @@ Sets the value of `<xVar>` to `<xValue>` **if either** `<xVar>` value is NIL or 
 * **hb_DefaultValue(`<xValue>, <xDefaultValue>`) -> xReturn**      
 returns `<xDefaultValue>` if `<xValue>` is NIL or different type of `<xDefaultValue>`, otherwise returns `<xValue>`. It's similar to hb_Default() but **not** modifying the variable.
 
-* **[hb_Deserialize]( `<cSerialized>, [<cCdpIN>], [<cCdpOUT>]` ) -> xValue**   
-reconstructs the `<cSerialized>` byte sequence, previously created (serialized) by 'hb_Serialize()', and returns the data in their original structure, (f.e. array, timestamp, object etc).   
+* **hb_Deserialize( `<cSerialized>, [<cCdpIN>], [<cCdpOUT>]` ) -> xValue**   
+reconstructs the `<cSerialized>` byte sequence, previously created (serialized) by [[hb_Serialize()|hb_S]], and returns the data in their original structure, (f.e. array, timestamp, object etc).   
 The optional parameters `<cCdpIN>` and `<cCdpOUT>`, if defined, are used for code-page translation in serialization and de-serialization operations. By default `VM's` code-page is used.
 
 * **hb_DirBase() -> cDirName**        
