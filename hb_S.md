@@ -19,30 +19,35 @@ reports how many CPU and/or System seconds have elapsed since the beginning of t
             
          
 * **hb_SecToT( `<nSeconds>` ) -> tTime**    
-converts `<nSeconds>` seconds to tTimestamp value.
+converts `<nSeconds>` seconds to tTimestamp value.   
 
-* **hb_Serialize(`<xValue>, [<lNumSize>], [<cCdpIN>], [<cCdpOUT>]`) -> cSerialized**      
+      :star::star::star:   
+* **hb_Serialize(`<xValue>, [<lNumSize>], [<cCdpIN>], [<cCdpOUT>]`) -> cSerialized**   
 converts `<xValue>` into a **sequence of bytes** that can be used in various ways, (e.g.: save to disk, transmit across a network et.c.).     
 `<xValue>` can be a set of data of different types like an *array* or *object* or a complex type like *timestamp*.   
 The optional parameters `<cCdpIN>` and `<cCdpOUT>`, if defined, are used for code-page translation in serialization and de-serialization operations. By default `VM's` code-page is used.    
-The serialized data can be **rebuilt**, later, to **its original form** using the supplementary function _hb_Deserialize()_ (see below).
+The serialized data can be **rebuilt**, later, to **its original form** using the supplementary function _hb_Deserialize()_ . :point_down:
 
 * **hb_Deserialize( `<cSerialized>, [<cCdpIN>], [<cCdpOUT>]` ) -> xValue**   
 reconstructs the `<cSerialized>` byte sequence, previously created (serialized) by 'hb_Serialize()', and returns the data in their original structure, (f.e. array, timestamp, object etc).
-The optional parameters `<cCdpIN>` and `<cCdpOUT>`, if defined, are used for code-page translation in serialization and de-serialization operations. By default `VM's` code-page is used.
+The optional parameters `<cCdpIN>` and `<cCdpOUT>`, if defined, are used for code-page translation in serialization and de-serialization operations. By default `VM's` code-page is used.   
 
-* **hb_SetCodepage()**  - depreciated! use **hb_cdpSelect()** instead.
+    :star::star::star:   
+
+* **hb_SetCodepage()**   :-1: depreciated! use **hb_cdpSelect()** instead.
 
 * **hb_setEnv( `<cEnvName>, [<cNewVal>]`) -> lOK**    
 sets or deletes (when `<cNewVal>` is NIL) <u>process</u> environment variable `<cEnvName>`.
+
+   -
 * **hb_SetKeyCP(`<cTermCP> [, <cHostCP>]`)**    
 set automatic input character translation. (see params description below).
 * **hb_SetDispCP(`<cTermCP> [, <cHostCP>] [,<lBoxChar>]`)**    
 set automatic output character translation.(see params description below).
 * **hb_SetTermCP(`<cTermCP> [, <cHostCP>] [,<lBoxChar>]`)**    
-set both, input and output automatic character translation.      
-
-<u>PARAMS of above three functions:</u>      
+set both, input and output automatic character translation.    
+  
+   <u>PARAMS of above three Set*CP functions:</u> :point_up:   
 `<cTermCP>` is encoding used on external (terminal) side.            
 `<cHostCP>` is encoding used internally, if not given then current code page is used.
 some of GTs which uses unicode output may ignore `<cTermCP>`.     
@@ -52,6 +57,7 @@ positions then they will be shown also by box drawing functions like dispbox() i
 In some cases it could be useful. By default `lBoxChar` is not set and GTs which can switch between standard
 and alternate character set (GTCRS, GTSLN) will try to use alternate character set for box drawing functions.    
 
+   -
 * **hb_StoD( `[ <cDate> ]` ) -> dDate**      
 converts a string representing a date with the format `YYYYMMDD` to a date value. If no `<cDate>` is supplied, an empty date string will be returned. (counterpart of the standard DtoS() function).
 
