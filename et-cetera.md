@@ -140,10 +140,9 @@ whereas for `harbour 3.4` (Viktor's fork) it will be: `197632` or `0x030400` in 
 
 Dos Error Codes <a name="DosCodes"></a>
 ---------------
-|Code|  Description|  
-|:-----|:----------------------------------------|
-|01| Function number invalid|  
-|02| File not found|  
+|Code|  Description|Code|  Description|  
+|:-----|:-------------------------------|:-----|:-------------------------------|   
+|01| Function number invalid|02| File not found|  
 |03| Path not found| 
 |04| Too many open files| 
 |05| Access denied| 
