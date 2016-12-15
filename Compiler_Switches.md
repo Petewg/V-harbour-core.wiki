@@ -1,4 +1,4 @@
-[Back to Home]([[Home]])
+Back to [[Home]]
 
 Harbour compiler options (switches)
 -----------------------------------
@@ -102,4 +102,4 @@ Options:
    @<file>          compile list of modules in <file>
 ```
 
-Back to Home [[Home]]
+Back to [[Home]]
