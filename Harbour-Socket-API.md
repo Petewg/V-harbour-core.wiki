@@ -1,6 +1,6 @@
-###Harbour Socket API
+Back To [[APIs]]   
 
-Back to [[Home]]              
+###Harbour Socket API
 
 TODO: Add brief descriptions. -little to nothing docs have been found so far- (*help is needed...*)
 
@@ -92,4 +92,4 @@ TODO: Add brief descriptions. -little to nothing docs have been found so far- (*
 
 * **hb_socketAutoShutdown(`hSocket, [lNewSetting]`) -> lPrevSetting**     
 
-Back to [[Home]]              
+Back To [[APIs]]    
