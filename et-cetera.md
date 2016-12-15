@@ -5,8 +5,8 @@
 * [Dos Error Codes](#DosCodes)
 
 ----             
-Harbour compiler options (switches)<a name="Switches"></a>
------------------------------------
+### Harbour compiler options (switches)<a name="Switches"></a>
+
 Notes:   
 1) All harbour compiler switches are prefixed by a minus `-` sign.   
        2) Any *trailing* minus `-` or plus `+` sign (where available) means `disable` or `enable` respectively.
@@ -109,9 +109,9 @@ Options:
 
 [Back to Top](#Top)
 
+---------------------------   
+### Dynamicaly created #defines<a name="defines"></a>
 
-Dynamicaly created #defines<a name="defines"></a>
----------------------------
 Harbour preprocessor recognizes several dynamically created #defines which <q>hold</q> special internal information about code being executed, the compilation environment and such.
 These #defines can then used inside user code by their literal <s>definitions</s> identifiers.   
 Some of the most common of them are:
@@ -136,11 +136,12 @@ for `harbour 3.2` it will return `197120` which is `0x030200` in Hexadecimal not
 whereas for `harbour 3.4` (Viktor's fork) it will be: `197632` or `0x030400` in Hexadecimal.     
 (*see also hb_Version() & Version() functions*)
 
-[Back to Top](#Top)
+[Back to Top](#Top)   
 
-Dos Error Codes <a name="DosCodes"></a>
 ---------------
-|Code|  Description|Code|  Description|  
+###Dos Error Codes <a name="DosCodes"></a>
+
+|Code|Description|Code|Description|  
 |:-----|:-------------------------------|:-----|:-------------------------------|   
 |01| Function number invalid|02| File not found|  
 |03| Path not found|04| Too many open files| 
