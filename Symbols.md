@@ -27,3 +27,5 @@ pointer to name
 
 * **__dynsVerify() -> nResult**     
 internal function used to debug dynamic symbol integrity. Returns `0`=Ok, `< 0`=Problem?
+
+Back To [[APIs]]   
