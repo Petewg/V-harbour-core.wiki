@@ -1,6 +1,11 @@
 [[Home]]
+<a name="Top"></a>
+* [Harbour compiler options (switches)](#Switches)
+* [Dynamicaly created #defines](#defines)
+* [Dos Error Codes](#DosCodes)
 
-Harbour compiler options (switches)<a name="Top"></a>
+----             
+Harbour compiler options (switches)<a name="Switches"></a>
 -----------------------------------
 Notes:   
 1) All harbour compiler switches are prefixed by a minus `-` sign.   
@@ -105,7 +110,7 @@ Options:
 [Back to Top](#Top)
 
 
-Dynamicaly created #defines
+Dynamicaly created #defines<a name="defines"></a>
 ---------------------------
 Harbour preprocessor recognizes several dynamically created #defines which <q>hold</q> special internal information about code being executed, the compilation environment and such.
 These #defines can then used inside user code by their literal <s>definitions</s> identifiers.   
@@ -133,7 +138,7 @@ whereas for `harbour 3.4` (Viktor's fork) it will be: `197632` or `0x030400` in 
 
 [Back to Top](#Top)
 
-Dos Error Codes          
+Dos Error Codes <a name="DosCodes"></a>
 ---------------
 |Code|  Description|  
 |:-----|:----------------------------------------|
