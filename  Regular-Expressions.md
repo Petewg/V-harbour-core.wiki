@@ -1,5 +1,5 @@
 ###Harbour Regular Expressions <a name="TopOfPage"></a>
-[Back To Home](https://github.com/Petewg/harbour-core/wiki)              
+Back to [[Home]]              
 
 Note: functions found below, is a synoptic list, picked out from [Juan Gamero's site](https://github.com/zgamero/sandbox/wiki/X_RegularExpressions) and is cited here for a quick reference. For an extensive documentation about Harbour Regular Expressions please visit his site (click the above link.)
 
@@ -48,4 +48,4 @@ searches within `<cString>` string for a sub-string matching with `<cRegEx>` reg
 Returns `cFoundString` if found, otherwise `NIL`
 
 [Back to top](#Top)         
-[Back To Home](https://github.com/Petewg/harbour-core/wiki)              
+Back to [[Home]]              
