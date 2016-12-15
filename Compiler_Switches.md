@@ -1,3 +1,5 @@
+[Back to Home]([[Home]])
+
 Harbour compiler options (switches)
 -----------------------------------
 Notes: 
@@ -99,3 +101,5 @@ Options:
    
    @<file>          compile list of modules in <file>
 ```
+
+Back to Home [[Home]]
