@@ -2,7 +2,7 @@
 ###<u>**Must visit** sites</u>  with valuable Harbour documentation
 
  * [**Harbour Reference Guide**](https://harbour.github.io/doc/)    
-   Recently greatly overhauled by Viktor Szakats. --seems that finally, *"Habemus Docs!"* :-)  
+   Greatly overhauled, recently, by Viktor Szakats. --seems that finally, *"Habemus Docs!"* :-)  
 
  ------   
  * [Harbour for beginners (by Alexander Kresin)](http://www.kresin.ru/en/hrbfaq_3.html#Doc)
