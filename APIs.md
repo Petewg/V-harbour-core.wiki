@@ -1,16 +1,16 @@
-* [[ Compress ]]           
+* [[Compress]]           
 
-* [[ Harbour Socket API ]]
+* [[Harbour Socket API]]
 
-* [[ Serial Communication API ]]
+* [[Serial Communication API]]
 
-* [[ Harbour INET API ]]
+* [[Harbour INET API]]
 
-* [[ Regular Expressions ]]
+* [[Regular Expressions]]
 
-* [[ MultiThreading ]]
+* [[MultiThreading]]
 
-* [[ Symbols ]]
+* [[Symbols]]
 
 Back to [[Home]]     
 
