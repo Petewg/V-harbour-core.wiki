@@ -1,6 +1,7 @@
 # ![](https://harbour.github.io/art/harbour-button.png) [Harbour](https://github.com/harbour/core) functions dictionary 
 
-<u>**Functions indexed alphabetically**</u> along with a *short* syntax description, mainly intended as a quick reference. (work on progress and certainly "not complete"..)        
+<u>**Functions indexed alphabetically**</u> along with a *short* syntax description,   
+mainly intended as a **quick reference**. (a work on progress, and always... *"under construction"*)        
 
 
 | | | | | | | | | | |
@@ -15,6 +16,6 @@
 
 | | | | | | | | |
 |:---|:---|:---|:---|:---|:---|:---|:---|
-[[Statements]] | [[APIs]] (Contribs) | | | | | | [[et cetera]] |
+[[Statements]] | [[APIs]] & contribs | | | | | | [[et cetera]] |
 
 See Also:  [**Documents of interest and References(links)**](./References/)
