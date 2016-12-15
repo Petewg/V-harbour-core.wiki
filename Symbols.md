@@ -1,3 +1,4 @@
+Back To [[APIs]]
 ###Dynamic symbol table management
 
 * **__dynsCount()-> nSymbols**     
