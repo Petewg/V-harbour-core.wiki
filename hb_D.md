@@ -90,11 +90,11 @@ returns the free space (in bytes) of `<cDrive>` (default: current working drive)
 Supported types:    
 >
 |nType|Returned value|   
-|:---|:---|   
-|`HB_DISK_AVAIL`| → available space |
-`HB_DISK_FREE`| → free space |
-`HB_DISK_USED`| → used space |
-`HB_DISK_TOTAL` | → total space |     
+|:---:|:---|   
+|HB_DISK_AVAIL| → available disk space|
+|HB_DISK_FREE| → free space (similar to above)|
+|HB_DISK_USED| → used disk space|
+|HB_DISK_TOTAL| → total disk space|     
           
    >(See *fileio.ch* header file).
 
