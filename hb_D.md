@@ -96,7 +96,7 @@ Supported types:
 |HB_DISK_USED| → used disk space|
 |HB_DISK_TOTAL| → total disk space|     
           
-   >(See *fileio.ch* header file).
+   >See *fileio.ch* header file. See also: hb_vfDirSpace() with similar syntax.
 
 * **hb_DispBox(`<nTop>, <nLeft>, <nBottom>, <nRight>, [<cBoxChars>], [<cColor>]`) → NIL**         
 displays a box at `<nTop>, <nLeft>, <nBottom>, <nRight>` drawn using `<cBoxChars>` or defaults box-chars and optionally colored with `<cColor>`.
