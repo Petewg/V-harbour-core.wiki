@@ -63,10 +63,7 @@ Creates a [Hard Link](https://en.wikipedia.org/wiki/Hard_link) between an existi
 * **hb_vfLinkRead( `<cFileName>` ) → cDestFileName> | "" (empty string)**        
 
 * **hb_vfLinkSym( `<cTargetFileName>, <cNewFileName>` ) → nSuccess**         
-Creates a <a target='_blank' href="https://en.wikipedia.org/wiki/Symbolic_link" >Symbolic Link</a> with the name `<cNewFileName>`,
-that points to `<cTargetFileName>`    
-
-
+Creates a <a target="_blank" href="https://en.wikipedia.org/wiki/Symbolic_link" >Symbolic Link </a> with the name `<cNewFileName>`, that points to `<cTargetFileName>`    
 **NOTE 1:** Symbolic Link creation under MS Windows OS, is supported only on Vista and later versions.    
 **NOTE 2:** Application must be run with *Administrator* privileges, otherwise the function will fail to create symbolic link.   
 
