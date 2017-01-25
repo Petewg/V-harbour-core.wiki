@@ -57,7 +57,7 @@ converts socket created by socket open into TCPIP virtual file which works just 
 * **hb_vfHandle( `<pHandle>` ) → nOsHandle**         
 
 * **hb_vfLink( `<cExistingFileName>, <cNewFileName>` ) → nSuccess**   
-Creates a [Hard Link](https://en.wikipedia.org/wiki/Hard_link) between an existing file and a new file. Under MS Windows, is only supported on the NTFS file system, and only for files, not directories.
+Creates a [Hard Link](https://en.wikipedia.org/wiki/Hard_link "title" target="_blank") between an existing file and a new file. Under MS Windows, is only supported on the NTFS file system, and only for files, not directories.
       
 
 * **hb_vfLinkRead( `<cFileName>` ) → cDestFileName> | "" (empty string)**        
