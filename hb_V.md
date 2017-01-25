@@ -63,7 +63,7 @@ Creates a [Hard Link](https://en.wikipedia.org/wiki/Hard_link) between an existi
 * **hb_vfLinkRead( `<cFileName>` ) → cDestFileName> | "" (empty string)**        
 
 * **hb_vfLinkSym( `<cTargetFileName>, <cNewFileName>` ) → nSuccess**         
-Creates a <a href="https://en.wikipedia.org/wiki/Symbolic_link" target="_blank">Symbolic Link</a> with the name `<cNewFileName>`,
+Creates a <a href="https://en.wikipedia.org/wiki/Symbolic_link" target='_blank' >Symbolic Link</a> with the name `<cNewFileName>`,
 that points to `<cTargetFileName>`    
 
 
