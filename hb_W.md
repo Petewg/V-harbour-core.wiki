@@ -4,8 +4,9 @@
 evaluates given `<pBlock>` in each used worakrea.
 
 * **hb_Week( `<dDate>, [@<nYear>], [@<nDayOfWeek>]` ) -> nWeek**   
-returns the week number of year compliant to [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601)   
-Note: new function available after [2017-02-08 19:36 UTC+0100 commit by Przemyslaw Czerpak](https://github.com/harbour/core/commit/459cd1a2c5a0820e094b3d1fd773405801d46f25)
+Returns the week number of year for the given `<dDate>` (returned value is compliant to [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601))   
+Can also grab the year and week day number into `<nYear>` and/or `<nDayOfWeek>` optional parameters if they are passed by reference.    
+*<u>Note:</u> new function available after [2017-02-08 19:36 UTC+0100 commit by Przemyslaw Czerpak](https://github.com/harbour/core/commit/459cd1a2c5a0820e094b3d1fd773405801d46f25)*
 
 * **hb_WildMatch( `<cPattern>, <cValue> [, <lExact>]` ) → lMatch**     
 compares `<cValue>` with `<cPattern>` which may contain wildcard characters (`?*`).    
