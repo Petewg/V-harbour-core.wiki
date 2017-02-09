@@ -16,6 +16,6 @@ When optional parameter `<lExact>` is TRUE, then it will check if whole `<cValue
 similar to above *'hb_WildMatch()'* but case insensitive.
 
  ***
- NOTE: For hb_wapi\* and hb_win* family functions see [[Contribs]] - [[HBWIN]]
+ NOTE: For hb_wapi\* and hb_win* family functions see [[APIs]] - [[HBWIN]]
 
 [[Home]]    
