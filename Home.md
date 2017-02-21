@@ -73,5 +73,4 @@ mainly intended as a **quick reference**. (a work in progress, and always... *"u
   </tr>
 </table>
 
-### See Also:
-  [**Documents of interest and References(links)**](./References/)
+#### See Also:  [**Documents of interest and References(links)**](./References/)
