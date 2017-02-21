@@ -4,7 +4,7 @@
 This function converts the given <nValue> numeric value
 to a string value, while (trying to) keep all or at least `nDecs`
 significant digits in double numbers, unless `<nDecs>` is lesser
-than actual decimal digits of <nValue>, in which case the result
+than actual decimal digits of `<nValue>`, in which case the result
 will be rounded.    
 SET DECIMAL setting has no effect on the returned value (ignored),
 which means that, unlike f.e. Str(), all non-sginficant digits
