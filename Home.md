@@ -3,19 +3,75 @@
 <u>**Functions indexed alphabetically**</u> along with a *short* syntax description,   
 mainly intended as a **quick reference**. (a work in progress, and always... *"under construction"*)        
 
+### Harbour specific core functions
+ <table>
+  <tr>
+    <td>[[hb_A]]</td>
+    <td>[[hb_B]]</td>
+    <td>[[hb_C]]</td>
+    <td>[[hb_D]]</td>
+    <td>[[hb_E]]</td>
+    <td>[[hb_F]]</td>
+    <td>[[hb_G]]</td>
+    <td>[[hb_H]]</td>
+    <td>[[hb_I]]</td>
+    <td>[[hb_J_K]]</td>
+  </tr>
+  <tr>
+    <td>[[hb_L]]</td>
+    <td>[[hb_M]]</td>
+    <td>[[hb_N_O]]</td>
+    <td>[[hb_P]]</td>
+    <td>[[hb_R]]</td>
+    <td>[[hb_S]]</td>
+    <td>[[hb_T]]</td>
+    <td>[[hb_U]]</td>
+    <td>[[hb_V]]</td>
+    <td>[[hb_W]]</td>
+  </tr>
+</table>
+### Cl*pper compatibility functions
+ <table>
+  <tr>
+    <td>[[A]]</td>
+    <td>[[B]]</td>
+    <td>[[C]]</td>
+    <td>[[D]]</td>
+    <td>[[E]]</td>
+    <td>[[F]]</td>
+    <td>[[G]]</td>
+    <td>[[H]]</td>
+    <td>[[I]]</td>
+    <td>[[J]]</td>
+    <td>[[K]]</td>
+    <td>[[L]]</td>
+    <td>[[M]]</td>
+  </tr>
+  <tr>
+    <td>[[N]]</td>
+    <td>[[O]]</td>
+    <td>[[P]]</td>
+    <td>[[Q]]</td>
+    <td>[[R]]</td>
+    <td>[[S]]</td>
+    <td>[[T]]</td>
+    <td>[[U]]</td>
+    <td>[[V]]</td>
+    <td>[[W]]</td>
+    <td>[[X]]</td>
+    <td>[[Y]]</td>
+    <td><s>[[Z]]</s></td>
+  </tr>
+</table>
 
-| | | | | | | | | | |
-|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
-| [[hb_A]] | [[hb_B]] | [[hb_C]] | [[hb_D]] | [[hb_E]] | [[hb_F]] | [[hb_G]] | [[hb_H]] | [[hb_I]] | [[hb_J_K]] | 
-| [[hb_L]] |[[hb_M]] | [[hb_N_O]] | [[hb_P]] | [[hb_R]] | [[hb_S]] | [[hb_T]] | [[hb_U]] | [[hb_V]] | [[hb_W]] | | |
+### Harbour contrib libraries etc.
+ <table>
+  <tr>
+    <td>[[APIs]] & contribs</td>
+    <td>[[Statements]]</td>
+    <td>[[et cetera]]</td>
+  </tr>
+</table>
 
-| | | | | | | | | | | | | |
-|:---| :---|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
-| [[A]] | [[B]] | [[C]] | [[D]] | [[E]] | [[F]] | [[G]] | [[H]] | [[I]] | [[J]] | [[K]] | [[L]] | [[M]] |
-| [[N]] | [[O]] | [[P]] | [[Q]] | [[R]] | [[S]] | [[T]] | [[U]] | [[V]] | [[W]] | [[X]] | [[Y]] | <s>[[Z]]</s>
-
-| | | | | | | | |
-|:---|:---|:---|:---|:---|:---|:---|:---|
-[[Statements]] | [[APIs]] & contribs | | | | | | [[et cetera]] |
-
-See Also:  [**Documents of interest and References(links)**](./References/)
+### See Also:
+  [**Documents of interest and References(links)**](./References/)
