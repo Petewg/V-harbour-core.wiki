@@ -69,7 +69,7 @@ mainly intended as a **quick reference**. (a work in progress, and always... *"u
     <td>[[APIs]] & contribs</td>
     <td>[[Statements]]</td>
     <td>[compiler options etc.](https://github.com/Petewg/V-harbour-core/wiki/et-cetera)</td>
-    <td>[See also...](./References/)</td>
+    <td>[[References]] (links)</td>
   </tr>
 </table>
 
