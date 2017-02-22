@@ -1,7 +1,7 @@
 # ![1](https://harbour.github.io/art/harbour-button.png) [Harbour](https://github.com/harbour/core) functions dictionary 
 
 <u>**Functions indexed alphabetically**</u> along with a *short* syntax description,   
-mainly intended as a **quick reference**. (a work [in progress](#footer) and always... *"under construction"*)        
+mainly intended as a **quick reference**. It's a work in [progress][id1] and always... *"under construction"*        
 * **Harbour specific core functions**
  <table>
   <tr>
@@ -72,4 +72,4 @@ mainly intended as a **quick reference**. (a work [in progress](#footer) and alw
   </tr>
 </table>
 
-
+[id1]: http://example.com/  "Optional Title Here"
