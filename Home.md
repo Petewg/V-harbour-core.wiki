@@ -63,13 +63,23 @@ mainly intended as a **quick reference**. It's a [work][id1] in progress and alw
   </tr>
 </table>
 * **Harbour contrib libraries etc.**
- <table>
+<table>
   <tr>
-    <td>[[APIs]] & contribs</td>
+    <td>[[HBWIN]] (Windows API)</td>
+    <td>[[Compress]]</td>
+    <td>[[Harbour Socket API]]</td>
+  </tr>
+  <tr>
+    <td>[[Serial Communication API]]</td>
+    <td>[[Harbour INET API]]</td>
+    <td>[[MultiThreading]]</td>
+  </tr>
+  <tr>
     <td>[[Statements]]</td>
+    <td>[[Symbols]]</td>
     <td>[compiler options etc.](https://github.com/Petewg/V-harbour-core/wiki/et-cetera)</td>
-    <td>[[References]] (links)</td>
   </tr>
 </table>
+* **[[References]] (links)**
 
 [id1]: https://github.com/Petewg/V-harbour-core/wiki#harbour-functions-dictionary "Most of the herein entries have been “mined” out of various sources (see References), and some of them have been written from scratch."
