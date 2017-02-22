@@ -72,4 +72,4 @@ mainly intended as a **quick reference**. (a work in progress and always... *"un
   </tr>
 </table>
 
-[1]: https://github.com/Petewg/V-harbour-core/wiki/_Footer/
+
