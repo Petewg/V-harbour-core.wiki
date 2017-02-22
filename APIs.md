@@ -1,4 +1,4 @@
-[Back to start page]( ../Home/)     
+[Back to start page]( ../wiki/Home/)     
 
 * [[HBWIN]] (Windows API)
 
