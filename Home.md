@@ -72,4 +72,4 @@ mainly intended as a **quick reference**. It's a work in [progress][id1] and alw
   </tr>
 </table>
 
-[id1]: http://example.com/  "Optional Title Here"
+[id1]: [] "Most of the herein entries have been 'mined' from various sources (see References), and some of them have been written from scratch."
