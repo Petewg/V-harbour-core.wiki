@@ -1,7 +1,7 @@
 # ![1](https://harbour.github.io/art/harbour-button.png) [Harbour](https://github.com/harbour/core) functions dictionary 
 
 <u>**Functions indexed alphabetically**</u> along with a *short* syntax description,   
-mainly intended as a **quick reference**. (a work in progress and always... *"under construction"*)        
+mainly intended as a **quick reference**. (a work [in progress](https://github.com/Petewg/V-harbour-core/wiki#harbur-functions-dictionary) and always... *"under construction"*)        
 * **Harbour specific core functions**
  <table>
   <tr>
