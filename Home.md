@@ -72,4 +72,4 @@ mainly intended as a **quick reference**. It's a work in [progress][id1] and alw
   </tr>
 </table>
 
-[id1]: /_Footer/ "Most of the herein entries have been 'mined' from various sources (see References), and some of them have been written from scratch."
+[id1]: https://github.com/Petewg/V-harbour-core/wiki#harbour-functions-dictionary "Most of the herein entries have been 'mined' from various sources (see References), and some of them have been written from scratch."
