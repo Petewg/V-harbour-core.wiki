@@ -3,4 +3,16 @@ Most of the herein entries have been "mined" from various sources (see [Referenc
 and some of them have been written **from scratch**.   
 *Since it's a work on progress, may contain errors and/or oversights.*   
 
-Pete D. - Jun 2016
+Pete D. - Jun 2016   
+
+
+
+
+
+
+
+
+
+
+
+   
