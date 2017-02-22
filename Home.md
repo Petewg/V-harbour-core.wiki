@@ -2,7 +2,7 @@
 
 <u>**Functions indexed alphabetically**</u> along with a *short* syntax description,   
 mainly intended as a **quick reference**. (a work in progress, and always... *"under construction"*)        
-#### Harbour specific core functions
+* **Harbour specific core functions**
  <table>
   <tr>
     <td>[[hb_A]]</td>
@@ -29,7 +29,7 @@ mainly intended as a **quick reference**. (a work in progress, and always... *"u
     <td>[[hb_W]]</td>
   </tr>
 </table>
-#### Cl*pper compatibility functions
+* **Cl*pper compatibility functions**
 <table>
   <tr>
     <td>[[A]]</td>
@@ -62,8 +62,7 @@ mainly intended as a **quick reference**. (a work in progress, and always... *"u
     <td><s>[[Z]]</s></td>
   </tr>
 </table>
-
-#### Harbour contrib libraries etc.
+* **Harbour contrib libraries etc.**
  <table>
   <tr>
     <td>[[APIs]] & contribs</td>
