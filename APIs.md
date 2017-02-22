@@ -16,7 +16,7 @@
 
 * [[Symbols]]
 
-Back to [[Home]]     
+[Back to start page]( ../wiki/Home/)   
 
 
 
