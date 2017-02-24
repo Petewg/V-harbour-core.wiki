@@ -80,6 +80,6 @@ mainly intended as a **quick reference**. It's a [work][id1] in progress and alw
     <td>[Misc - tips etc.](https://github.com/Petewg/V-harbour-core/wiki/et-cetera)</td>
   </tr>
 </table>
-* **Don't miss [[References]] (links)**
+* **Don't miss the [[References]] (links)**
 
-[id1]: https://github.com/Petewg/V-harbour-core/wiki#harbour-functions-dictionary "Most of the herein entries have been “mined” out of various sources (see References), and some of them have been written from scratch."
+[id1]: https://github.com/Petewg/V-harbour-core/wiki#harbour-functions-dictionary "Most of the herein entries have been “mined” out of various sources (see References), and some of them have been written from scratch. - Pete D. 2016-2017"
