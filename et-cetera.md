@@ -3,7 +3,7 @@
 * [Extended Literals](#literals)
 * [Dynamically created CONSTANTS](#dynamic_constants)
 * [Harbour compiler options (switches)](#Switches)
-* [Dos Error Codes](#DosCodes)
+* [System Error Codes](#DosCodes)
 
 ---------------------------   
 
@@ -190,7 +190,8 @@ Options:
 [Back to Top](#Top)
 
 ---------------
-###Dos Error Codes <a name="DosCodes"></a>
+###System Error Codes <a name="DosCodes"></a>
+(for a complete list see [here](https://msdn.microsoft.com/en-us/library/windows/desktop/ms681382(v=vs.85).aspx))
 
 |Code|Description|Code|Description|  
 |:-----|:-------------------------------|:-----|:-------------------------------|   
