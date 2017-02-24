@@ -8,7 +8,7 @@
 ---------------------------   
 
 ### Extended Literals<a name="literals"></a>
-* **Extended escaped strings**   
+* **Escaped Strings**   
 Harbour supports extended strings with C-like escaped values as e"...", f.e.:     
 
    > ? e"Helow\r\nWorld \x21\041\x21\000abcdefgh"    
@@ -19,7 +19,7 @@ Harbour supports extended strings with C-like escaped values as e"...", f.e.:
 
    They works in compiler and macrocompiler.  
 
-* **Literal DATE and TIMESTAMP constant values**
+* **Literal DATE and TIMESTAMP values**
    1. **DATE** constant in the form **d"YYYY-MM-DD"**
       
       > example:   
@@ -34,7 +34,8 @@ Harbour supports extended strings with C-like escaped values as e"...", f.e.:
    
    3. **TIMESTAMP** constant in the form **t"YYYY-MM-DD HH:MM:SS.fff"**   
       The exact accepted timestamp pattern is:   
-      `YYYY-MM-DD [H[H][:M[M][:S[S][.f[f[f[f]]]]]]] [PM|AM]`
+      `YYYY-MM-DD [H[H][:M[M][:S[S][.f[f[f[f]]]]]]] [PM|AM]`    
+      where an emtpy space is used as delimiter of date and time parts.
 
       > example:   
       >  tValue := t"2009-03-21 5:31:45.437 PM"
@@ -42,7 +43,7 @@ Harbour supports extended strings with C-like escaped values as e"...", f.e.:
    4. **TIMESTAMP** constant in the form **t"YYYY-MM-DDTHH:MM:SS.fff"**   
       The exact accepted timestamp pattern is:   
       YYYY-MM-DD**T**[H[H][:M[M][:S[S][.f[f[f[f]]]]]]] [PM|AM]    
-      where the literal "T" is used as delimiter of date and time parts (XML timestamp format),
+      where the literal "T" is used as delimiter of date and time parts (*XML timestamp format*).
 
       > example:   
       > tValue := t"2009-03-21T17:31:45.437"
