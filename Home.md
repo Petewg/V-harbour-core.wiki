@@ -68,7 +68,7 @@ mainly intended as a **quick reference**. It's a [work][id1] in progress and alw
 <table>
   <tr>
     <td>[[HBWIN]] (Windows API) 🚩 </td>
-    <td>[[Compress]]</td>
+    <td>[[Compress]] 🗜️ </td>
     <td>[[Harbour Socket API]]</td>
   </tr>
   <tr>
