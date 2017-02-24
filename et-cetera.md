@@ -9,13 +9,14 @@
 
 ### Extended Literals<a name="literals"></a>
 * **Escaped Strings**   
-Harbour supports extended strings with C-like escaped values as e"...", f.e.:     
+Harbour supports extended strings with C-like escaped values as `e"..."`           
 
-   > ? e"Helow\r\nWorld \x21\041\x21\000abcdefgh"    
-   > prints:   
+   > example:   
+   > ? e"Helow nWorld\x21\n\Harbour extended string\x2e\nLorem ipsum\x2e\x2e\x2e"    
+   > prints (3 lines):   
    > Helow nWorld!   
    > Harbour extended string.   
-   > abcdefgh
+   > Lorem ipsum...
 
    They works in compiler and macrocompiler.  
 
@@ -52,7 +53,7 @@ Harbour supports extended strings with C-like escaped values as e"...", f.e.:
    Characters that can be used as **time** delimiters are: `":"` for HH, MM, SS and `"."` for SS fractions (MS etc)   
    If `PM` or `AM` is used then `HH` is in range `< 1 : 12 >` otherwise in range `< 0 : 23 >`
 
-
+[Back to Top](#Top)   
 
 ---------------------------   
 ### Dynamicaly created CONSTANTS<a name="dynamic_constants"></a>
