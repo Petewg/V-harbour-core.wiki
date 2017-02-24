@@ -35,7 +35,7 @@ Harbour supports extended strings with C-like escaped values as `e"..."`
    
    3. **TIMESTAMP** constant in the form **t"YYYY-MM-DD HH:MM:SS.fff"**   
       The exact accepted timestamp pattern is:   
-      `YYYY-MM-DD [H[H][:M[M][:S[S][.f[f[f[f]]]]]]] [PM|AM]`    
+       ➡️  YYYY-MM-DD [H[H][:M[M][:S[S][.f[f[f[f]]]]]]] [PM|AM]    
       where an emtpy space is used as delimiter of date and time parts.
 
       > example:   
@@ -43,7 +43,7 @@ Harbour supports extended strings with C-like escaped values as `e"..."`
 
    4. **TIMESTAMP** constant in the form **t"YYYY-MM-DDTHH:MM:SS.fff"**   
       The exact accepted timestamp pattern is:   
-      `YYYY-MM-DD**T**[H[H][:M[M][:S[S][.f[f[f[f]]]]]]] [PM|AM]`    
+      ➡️  YYYY-MM-DD**T**[H[H][:M[M][:S[S][.f[f[f[f]]]]]]] [PM|AM]    
       where the literal "T" is used as delimiter of date and time parts (*XML timestamp format*).
 
       > example:   
