@@ -77,9 +77,9 @@ mainly intended as a **quick reference**. It's a [work][id1] in progress and alw
   <tr>
     <td>[[Statements]]</td>
     <td>[[Symbols]]</td>
-    <td>[compiler options etc.](https://github.com/Petewg/V-harbour-core/wiki/et-cetera)</td>
+    <td>[Misc - tips etc.](https://github.com/Petewg/V-harbour-core/wiki/et-cetera)</td>
   </tr>
 </table>
-* **[[References]] (links)**
+* **Don't miss [[References]] (links)**
 
 [id1]: https://github.com/Petewg/V-harbour-core/wiki#harbour-functions-dictionary "Most of the herein entries have been “mined” out of various sources (see References), and some of them have been written from scratch."
