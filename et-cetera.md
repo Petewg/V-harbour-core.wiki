@@ -58,7 +58,7 @@ Harbour supports extended strings with C-like escaped values as e"...", f.e.:
 ### Dynamicaly created CONSTANTS<a name="dynamic_constants"></a>
 
 Harbour preprocessor recognizes several dynamically created constants which <q>hold</q> special internal information about code being executed, the compilation environment and such.
-These #defines can then used inside user code by their literal <s>definitions</s> identifiers.   
+These constants can then used inside user code by their literal <s>definitions</s> identifiers.   
 Some of the most common of them are:
 
 
