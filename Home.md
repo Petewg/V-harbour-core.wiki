@@ -1,6 +1,6 @@
 # ![id0](https://harbour.github.io/art/harbour-button.png) [**Harbour**](https://github.com/harbour/core) functions dictionary
 
-<u>**This is a [collection](/References/) of Harbour Functions indexed alphabetically**</u> along with a *short* syntax description,   
+<u>**This is a [collection](./References/) of Harbour Functions indexed alphabetically**</u> along with a *short* syntax description,   
 mainly intended as a **quick reference**. It's a [work][id1] in progress and always... *"under construction".*        
 
 ---
