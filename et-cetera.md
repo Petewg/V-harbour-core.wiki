@@ -36,7 +36,7 @@ Harbour supports extended strings with C-like escaped values as `e"..."`
    3. **TIMESTAMP** constant in the form **t"YYYY-MM-DD HH:MM:SS.fff"**   
       The exact accepted timestamp pattern is:   
        ➡️  YYYY-MM-DD [H[H][:M[M][:S[S][.f[f[f[f]]]]]]] [PM|AM]    
-      where an emtpy space is used as delimiter between date and time parts, as well as of the `PM|AM` suffix.
+      where an emtpy space is used as delimiter between **date** and **time** parts, as well as of the `PM|AM` suffix.
 
       > example:   
       >  tValue := t"2009-03-21 5:31:45.437 PM"
