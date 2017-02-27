@@ -58,8 +58,8 @@ Harbour supports extended strings with C-like escaped values as `e"..."`
 ---------------------------   
 ### Dynamicaly created CONSTANTS<a name="dynamic_constants"></a>
 
-Harbour preprocessor recognizes several dynamically created constants which <q>hold</q> special internal information about code being executed, the compilation environment and such.
-These constants can then used inside user code by their literal <s>definitions</s> identifiers.   
+Harbour preprocessor recognizes several dynamically created constants which are <q>evaluated</q> (at preprocessing time) to special internal information about code being executed, e.g. the compilation date/time, compiler version, environment used and such.
+These constants can be used inside user code by referencing their literal <s>definitions</s> identifiers.   
 Some of the most common of them are:
 
 
@@ -69,15 +69,19 @@ f.e.: `? __FILE__ , __LINE__` --> `C:\dev\myapp\main.prg           32`
 (can be particularly useful f.e. in debugging)
 (*see also: ProcName() & ProcLine() functions*)
 
-**\_\_DATE_\_** and  **\_\_TIME__**      
-the build date and time, that is, the date-time when the particular .prg file (into which the \_\_DATE_\_ and/or \_\_TIME__ literals are encountered), was compiled, in the form: **`YYYYMMDD`** and **`HH:MM:SS`** respectively.       
-f.e.: `? __DATE__ , __TIME__` -->  `20160824 12:27:30`    
-(potentially useful f.e. in application versioning). 
+**\_\_DATE_\_** , **\_\_TIME__** and **\_\_TIMESTAMP__**     
+the build date and time, that is, the date/time/timestamp when the particular .prg file (into which the \_\_DATE_\_ , \_\_TIME__ or \_\_TIMESTAMP__ literals are encountered), was compiled, in the form: **`YYYYMMDD`** , **`HH:MM:SS`** and **`YYYY-MM-DD HH:MM:SS.fff`** respectively.       
+> example:  
+> ? \_\_DATE__ , \_\_TIME__    // --> 20160824 12:27:30   
+> ? \_\_TIMESTAMP__            // --> t"2016-08-24 12:27:31.716"
+    
+(constants, potentially useful in application versioning etc.). 
 
 **\_\_HARBOUR__**  
 the *decimal* representation of the *hexadecimal* harbour version used to compile the source. (Three bytes: Major + Minor + Release). For example:    
-`? __HARBOUR__` --> `197120`      
-for `harbour 3.2` it will return `197120` which is `0x030200` in Hexadecimal notation,       
+> `? __HARBOUR__` --> `197120`      
+
+for `harbour 3.2` it will return `197120` which in Hexadecimal notation is `0x030200`,       
 "deciphered" as: MajorVersion =`03` MinorVersion =`02` Release =`00`      
 whereas for `harbour 3.4` (Viktor's fork) it will be: `197632` or `0x030400` in Hexadecimal.     
 (*see also hb_Version() & Version() functions*)
@@ -190,7 +194,7 @@ Options:
 [Back to Top](#Top)
 
 ---------------
-###System Error Codes <a name="DosCodes"></a>
+###System Error Codes (win)<a name="DosCodes"></a>
 (for a complete list see [here](https://msdn.microsoft.com/en-us/library/windows/desktop/ms681382(v=vs.85).aspx))
 
 |Code|Description|Code|Description|  
