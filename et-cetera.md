@@ -51,7 +51,7 @@ Harbour supports extended strings with C-like escaped values as `e"..."`
 
    Characters that can be used as **date** delimiters are: `"-", "/", "."`   
    Characters that can be used as **time** delimiters are: `":"` for H(ours), M(inutes), S(econds) and `"."` for f(ractions) (i.e. milliseconds).   
-   If `PM` or `AM` is used then `HH` is in range `< 1 : 12 >` otherwise in range `< 0 : 23 >`
+   If `PM` or `AM` suffix is used then `HH` is in range `< 1 : 12 >` otherwise in range `< 0 : 23 >`
 
 [Back to Top](#Top)   
 
