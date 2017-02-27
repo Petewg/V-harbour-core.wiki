@@ -50,7 +50,7 @@ Harbour supports extended strings with C-like escaped values as `e"..."`
       > tValue := t"2009-03-21**T**17:31:45.437"
 
    Characters that can be used as **date** delimiters are: `"-", "/", "."`   
-   Characters that can be used as **time** delimiters are: `":"` for HH, MM, SS and `"."` for fractions (milliseconds).   
+   Characters that can be used as **time** delimiters are: `":"` for H(ours), M(inutes), S(econds) and `"."` for f(ractions) (i.e. milliseconds).   
    If `PM` or `AM` is used then `HH` is in range `< 1 : 12 >` otherwise in range `< 0 : 23 >`
 
 [Back to Top](#Top)   
