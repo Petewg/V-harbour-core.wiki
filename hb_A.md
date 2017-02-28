@@ -46,9 +46,9 @@ Scans (left to right) for `<uValue>` into `<aArray>` and returns `nPosition` of 
 returns a positive numeric value (or zero if nothing found) which is the position in `<cIntoString>` where `<cSearchFor>` is found. Search is **case sensitive** and  starts from `<nStart>` (default=1) up to `<nEnd>` (default=Len(cIntoString)).
 
 * **hb_AtI(`<cSearch>, <cString>, [<nStart>], [<nEnd>]`) → nPos**     
-Same as hb_At(), but **case-Insensitive**.
-
-* **hb_ATokens(`<cString>, [<cDelim>|lEOL], [<lSkipStrings>], [<lDoubleQuoteOnly>]`) → aTokens**    [[|hb_atoken]]   
+Same as hb_At(), but **case-Insensitive**.   
+<a href="#atoken">-</a>
+* **hb_ATokens(`<cString>, [<cDelim>|lEOL], [<lSkipStrings>], [<lDoubleQuoteOnly>]`) → aTokens**      
 returns an array with all the tokens of a string, i.e. all the separate sub-strings that are delimited by `<cDelim>` or by space if no delimiter is passed or by `EOL` if `<lEOL>` specified. If `<lSkipStrings>` is .T. (default=.F.), quoted sub-strings (if any) within `<cString>` are not tokenized. If `<lDoubleQuoteOnly>` is .T. only the double quote `"` is recognized as a quote sign. This argument is meaningful only when `<lSkipStrings>=.T.`      
 *NOTES: 1) tokenization is case sensitive, in the (rare) case that `<cDelim>` is a letter-character. 2) The delimiters are removed from tokens.*   
 See also: [more tokenization functions](./hb_T/)
