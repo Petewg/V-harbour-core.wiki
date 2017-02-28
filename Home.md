@@ -67,7 +67,7 @@ created for the sole purpose to be used as a **quick reference**. It's a [work][
 * **Harbour contrib libraries etc.**
 <table>
   <tr>
-    <td>[[HBWIN]] (Windows API) 🚩 </td>
+    <td>[[HBWIN]] (Windows API) `🚩` </td>
     <td>[[Compress]] 🗜️ </td>
     <td>[[Harbour Socket API]]</td>
   </tr>
@@ -77,7 +77,7 @@ created for the sole purpose to be used as a **quick reference**. It's a [work][
     <td>[[MultiThreading]]</td>
   </tr>
   <tr>
-    <td>[[Statements]] ✍️ </td>
+    <td>[[Statements]] 🔁 </td>
     <td>[[Symbols]] 💫  </td>
     <td>[Misc - tips etc. 🕵️](https://github.com/Petewg/V-harbour-core/wiki/et-cetera)</td>
   </tr>
