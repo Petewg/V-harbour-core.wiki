@@ -79,9 +79,10 @@ created for the sole purpose to be used as a **quick reference**. It's a [work][
   <tr>
     <td>[[Statements]] ✍️ </td>
     <td>[[Symbols]] 💫  </td>
-    <td>[Misc - tips etc. 🕵️](https://github.com/Petewg/V-harbour-core/wiki/et-cetera)</td>
+    <td>[Misc - tips & tricks](https://github.com/Petewg/V-harbour-core/wiki) 🕵️ </td>
   </tr>
 </table>
+
 
 * **[Harbour make tool \(hbmk2\)](./hbmk2)**
 * **Don't miss the [[References]] (links)**
