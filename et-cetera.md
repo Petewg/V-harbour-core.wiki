@@ -75,7 +75,7 @@ the build date and time, that is, the date/time/timestamp when the particular .p
 > ? \_\_DATE__ , \_\_TIME__    // --> 20160824 12:27:30   
 > ? \_\_TIMESTAMP__            // --> t"2016-08-24 12:27:31.716"
     
-(constants, potentially useful in application versioning etc.). 
+(the above constants, might potentially be useful in application versioning etc.). 
 
 **\_\_HARBOUR__**  
 the *decimal* representation of the *hexadecimal* harbour version used to compile the source. (Three bytes: Major + Minor + Release). For example:    
