@@ -79,12 +79,9 @@ created for the sole purpose to be used as a **quick reference**. It's a [work][
   <tr>
     <td>[[Statements]] ✍️ </td>
     <td>[[Symbols]] 💫  </td>
-    <td>[Misc - tips & tricks](https://github.com/Petewg/V-harbour-core/wiki) 🕵️ </td>
+    <td>[Misc - tips etc. 🕵️](https://github.com/Petewg/V-harbour-core/wiki/et-cetera)</td>
   </tr>
 </table>
-
-
-* **[Harbour make tool \(hbmk2\)](./hbmk2)**
 * **Don't miss the [[References]] (links)**
 
 [id1]: https://github.com/Petewg/V-harbour-core/wiki#harbour-functions-dictionary "Most of the herein entries have been “mined” out of various sources (see References), and some of them have been written from scratch. - Pete D. 2016-2017"
