@@ -81,6 +81,9 @@ created for the sole purpose to be used as a **quick reference**. It's a [work][
     <td>[[Symbols]] 💫  </td>
     <td>[Misc - tips etc. 🕵️](https://github.com/Petewg/V-harbour-core/wiki/et-cetera)</td>
   </tr>
+  <tr>
+   <td>**[Harbour make tool \(hbmk2\)](./hbmk2)**</td>
+  </tr>
 </table>
 * **Don't miss the [[References]] (links)**
 
