@@ -1,7 +1,7 @@
 [[Home]]    
 
 * **hb_TokenCount( `<cString> [, <cDelim>, <lSkipStrings>, <lDoubleQuoteOnly> ]` ) → nTokens**       
-returns the number of tokens in the string. See also: [hb_Atokens()](./hb_A#hb_atoken).
+returns the number of tokens in the string. See also: [hb_Atokens()](./hb_A#atoken).
 
 * **hb_TokenGet( `<cString>, <nToken> [, <cDelim>, <lSkipStrings>, <lDoubleQuoteOnly>]` ) → cToken**         
 returns the `<nToken>`'th token in the string. If there is no `<nToken>` it returns null string.
