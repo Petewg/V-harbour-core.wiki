@@ -13,7 +13,7 @@ See also: [hb_Atokens()](./hb_A/#atoken) for more detailed info about parameters
 * **hb_TokenPtr( `<cString>, [@]<nPos> [, <cDelim>, <lSkipStrings>, <lDoubleQuoteOnly>]` ) → cToken**        
 returns the first token found in a string. First, it will search for a token separator starting from `<nPos>` character and will return the following token (or portion of it). It is `0-based`, which means you have to pass `<nPos>=0` to get the 1st token. If `<nPos>` is passed by `@reference`, it will hold the position from where the next token search will start.
 
-* **hb_Translate( `<cString>, <cCodePageID_From>, <cCodePageID_To>` ) → cConvertedString**        
+* **<a name="translate"></a>hb_Translate( `<cString>, <cCodePageID_From>, <cCodePageID_To>` ) → cConvertedString**        
 converts a string from one code page to the other. Before invoking the function, you must REQUEST both code page modules needed for conversion.
 
 * **hb_TSToStr( `<tTimeStamp> [, <lPacked>]` ) → cTimeStamp**          
