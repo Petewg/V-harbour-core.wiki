@@ -114,10 +114,10 @@ SWITCH
 
           CASE <val>
              ...
-
+             EXIT
           CASE <val>
              ...
-             [EXIT] 
+             EXIT 
 
           [OTHERWISE] 
              ...
@@ -149,9 +149,10 @@ As SWITCH values Harbour supports numeric and string **constants**, f.e.:
 xHarbour supports only integer numbers and one character length strings
 like ``"A", "!", "x", " ", ...``   
 
-<u> IMPORTANT NOTE: </u>  
-the SWITCH **\<argument\>** must be properly initialized, before it's used   
+<u> IMPORTANT NOTES: </u>  
+   1. the SWITCH **\<argument\>** must be properly initialized, before it's used   
 (i.e. it must evaluate to an acceptable `numeric` or `string` value)
+   2. an EXIT clause must follow the code inside CASEs, otherwise all the following CASEs below the one that succeeded will be considered as succeeded as well, (which means their code will be processed!)
 
 
 WITH OBJECT
