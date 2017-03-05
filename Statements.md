@@ -135,19 +135,23 @@ small.
 
 In xHarbour instead of OTHERWISE the DEFAULT clause is used.
 
-As SWITCH values Harbour supports integer numbers and strings, f.e.:
+As SWITCH values Harbour supports numeric and string **constants**, f.e.:
 
 .. code::
 
-      switch x
+      SWITCH x
          case 1         ; [...]
          case 10002     ; [...]
          case "data"    ; [...]
          otherwise      ; [...]
-      endswitch
+      ENDSWITCH
 
 xHarbour supports only integer numbers and one character length strings
-like ``"A", "!", "x", " ", ...``
+like ``"A", "!", "x", " ", ...``   
+
+<u> IMPORTANT NOTE: </u>  
+the SWITCH **\<argument\>** must be properly initialized, before it's used   
+(i.e. it must evaluate to an acceptable `numeric` or `string` value)
 
 
 WITH OBJECT
