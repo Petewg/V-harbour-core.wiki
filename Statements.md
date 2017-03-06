@@ -102,7 +102,7 @@ FOR EACH  ...  NEXT
         NEXT
 
 
-SWITCH .. ENDSWITCH
+SWITCH  ...  ENDSWITCH
 =======
 
        SWITCH <Var>
@@ -151,7 +151,7 @@ like ``"A", "!", "x", " ", ...``
    2. an EXIT clause must follow the code inside CASEs, otherwise all the following CASEs below the one that succeeded  (up to the next EXIT or ENDSWITCH) will be considered as succeeded as well, (which means their code will be processed!)
 
 
-WITH OBJECT .. ENDWITH
+WITH OBJECT  ...  ENDWITH
 ===========
 Harbour supports the following statement:
 
@@ -209,7 +209,7 @@ You can use the syntax:
         ENDWITH
 
 
-BEGIN SEQUENCE .. END [SEQUENCE]   
+BEGIN SEQUENCE  ...  END [SEQUENCE]   
 ==============   
    The syntax is:   
 
