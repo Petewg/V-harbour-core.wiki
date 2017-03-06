@@ -26,14 +26,12 @@ FOR EACH  ...  NEXT
 
 - the enumerator variable supports the following properties:
 
-
         :__enumIndex   - the loop counter for variable
         :__enumKey     - the hash key value of traversed hash item pair
         :__enumBase    - the value that is being traversed
         :__enumValue   - the value of variable
         :__enumIsFirst - is it the first enumerated item?
         :__enumIsLast  - is it the last enumerated item?
-
 
 - defining new class or overloading existing one, the user can define his own behavior 
   of FOR EACH iterating overloading chosen of above methods and/or the following ones:
@@ -84,14 +82,12 @@ FOR EACH  ...  NEXT
 - By default FOR EACH iterate all object instance variables
   but you can use EXIT statement inside the loop to stop iteration 
 
-
-     FOR EACH a IN { 1, 2, 3, 4 }
-        IF a:__enumindex == 3
-           ? a
-           EXIT
-        ENDIF
-     NEXT
-
+        FOR EACH a IN { 1, 2, 3, 4 }
+           IF a:__enumindex == 3
+              ? a
+              EXIT
+           ENDIF
+        NEXT
 
 - Special note: (notice the difference when iterator is enclosed in parenthesis)
 
@@ -132,23 +128,28 @@ In xHarbour instead of OTHERWISE the DEFAULT clause is used.
 
 As SWITCH values Harbour supports numeric and string **constants**, f.e.:
 
-
-
       SWITCH x
-         case 1         ; [...]
-         case 10002     ; [...]
-         case "data"    ; [...]
-         otherwise      ; [...]
+         case 1         
+            ...
+            EXIT
+         case 10002
+            ...
+            EXIT
+         case "data"
+            ...
+            EXIT
+         otherwise
+            ...
       ENDSWITCH
 
 
 xHarbour supports only integer numbers and one character length strings
 like ``"A", "!", "x", " ", ...``   
 
-<u> IMPORTANT NOTES: </u>  
+<u>NOTES:</u>  
    1. the SWITCH **\<argument\>** must be properly initialized, before it's used   
 (i.e. it must evaluate to an acceptable `numeric` or `string` value)
-   2. an EXIT clause must follow the code inside CASEs, otherwise all the following CASEs below the one that succeeded  (up to the next EXIT or ENDSWITCH) will be considered as succeeded as well, (which means their code will be processed!)
+   2. an EXIT clause must follow the code inside CASEs, otherwise all the following CASEs below the one that succeeded  and up to the next EXIT or ENDSWITCH, will be considered as succeeded as well, which means their code will be processed!
 
 
 WITH OBJECT  ...  ENDWITH
