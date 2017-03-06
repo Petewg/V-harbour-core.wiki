@@ -1,29 +1,31 @@
 Back to [[Home]]  
 
-FOR EACH
+FOR EACH  ...  NEXT
 =========
-Harbour supports ``For Each ... Next`` enumeration loop with the following syntax::
+- Harbour supports `For Each ... Next` enumeration loop with the following syntax:
 
-   FOR EACH <var1> [, <varN>] IN <expr1> [, <exprN>] [DESCEND]
-      ...
-      <if condition>
-         [EXIT]
-      <if condition>
-         [LOOP]
-      ...
-   NEXT
+        FOR EACH <var1> [, <varN>] IN <expr1> [, <exprN>] [DESCEND]
+           <code...>
+           [if condition]
+              [EXIT]
+           [endif]
+          
+           [if condition]
+              [LOOP]
+           [endif]
+           <code...>
+        NEXT
 
-- enumerator variable <expr1> can be a string, an array, an hash array or an object with
-  custom FOR EACH action
+- enumerator variable `<expr1>` can be a string, an array, an hash array or an object with
+   custom FOR EACH action
 
-- enumerator variable <varN> stores a reference to the element of
-  an hash, array or a string specified by <exprN> thus assignments
-  to the enumerator changes the value of given element of iterated item. 
-- Up to 255 <var> <exp> pairs can be used.
+- enumerator variable `<varN>` stores a reference to the element of
+   an hash, array or a string specified by `<exprN>` thus assignments
+   to the enumerator changes the value of given element of iterated item. 
+- Up to 255 `<var>` `<exp>` pairs can be used.
 
 - the enumerator variable supports the following properties:
 
-  .. code::
 
         :__enumIndex   - the loop counter for variable
         :__enumKey     - the hash key value of traversed hash item pair
@@ -31,11 +33,11 @@ Harbour supports ``For Each ... Next`` enumeration loop with the following synta
         :__enumValue   - the value of variable
         :__enumIsFirst - is it the first enumerated item?
         :__enumIsLast  - is it the last enumerated item?
- 
+
+
 - defining new class or overloading existing one, the user can define his own behavior 
   of FOR EACH iterating overloading chosen of above methods and/or the following ones:
 
-  .. code::
 
          :__enumStart
          :__enumSkip
@@ -44,7 +46,6 @@ Harbour supports ``For Each ... Next`` enumeration loop with the following synta
 - If FOR EACH is used to iterate string items, them assignment to enumerator item 
   changes the original string only if it was passed to FOR EACH statement by reference, i.e.:
 
-  .. code::
 
          FOR EACH c IN @string
             IF ! isAlpha( c )
@@ -57,7 +58,6 @@ Harbour supports ``For Each ... Next`` enumeration loop with the following synta
 - after the loop the controlling variable(s) restore the value which
   they had before entering the loop
 
-  .. code::
 
       a := 'A'
       b := 'B'
@@ -70,22 +70,20 @@ Harbour supports ``For Each ... Next`` enumeration loop with the following synta
       ? a, b       // prints: A B (the values they had before 'For Each .. Next' loop)
 
 
-and
-  .. code::
+   and   
 
-      arr := { 1, 2, 3 }
-      str := "abc"
-      FOR EACH a, b IN arr, str
-         a *= 2
-         str := Upper( str )
-      NEXT
-      // now     'arr' stores { 2, 4, 6 }
-      // however 'str' still stores "abc"
+        arr := { 1, 2, 3 }
+        str := "abc"
+        FOR EACH a, b IN arr, str
+           a *= 2
+           str := Upper( str )
+        NEXT
+        // now     'arr' stores { 2, 4, 6 }
+        // however 'str' still stores "abc"
 
 - By default FOR EACH iterate all object instance variables
   but you can use EXIT statement inside the loop to stop iteration 
 
-  .. code::
 
      FOR EACH a IN { 1, 2, 3, 4 }
         IF a:__enumindex == 3
@@ -97,7 +95,6 @@ and
 
 - Special note: (notice the difference when iterator is enclosed in parenthesis)
 
-  .. code::
 
         FOR EACH a IN someValue
            ? a:__enumindex   // prints current value of the index
@@ -105,10 +102,8 @@ and
         NEXT
 
 
-SWITCH 
+SWITCH .. ENDSWITCH
 =======
-
-.. code::
 
        SWITCH <Var>
 
@@ -137,7 +132,7 @@ In xHarbour instead of OTHERWISE the DEFAULT clause is used.
 
 As SWITCH values Harbour supports numeric and string **constants**, f.e.:
 
-.. code::
+
 
       SWITCH x
          case 1         ; [...]
@@ -145,6 +140,7 @@ As SWITCH values Harbour supports numeric and string **constants**, f.e.:
          case "data"    ; [...]
          otherwise      ; [...]
       ENDSWITCH
+
 
 xHarbour supports only integer numbers and one character length strings
 like ``"A", "!", "x", " ", ...``   
@@ -155,43 +151,38 @@ like ``"A", "!", "x", " ", ...``
    2. an EXIT clause must follow the code inside CASEs, otherwise all the following CASEs below the one that succeeded  (up to the next EXIT or ENDSWITCH) will be considered as succeeded as well, (which means their code will be processed!)
 
 
-WITH OBJECT
+WITH OBJECT .. ENDWITH
 ===========
 Harbour supports the following statement:
 
-.. code::
 
           WITH OBJECT <object>
             ...
           ENDWITH
 
-- Inside this WITH OBJECT ... END enclosure you can use the simplified form of sending messages to the object. You can use the syntax:
+- Inside this WITH OBJECT ... END enclosure you can use the simplified form of sending messages to the object.  
+You can use the syntax:
 
-.. code:: 
+        :message( [params] )
+        :property
 
-   :message( [params] )
-   :property
+ to send messages to the object specified by `<object>`, for example:
 
-to send messages to the object specified by <object>, for example:
-
-.. code::
 
        WITH OBJECT myobj:a[ 1 ]:myitem
           :message( 1 )
           :value := 9
        ENDWITH
 
-The above code is equivalent to:
+ The above code is equivalent to:
 
-.. code::
 
        myobj:a[ 1 ]:myitem:message( 1 )
        myobj:a[ 1 ]:myitem:value := 9
 
 
-- Inside WITH OBJECT/END you can access (or even assign a new object) using a special reserved property:
+- Inside WITH OBJECT/END you can access (or even assign a new object) using a special reserved property:   
 
-.. code::
 
         :__withobject
 
@@ -199,64 +190,71 @@ The above code is equivalent to:
   A runtime error will be generated at the time of message sending (or property access/assign) if <object>
   is not a value of type object.
 
-Example usage:
-
-.. code::
-
-   CREATE CLASS foo
-      VAR name INIT 'FOO'
-   ENDCLASS
-
-   CREATE CLASS bar
-      VAR name INIT 'BAR'
-   ENDCLASS
-
-   WITH OBJECT foo():new()
-      ? :name                 // prints 'FOO'
-      ? :__withobject:name    // also prints 'FOO'
-      ? :__withobject := bar():new()
-      ? :name                 // prints 'BAR'
-   ENDWITH
+ Example usage:
 
 
-BEGIN SEQUENCE    
+        CREATE CLASS foo
+           VAR name INIT 'FOO'
+        ENDCLASS
+
+        CREATE CLASS bar
+           VAR name INIT 'BAR'
+        ENDCLASS
+
+        WITH OBJECT foo():new()
+           ? :name                 // prints 'FOO'
+           ? :__withobject:name    // also prints 'FOO'
+           ? :__withobject := bar():new()
+           ? :name                 // prints 'BAR'
+        ENDWITH
+
+
+BEGIN SEQUENCE .. END [SEQUENCE]   
 ==============   
    The syntax is:   
 
->          BEGIN SEQUENCE
->             <code>
->          [ RECOVER [ USING oErr ] ]
->             <recoverCode>
->          [ ALWAYS ]
->             <alwaysCode>
->          END [ SEQUENCE ]      
+           BEGIN SEQUENCE
+
+              <code>
+
+           [ RECOVER [ USING oErr ] ]
+
+              <recoverCode>
+
+           [ ALWAYS ]
+
+              <alwaysCode>
+
+           END [ SEQUENCE ]      
 
 
-It's guaranteed that `<alwaysCode>` is _ALWAYS_ executed even if
+ It's guaranteed that `<alwaysCode>` is _ALWAYS_ executed, even if
       inside `<code>` or `<recoverCode>` some new exceptions like RETURN,
       BREAK or QUIT will appear.
       Please note that when the following code is executed:
->         BEGIN SEQUENCE
->            <code>
->         ALWAYS
->            <alwaysCode>
->         END   
 
-(without RECOVER clause) then BREAK exception inside `<code>` is not
+           BEGIN SEQUENCE
+              <code>
+           ALWAYS
+              <alwaysCode>
+           END   
+
+ (without RECOVER clause) then BREAK exception inside `<code>` is not
       recovered, `<alwaysCode>` is executed and then BREAK exception is
       passed to outer BEGIN SEQUENCE. This is the same semantic as
-      used in `TRY / [ CATCH ] / FINALLY / END`
+      used in `TRY / [ CATCH ] / FINALLY / END`.   
       Those of you who prefer to use `TRY / CATCH / FINALLY / END` instead
       of `BEGIN SEQUENCE / RECOVER / ALWAYS / END` can simply add to your
       source code:
->         #command TRY               => BEGIN SEQUENCE
->         #command CATCH [ oErr ]    => RECOVER [ USING <oErr> ]   
 
-and:   
+           #command TRY               => BEGIN SEQUENCE
+           #command CATCH [ oErr ]    => RECOVER [ USING <oErr> ]   
 
->         errorBlock( {|oErr| break( oErr ) } )    
+ and:   
 
-Though instead of 'break( oErr )' it is suggested to use some small function
+           errorBlock( {|oErr| break( oErr ) } )    
+
+ Though instead of 'break( oErr )' it is suggested to use some small function
       which will support some basic recovery/substitute operations like in
       default errorsys() and LockErrHandler() to not break existing code
       which may depends on the default behavior.
@@ -266,10 +264,10 @@ Though instead of 'break( oErr )' it is suggested to use some small function
       when is finished. If new exception appears inside `<alwaysCode>` then
       restored exception depends on the priority in the following order:   
 
->         QUIT     // highest priority
->         BREAK
->         RETURN   
+           QUIT     // highest priority
+           BREAK
+           RETURN   
 
-If both exceptions have the same priority and contain additional value
+ If both exceptions have the same priority and contain additional value
       (error object in BREAK or return value in RETURN) then the recently set
       one is restored. It's similar behavior to destructor code.
