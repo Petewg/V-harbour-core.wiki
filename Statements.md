@@ -152,7 +152,7 @@ like ``"A", "!", "x", " ", ...``
 <u> IMPORTANT NOTES: </u>  
    1. the SWITCH **\<argument\>** must be properly initialized, before it's used   
 (i.e. it must evaluate to an acceptable `numeric` or `string` value)
-   2. an EXIT clause must follow the code inside CASEs, otherwise all the following CASEs below the one that succeeded will be considered as succeeded as well, (which means their code will be processed!)
+   2. an EXIT clause must follow the code inside CASEs, otherwise all the following CASEs below the one that succeeded  (up to the next EXIT or ENDSWITCH) will be considered as succeeded as well, (which means their code will be processed!)
 
 
 WITH OBJECT
@@ -219,28 +219,57 @@ Example usage:
    ENDWITH
 
 
-BEGIN SEQUENCE
-==============
+BEGIN SEQUENCE    
+==============   
+   The syntax is:   
 
-.. code::
+>          BEGIN SEQUENCE
+>             <code>
+>          [ RECOVER [ USING oErr ] ]
+>             <recoverCode>
+>          [ ALWAYS ]
+>             <alwaysCode>
+>          END [ SEQUENCE ]      
 
-   BEGIN SEQUENCE [ WITH <errBlock> ]
-      [ RECOVER [ USING <oErr> ] ]
-      [ ALWAYS ]
-   END SEQUENCE
 
-It's unique to Harbour. In xHarbour limited version of above statement exists as:
+It's guaranteed that `<alwaysCode>` is _ALWAYS_ executed even if
+      inside `<code>` or `<recoverCode>` some new exceptions like RETURN,
+      BREAK or QUIT will appear.
+      Please note that when the following code is executed:
+>         BEGIN SEQUENCE
+>            <code>
+>         ALWAYS
+>            <alwaysCode>
+>         END   
 
-.. code::
+(without RECOVER clause) then BREAK exception inside `<code>` is not
+      recovered, `<alwaysCode>` is executed and then BREAK exception is
+      passed to outer BEGIN SEQUENCE. This is the same semantic as
+      used in `TRY / [ CATCH ] / FINALLY / END`
+      Those of you who prefer to use `TRY / CATCH / FINALLY / END` instead
+      of `BEGIN SEQUENCE / RECOVER / ALWAYS / END` can simply add to your
+      source code:
+>         #command TRY               => BEGIN SEQUENCE
+>         #command CATCH [ oErr ]    => RECOVER [ USING <oErr> ]   
 
-        TRY
-           [ CATCH [<oErr>] ]
-           [ FINALLY ]
-        END
+and:   
 
-TRY gives exactly the same functionality as: ``BEGIN SEQUENCE WITH { |e| break(e) }``
+>         errorBlock( {|oErr| break( oErr ) } )    
 
-`With the exception to SWITCH implementation, in all other statements
-described above, xHarbour causes performance reduction in PCODE evaluation
-even if user does not use them at all. In Harbour they are implemented in
-different way which does not cause any overhead and slowness for other code.`
+Though instead of 'break( oErr )' it is suggested to use some small function
+      which will support some basic recovery/substitute operations like in
+      default errorsys() and LockErrHandler() to not break existing code
+      which may depends on the default behavior.
+      Please note also that in Harbour ALWAYS code is execute even for QUIT
+      excpetion.
+      When `<alwaysCode>` is executed current exception is stored and restored
+      when is finished. If new exception appears inside `<alwaysCode>` then
+      restored exception depends on the priority in the following order:   
+
+>         QUIT     // highest priority
+>         BREAK
+>         RETURN   
+
+If both exceptions have the same priority and contain additional value
+      (error object in BREAK or return value in RETURN) then the recently set
+      one is restored. It's similar behavior to destructor code.
