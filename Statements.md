@@ -21,7 +21,7 @@ FOR EACH  ...  NEXT
 
 - enumerator variable `<varN>` stores a reference to the element of
    an hash, array or a string specified by `<exprN>` thus assignments
-   to the enumerator changes the value of given element of iterated item. 
+   to the enumerator changes the value of given element of iterated item. (however, this not apply to strings, unless they have passed explicitly by refernce. --see bellow) 
 - Up to 255 `<var>` `<exp>` pairs can be used.
 
 - the enumerator variable supports the following properties:
