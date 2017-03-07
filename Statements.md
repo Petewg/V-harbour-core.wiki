@@ -68,16 +68,16 @@ FOR EACH  ...  NEXT
       ? a, b       // prints: A B (the values they had before 'For Each .. Next' loop)
 
 
-   and   
+- unlike array and hashes where their elements are passed by reference, elements of a string are being passed by value
 
+        string := "abc"
         arr := { 1, 2, 3 }
-        str := "abc"
-        FOR EACH a, b IN arr, str
-           a *= 2
-           str := Upper( str )
+        FOR EACH c, e IN string, arr
+           c := Upper( c )
+           e *= 2
         NEXT
-        // now     'arr' stores { 2, 4, 6 }
-        // however 'str' still stores "abc"
+        // now  'arr' stores { 2, 4, 6 }
+        // but  'string' still stores "abc" and not "ABC"
 
 - By default FOR EACH iterate all object instance variables
   but you can use EXIT statement inside the loop to stop iteration 
