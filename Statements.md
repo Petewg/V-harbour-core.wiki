@@ -78,6 +78,8 @@ FOR EACH  ...  NEXT
         NEXT
         // now  'arr' stores { 2, 4, 6 }
         // but  'string' still stores "abc" and not "ABC"
+        // however, using `FOR EACH c, e IN @string, arr`
+        // string changes to "ABC"
 
 - By default FOR EACH iterate all object instance variables
   but you can use EXIT statement inside the loop to stop iteration 
