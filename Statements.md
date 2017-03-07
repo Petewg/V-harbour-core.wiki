@@ -155,8 +155,8 @@ As CASE values Harbour supports numeric (integer) and string **constants**, f.e.
                 ...   // this code is processed
              CASE 2
                 ...   // as well as, this code!
-                EXIT  // it's here where the execution flow is redirected outside the SWITCH structure, 
-                      // towards code found after ENDSWITCH
+                EXIT  // and it's here where the execution flow is redirected outside
+                      // the SWITCH structure, towards code found after ENDSWITCH
              CASE 3
                 ...
           ENDSWITCH
