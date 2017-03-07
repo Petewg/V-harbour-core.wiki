@@ -100,8 +100,9 @@ FOR EACH  ...  NEXT
 
 SWITCH  ...  ENDSWITCH
 =======
+Harbour supports `SWITCH  ...  ENDSWITCH` statement with the following syntax:
 
-       SWITCH <Var>
+       SWITCH <Var>|<expression>
 
           CASE <val>
              ...
@@ -115,18 +116,16 @@ SWITCH  ...  ENDSWITCH
 
        END[SWITCH]
 
-In Harbour it uses jump table with predefined values what gives
-significant speed improvement in comparison to sequential PCODE
-evaluation just like in DO CASE statements.
-In xHarbour SWITCH does not use such jump table and generated
-PCODE is similar to the one used for DO CASE or IF / ELSEIF
-and only the main switch value calculation is optimized and
-reused for all statements so speed improvement is relatively
-small.
+It is somehow similar to `DO CASE ...  ENDCASE` with two major differences.
+ - CASE values must be either numeric or string **constants** (other value types are rejected by compiler)
+ - all the code below the first successfull CASE is executed **up to** the ENDSWITCH, if an EXIT clause is not present in between. (in other words, an EXIT clause is neccessary to avoid executing code found under NOT matching CASEs)
 
-In xHarbour instead of OTHERWISE the DEFAULT clause is used.
+Due the fact that in a SWITCH statement Harbour uses a *jump table* with **predefined** values, SWITCH is significantly faster than a DO CASE statement where sequential PCODE evaluation is used.
+(Notably, xHarbour SWITCH does not use such 'jump table' and the generated PCODE is similar to the one used for DO CASE or IF / ELSEIF. --only the main switch value calculation is optimized and reused for all statements, so the speed improvement is relatively small.)
 
-As SWITCH values Harbour supports numeric and string **constants**, f.e.:
+If no matching CASE value is found, then code covered by OTHERWISE clause (if any) is always executed.
+
+As CASE values Harbour supports numeric (integer) and string **constants**, f.e.:
 
       SWITCH x
          case 1         
@@ -142,14 +141,10 @@ As SWITCH values Harbour supports numeric and string **constants**, f.e.:
             ...
       ENDSWITCH
 
-
-xHarbour supports only integer numbers and one character length strings
-like ``"A", "!", "x", " ", ...``   
-
 <u>NOTES:</u>  
-   1. the SWITCH **\<argument\>** must be properly initialized, before it's used   
-(i.e. it must evaluate to an acceptable `numeric` or `string` value)
-   2. an EXIT clause must follow the code inside CASEs, otherwise all the following CASEs below the one that succeeded  and up to the next EXIT or ENDSWITCH, will be considered as succeeded as well, which means their code will be processed!
+   1. the main SWITCH \<var> or \<expression> must evaluate to an acceptable `numeric` or `character` value.
+   2. If the SWITCH value is of character type, comparisson against CASE values is case sensitive and exact. (==)
+   3. an EXIT clause must be present in code inside CASEs, otherwise all the following CASEs, below the one that succeeded and up to the next EXIT or ENDSWITCH, will be regarded as successful, which means their code will be processed!
 
 
 WITH OBJECT  ...  ENDWITH
