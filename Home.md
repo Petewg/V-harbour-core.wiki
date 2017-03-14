@@ -87,7 +87,8 @@ created for the sole purpose to be used as a **quick reference**. It's a [work][
     <td> [[hbmk2]] Harbour make 🛠</td>
   </tr>
 </table>
-* **Don't miss the [[References]] (links)**
+
+* **Don't miss the [[References]] (several links worth to visit)**
 
 [id1]: https://github.com/Petewg/V-harbour-core/wiki#harbour-functions-dictionary "Most of the herein entries have been “mined” out of various sources (see References), and some of them have been written from scratch. - Pete D. 2016-2017"
 
