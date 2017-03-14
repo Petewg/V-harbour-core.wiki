@@ -31,7 +31,8 @@ created for the sole purpose to be used as a **quick reference**. It's a [work][
     <td>[[hb_W]]</td>
   </tr>
 </table>
-* **Cl*pper compatibility functions**
+
+* **Cl\*pper compatibility functions**   
 <table>
   <tr>
     <td>[[A]]</td>
@@ -64,6 +65,7 @@ created for the sole purpose to be used as a **quick reference**. It's a [work][
     <td><s>[[Z]]</s></td>
   </tr>
 </table>
+
 * **Harbour contrib libraries etc.**
 <table>
   <tr>
