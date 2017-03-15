@@ -76,7 +76,7 @@ Creates a <a href="https://en.wikipedia.org/wiki/Symbolic_link" target="_blank" 
 * **hb_vfLockTest( `<pHandle>, <nStart>, <nLen>, [ <nType> ]` ) → nPID | 0 (nolock) | -1 (err)**
 
 * **hb_vfMoveFile( `<cFileSrc>, <cFileDst>` ) → nResult**   
-    this function allow to **move** files between *different* file systems/drives
+    this function allows to **move** files between *different* file systems/drives
     and also *different* Harbour file *IO drivers*. This means
     that file name IO driver prefix is significant in both source and
     destination file names unless it's local FS operation.   
