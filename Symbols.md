@@ -33,11 +33,11 @@ pointer to name
 * **__dynsVerify() → nResult**     
 internal function used to debug dynamic symbol integrity. Returns `0`=Ok, `< 0`=Problem?
 
-
-In normal applications 65535 is reasonable limit any how if
-someone wants to exploit it then it can always do that regardless
-of the limit, i.e. using code like:
-
+[In a message in Harbour users group](https://groups.google.com/forum/#!msg/harbour-users/Vv1cWVqwhtE/OuQo6IxxBQAJ), Przemek wrote the bellow comment and code:
+> In normal applications 65535 is reasonable limit,   
+any how if someone wants to exploit it then it can always    
+do that regardless of the limit, i.e. using code like:
+```Harbour_code
    proc main()
       local i := 0, v
       while .t.
@@ -45,6 +45,7 @@ of the limit, i.e. using code like:
          private &v
       enddo
    return
+```
 
 
 Back To [[APIs]]   
