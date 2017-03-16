@@ -1,8 +1,13 @@
-Back To [[APIs]]
-###Dynamic symbol table management
+Back To [[APIs]]   
+
+### Dynamic symbol table management
+
+Harbour maintains a dynamic symbol table which can store up to **65535** symbols.
+Each *non static* function, object message, alias, field, private and public name 
+allocates one item in symbol table. _The same names share one symbol._
 
 * **__dynsCount()→ nSymbols**     
-How much symbols do we have? 
+How much symbols do we have declared in application? 
 
 * **__dynsGetIndex( cSymbol ) → ndsIndex**     
 index number of cSymbol
@@ -27,5 +32,19 @@ pointer to name
 
 * **__dynsVerify() → nResult**     
 internal function used to debug dynamic symbol integrity. Returns `0`=Ok, `< 0`=Problem?
+
+
+In normal applications 65535 is reasonable limit any how if
+someone wants to exploit it then it can always do that regardless
+of the limit, i.e. using code like:
+
+   proc main()
+      local i := 0, v
+      while .t.
+         v := "var" + ltrim( str( ++i ) )
+         private &v
+      enddo
+   return
+
 
 Back To [[APIs]]   
