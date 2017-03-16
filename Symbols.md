@@ -4,8 +4,11 @@ Back To [[APIs]]
 
 Harbour maintains a dynamic symbol table which can store up to **65535** symbols.
 Each *non static* function, object message, alias, field, private and public name 
-allocates one item in symbol table. _The same names share one symbol._   
-There are available functions that help to get several info regarding the dynamic symbol table.   
+allocates one item in symbol table.   
+_The same names share one symbol._   
+Below, there are the available functions that help to get several info regarding the dynamic symbol table.   
+
+---
 
 * **__dynsCount()→ nSymbols**     
 How much symbols do we have declared in application? 
