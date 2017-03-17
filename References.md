@@ -8,7 +8,7 @@
  ------   
  * [Harbour for beginners (by Alexander Kresin)](http://www.kresin.ru/en/hrbfaq_3.html#Doc)
  * [Juan Luis Gamero's sandbox](https://github.com/zgamero/sandbox/wiki)
- * [Viktor's *"Welcome to Harbour"* (all about Harbour installation/build/usage etc.)](https://github.com/vszakats/harbour-core#welcome-to-harbour)   
+ * [Viktor's *"Welcome to Harbour"* (all about Harbour installation/build/usage etc.)](https://github.com/vszakats/harbour-core#how-to-build)   
    (although, some of the info in there, might not apply to official Harbour (3.2) version)
 
 See also: 
