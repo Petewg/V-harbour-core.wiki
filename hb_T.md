@@ -18,7 +18,8 @@ converts a string from one code page to the other. Before invoking the function,
 example:   
 ```Harbour   
       REQUEST hb_codepage_elwin, hb_codepage_el737  
-      hb_Translate( "τα πάντα ρεί", "ELWIN", "EL737" ) // -->  converts from codepage `win 1253` to `OEM 737`
+      hb_Translate( "τα πάντα ρεί", "ELWIN", "EL737" ) 
+     // converts from codepage `win 1253` to `OEM 737`
 ```
 
 * **hb_TSToStr( `<tTimeStamp> [, <lPacked>]` ) → cTimeStamp**          
