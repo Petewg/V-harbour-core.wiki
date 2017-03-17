@@ -1,4 +1,4 @@
-[[Home]]    
+  
 
 * **hb_TokenCount( `<cString> [, <cDelimiter>, <lSkipStrings>, <lDoubleQuoteOnly> ]` ) → nTokens**       
 returns the number of tokens in the string.   
@@ -14,11 +14,12 @@ See also: [hb_Atokens()](./hb_A/#atoken) for more detailed info about parameters
 returns the first token found in a string. First, it will search for a token separator starting from `<nPos>` character and will return the following token (or portion of it). It is `0-based`, which means you have to pass `<nPos>=0` to get the 1st token. If `<nPos>` is passed by `@reference`, it will hold the position from where the next token search will start.
 
 * **<a name="translate"></a>hb_Translate( `<cString>, <cCodePageID_From>, <cCodePageID_To>` ) → cConvertedString**        
-converts a string from one code page to the other. Before invoking the function, you must have REQUESTed both code page modules needed for conversion.   
-> example:   
-> REQUEST hb_codepage_elwin, hb_codepage_el737  
-> hb_Translate( "τα πάντα ρεί", "ELWIN", "EL737" ) // -->  converts from codepage `ansi 1253` to `OEM 737`
-
+converts a string from one code page to the other. Before invoking the function, you must have REQUESTed both code page modules needed for conversion.
+example:   
+```Harbour   
+      REQUEST hb_codepage_elwin, hb_codepage_el737  
+      hb_Translate( "τα πάντα ρεί", "ELWIN", "EL737" ) // -->  converts from codepage `win 1253` to `OEM 737`
+```
 
 * **hb_TSToStr( `<tTimeStamp> [, <lPacked>]` ) → cTimeStamp**          
 returns `<cTimeStamp>` with the format `YYYY-MM-DD hh:mm:ss.fff`. If `<lPacked>` is .T. empty elements of the timestamp will be stripped out. 
@@ -49,4 +50,5 @@ minutes, seconds and milliseconds respectively.
 The value returned is a **floating** point number with fractional part representing the
 rest (decimal remainder) of conversion, except of `hb_TToMSec()` function which returns milliseconds as an **integer** value.   
 *NOTE:* **new functions,** available after [2016-12-15 commit, revision: 19549](https://github.com/harbour/core/commit/a52a2e57a46325c3eddec0dc3e83f6262e89ba66) (they are not available in earlier versions).   
-[[Home]]    
+
+[Back to Home](../Home)     
