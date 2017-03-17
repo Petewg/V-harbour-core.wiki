@@ -1,4 +1,4 @@
-Back To [[APIs]]   
+Back To [[Home]]   
 
 ### Dynamic symbol table management
 
@@ -55,4 +55,4 @@ do that regardless of the limit, i.e. using code like:
 ```
 <hr width="100%" background-color="red" size=2>
 
-Back To [[APIs]]   
+Back To [[Home]]   
