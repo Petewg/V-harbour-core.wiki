@@ -46,10 +46,10 @@ do that regardless of the limit, i.e. using code like:
 
 ```Harbour
    PROCEDURE main()
-      local i := 0, v
+      LOCAL i := 0, v
       WHILE .t.
-         v := "var" + ltrim( str( ++i ) )
-         private &v
+         v := "var" + LTrim( str( ++i ) )
+         PRIVATE &v
       ENDDO
    RETURN 
 ```
