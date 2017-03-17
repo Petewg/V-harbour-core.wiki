@@ -1,4 +1,4 @@
-  
+[Back to Home](../Home)   
 
 * **hb_TokenCount( `<cString> [, <cDelimiter>, <lSkipStrings>, <lDoubleQuoteOnly> ]` ) → nTokens**       
 returns the number of tokens in the string.   
