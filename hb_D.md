@@ -107,7 +107,7 @@ works like DispOutAt() but does not change cursor position.
 * **hb_DispOutAtBox(`<nRow>, <nCol>, <expression> [, <cColor>]`) → NIL**        
 Same as hb_DispOutAt(), but draws with the attribute HB_GT_ATTR_BOX, so we can use it to draw graphical elements.
 
-* **hb_DtoC(`<dDate>|<tTimeStamp>` [, <cDateFormat>]`) → cDate**      
+* **hb_DtoC(`<dDate>|<tTimeStamp> [, <cDateFormat>]`) → cDate**      
 Harbour extension to the DtoC() function. It converts a date value `<dDate>` (or the date value of `<tTimeStamp>`) to a string. If no date format is supplied the `_SET_DATEFORMAT` format will be used.
 
 * **hb_DtoT(`<dDate> [, <cnTime>]`) → tTimeStamp**     
