@@ -18,7 +18,7 @@ See also:
  * [Harbourdoc (by José Quintas)](http://www.harbourdoc.com.br/)   
 
 And don't miss this:
- * [**The Oasis!** (legendary Cl*pper repository of Phil Barnett (r.i.p.), from the old good times)](https://harbour.github.io/the-oasis/)    
+ * [**The Oasis!** (legendary Clipper repository of Phil Barnett (r.i.p.), from the old good times)](https://harbour.github.io/the-oasis/)    
 (transferred, by Viktor, into harbour's github repository!)
 
 
