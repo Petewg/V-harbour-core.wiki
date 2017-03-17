@@ -47,11 +47,11 @@ do that regardless of the limit, i.e. using code like:
 ```Harbour
    PROCEDURE main()
       local i := 0, v
-      while .t.
+      WHILE .t.
          v := "var" + ltrim( str( ++i ) )
          private &v
-      enddo
-   return
+      ENDDO
+   RETURN 
 ```
 <hr width="100%" background-color="red" size=2>
 
