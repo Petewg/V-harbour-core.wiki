@@ -22,8 +22,10 @@ returns the name of symbol found in `ndsIndex` position of symbol table.
 returns `.T.` if the given `<cSymbol>` (or the symbol in `<ndsIndex>` position) has a function/procedure pointer. In other words the returned value will be either: `TRUE` if `<cSymbol>` is a function/procedure or `FALSE` if it's a variable, alias etc.
 
 * **__dynsGetPRF( `<ndsIndex>` ) → aInfo**     
-*profiling function:* It returns an array with a structure `{ nTimes, nTime }` where `nTimes` represents the number of  times the function or procedure, found in `<ndsIndex>` position of symbol table, has been called    
-and `nTime` represents the total time that has been consumed while executing that function/procedure.
+*profiling function:* It returns an array with a structure `{ nTimes, nTime }` where:   
+`nTimes` represents the number of  times the function or procedure, found in `<ndsIndex>` position of symbol table, has been called and    
+`nTime` represents the total time that has been consumed while executing that function/procedure.   
+NOTE: __SetProfiler( .T. ) must have been invoked prior to calling this function, otherwise both values will be zero!
 
 * **__dynsN2Ptr( `<cSymbol>` ) → pSymbol**     
 name to pointer conversion. (valtype: `P`)
@@ -36,6 +38,10 @@ pointer to name conversion. (valtype: `C`)
 
 * **__dynsVerify() → nResult**     
 internal function used to debug dynamic symbol integrity. Returns `0`=Ok, `< 0`=Problem?
+
+* **__SetProfiler( .T.|.F. )**   
+turns the profiler mechanism ON or OFF. Used along with `__dynsGetPRF()` to allow gathering symbol usage data.   
+
 
 <hr width="100%" background-color="red" size=2>
 
