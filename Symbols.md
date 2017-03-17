@@ -47,7 +47,7 @@ do that regardless of the limit, i.e. using code like:
 ```Harbour
    PROCEDURE main()
       LOCAL i := 0, v
-      WHILE .t.
+      WHILE .T.
          v := "var" + LTrim( str( ++i ) )
          PRIVATE &v
       ENDDO
