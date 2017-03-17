@@ -22,12 +22,12 @@ returns the name of symbol found in `ndsIndex` position of symbol table.
 returns `.T.` if the given `<cSymbol>` (or the symbol in `<ndsIndex>` position) has a function/procedure pointer. In other words the returned value will be either: `TRUE` if `<cSymbol>` is a function/procedure or `FALSE` if it's a variable, alias etc.
 
 * **__dynsGetPRF( `<ndsIndex>` ) → aInfo**     
-*profiling function:* It returns an array with a structure `{ nCalls, nTime }` where:   
-`nCalls` represents the number of  times the function or procedure, found in `<ndsIndex>` position of symbol table, has been called   
-`nTime` represents the total time that has been consumed in executing that function/procedure.   
-     - <u>**NOTES:**</u>
-        - ```__SetProfiler( .T. ) ``` must have been invoked prior to calling this function, otherwise values of both items will be zero!   
-        - In order to use the Harbour Profiler, Harbour itself must have been built using **HB_USE_PROFILER**, since profiler code (in HVM) is disabled, by default.
+*profiling function:* It returns an array with two items `{ nCalls, nTime }` where:   
+`nCalls` item represents the number of  times the function or procedure, found in `<ndsIndex>` position of symbol table, has been called   
+`nTime` item represents the total time that has been consumed in executing that function/procedure.   
+  - <u>**NOTES:**</u>
+     - ```__SetProfiler( .T. ) ``` must have been invoked prior to calling this function, otherwise values of both items will be zero!   
+     - In order to use the Harbour Profiler, Harbour itself must have been built using **HB_USE_PROFILER**, since profiler code (in HVM) is disabled, by default.
 
 * **__dynsN2Ptr( `<cSymbol>` ) → pSymbol**     
 name to pointer conversion. (valtype: `P`)
