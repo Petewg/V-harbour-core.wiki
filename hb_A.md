@@ -15,8 +15,8 @@ Inserts `<uValue>` in the `<nPos>` position of the array, moving all the items t
 * **hb_Alert(`xMessage, aOptions, [cColorNorm] [, nDelay]`) → nSelection**   
 returns `nOption` selected, or `0` if `Esc` pressed, or `1` if nDelay seconds has passed without user action. Supports all variables types (not just strings) when an array is passed as first parameter. `cColorNorm` is a color pair for painting box, message and options, `nDelay` is number of seconds to wait for user response before abort (default value is `0=wait forever`). *Note:* if the user attempts to move between options using right or left arrow key, the delay is set to `0`.
 
-* **hb_ANSIToOEM() → depreciated!**  
-use [hb_Translate()](./hb_T/#translate) instead.
+* **hb_ANSIToOEM() → (depreciated!)**  
+❌ use [hb_Translate()](./hb_T/#translate) instead.
 
 * **hb_AParams(`[<nUpLevel>]`) → aParamList**     
 returns an array with the parameters passed to a function. `<nLevel>` lets you obtain the parameter list of the caller functions up in the call tree. *NOTE: returns current value of parameters which might have been changed by user code, so they potentially be different than original parameters passed to given function.*
@@ -49,14 +49,15 @@ returns a positive numeric value (or zero if nothing found) which is the positio
 Same as hb_At(), but **case-Insensitive**.   
 
 * **<a name="atoken"></a>hb_ATokens(`<cString>, [<cDelimiter>|lEOL], [<lSkipStrings>], [<lDoubleQuoteOnly>]`) → aTokens**      
-returns an array with all the tokens of a string, that is, all the separate sub-strings that are delimited by either `<cDelimiter>` or by `EOL` (end of line) if `<lEOL>` has been passed (instead of `<cDelimiter>`) and evaluates to `.T.`   
- - If neither `<cDelimiter>` nor `<lEOL>` specified then as delimiter is used an empty space (default).   
- - If `<lSkipStrings>` is .T. (default=.F.), the quoted sub-strings (if any, inside cString) are not tokenized (i.e. are not searched for `<cDelimiter>`).   
- - If `<lDoubleQuoteOnly>` is .T. only the double quote `"` is considered as a quote sign. This argument is meaningful only when `<lSkipStrings>=.T.`      
+returns an array filled with all individual tokens of a string, that is, all the separate sub-strings that are delimited by either `<cDelimiter>` or by `EOL` (end of line) if `<lEOL>` has been passed (instead of `<cDelimiter>`) and evaluates to `.T.`   
+   - If neither `<cDelimiter>` nor `<lEOL>` specified then as delimiter is used an empty space (default).   
+   - If `<lSkipStrings>` is .T. (default=.F.), the quoted sub-strings (if any, inside cString) are not tokenized (i.e. are not searched for `<cDelimiter>`).   
+   - If `<lDoubleQuoteOnly>` is .T. only the double quote `"` is considered as a quote sign. This argument is meaningful only when `<lSkipStrings>=.T.`      
 
-  *NOTES:  
-   1) tokenization is case sensitive, in the (rare) case that `<cDelimiter>` is a letter-character.  
-   2) The delimiters are removed from tokens.*   
-See also: [more tokenization functions](./hb_T/)
+   - NOTES:  
+     - 1) tokenization is case sensitive, in the (rare) case that `<cDelimiter>` is a letter-character.  
+     - 2) The delimiters are removed from tokens.   
+
+   - See also: [more tokenization functions](./hb_T/)
 
 [[Home]]
