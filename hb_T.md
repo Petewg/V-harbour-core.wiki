@@ -15,12 +15,14 @@ returns the first token found in a string. First, it will search for a token sep
 
 * **<a name="translate"></a>hb_Translate( `<cString>, <cCodePageID_From>, <cCodePageID_To>` ) → cConvertedString**        
 converts a string from one code page to the other. Before invoking the function, you must have REQUESTed both code page modules needed for conversion.
-example:   
+   For a complete list of code-pages supported by Harbour 
+       see [hb_cdpList() function](https://github.com/Petewg/V-harbour-core/wiki/hb_C#hb_cdpList)   
+   - example:   
 ```Harbour   
       REQUEST hb_codepage_elwin, hb_codepage_el737  
       hb_Translate( "τα πάντα ρεί", "ELWIN", "EL737" ) 
-     // converts from codepage `win 1253` to `OEM 737`
-```
+     // converts from codepage `win 1253` to `OEM 737
+````
 
 * **hb_TSToStr( `<tTimeStamp> [, <lPacked>]` ) → cTimeStamp**          
 returns `<cTimeStamp>` with the format `YYYY-MM-DD hh:mm:ss.fff`. If `<lPacked>` is .T. empty elements of the timestamp will be stripped out. 
