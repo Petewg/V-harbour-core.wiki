@@ -10,8 +10,8 @@ deletes a background task with given `<nHandle>` and returns the code-block asso
 it's called from user code to reset idle state.
 
 
-* **hb_idleSleep(`<nMillisecs>`) → NIL**       
-put program execution in idle state for given `<nMillisecs>` period, expressed in milliseconds.
+* **hb_idleSleep(`<nSeconds>`) → NIL**       
+put program execution in idle state for the given `<nSeconds>` period, expressed in seconds.
 
 * **hb_idleState() → NIL**          
 signal that the user code is in idle state which practically means, evaluates a single background task and calls the garbage collector.
