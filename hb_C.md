@@ -18,9 +18,10 @@ It returns .T. when given code-page uses custom character indexes instead of byt
 * **hb_cdpIsUTF8(`[<cCPID>]`) → .T.|.F.**     
 returns .T. if the current or the given `<cCPID>` code page is UTF8 otherwise returns .F.
 
-* **hb_cdpList() → aCodePages**        
-returns an array with all supported code-pages.
-
+* <a ref="hb_cdpList"/>**hb_cdpList() → aCodePages**        
+returns an array with code-pages registered (linked) in application (via a `request <hb_codepage_xxxxx>` statement).   
+**Note:** in order to get a complete list with **all** code-pages supported by harbour, the `"hbextcdp.ch"` must be #include(d) in module that is invoking this function.
+  
 * **hb_cdpOS() → cCPID**        
 returns O/S code-page ID.
 
