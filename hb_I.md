@@ -18,66 +18,65 @@ signal that the user code is in idle state which practically means, evaluates a 
 ---
 
 * **hb_IsArray(`<xExp>`) *➜* lResult**     
-determines if `<xExp>` evaluates to an array value (type A).
+determines if `<xExp>` evaluates to an array value (valtype "A").
 
 * **hb_IsBlock(`<xExp>`) *➜* lResult**          
-determines if `<xExp>` evaluates to a code-block (type B).
+determines if `<xExp>` evaluates to a code-block (valtype "B").
 
 * **hb_IsChar(`<xExp>`) *➜* lResult**    
-determines if `<xExp>` evaluates to a character value including both strings (type C) and memo (type M) values.
+determines if `<xExp>` evaluates to a character value including both strings (valtype "C") and memo (valtype "M") values.
 
 * **hb_IsDate(`<xExp>`) *➜* <lResult**    
-determines if `<xExp>` evaluates to date value (type D).
+determines if `<xExp>` evaluates to date value (valtype "D").
 
 * **hb_IsDateTime(`<xExp>`) *➜* lResult**    
-determines if `<xExp>` evaluates to a timestamp (type T) or a date (type D) value.
+determines if `<xExp>` evaluates to a timestamp (valtype "T") or a date (valtype "D") value.
 
 * **hb_IsEvalItem(`<xExp>`) *➜* lResult**    
-determines if `<xExp>` can be evaluated with the Eval() function (f.e. returns .T. for code-blocks and symbols) (types B and S).
+determines if `<xExp>` can be evaluated with the Eval() function (f.e. returns .T. for code-blocks and symbols) (valtypes "B" and "S").
 
 * **hb_IsFunction(`<cFunctionName>`) *➜* lResult**    
 returns .T. if the symbol `<cFunctionName>` has a function/procedure pointer; can be used, f.e., to check if a given `<cFunctionName>` function has been linked within executable.
 
 * **hb_IsHash(`<xExp>`) *➜* lResult**          
-determines if `<xExp>` evaluates to a hash value (type H).
+determines if `<xExp>` evaluates to a hash value (valtype "H").
 
 * **hb_IsHashKey(`<xExp>`) *➜* lResult>**     
-determines if `<xExp>` can be used as a hash key (types N, D, T, C and P).
+determines if `<xExp>` can be used as a hash key (valtypes "N", "D", "T", "C" and "P").
 
 * **hb_IsLogical(`<xExp>`) *➜* lResult**          
-determines if `<xExp>` evaluates to a logical value (type L).
+determines if `<xExp>` evaluates to a logical value (valtype "L").
 
 * **hb_IsMemo(`<xExp>`) *➜* lResult**          
-determines if `<xExp>` evaluates to a memo value (type M).
+determines if `<xExp>` evaluates to a memo value (valtype "M").
 
 * **hb_IsNIL(`xExp`) *➜* lResult**          
-determines if `<xExp>` evaluates to NIL (type U).
+determines if `<xExp>` evaluates to NIL (valtype "U").
 
 * **hb_IsNull(`<xExp>`) *➜* lResult**          
-determines if the length of `<xExp>`, when is a string, an array or a hash, is zero ( Len() == 0 ).
+determines if the length of `<xExp>`, when is a string, an array or a hash, is zero ( `Len() == 0` ).
 
 * **hb_IsNumeric(`<xExp>`) *➜* lResult**          
-determines if `<xExp>` evaluates to a numerical value (type N) (applicable for both integers and floating point numbers).
+determines if `<xExp>` evaluates to a numerical value (valtype "N") (applicable for both integers and floating point numbers).
 
 * **hb_IsObject(`<xExp>`) *➜* lResult**          
-determines if `<xExp>` evaluates to an object value (type O).
+determines if `<xExp>` evaluates to an object value (valtype "O").
 
 * **hb_IsPointer(`<xExp>`) *➜* lResult**          
-determines if `<xExp>` evaluates to pointer value (type P).
+determines if `<xExp>` evaluates to pointer value (valtype "P").
 
 * **hb_IsPrinter(`[<cPrinter>]`) *➜* lExists**     
 returns .T. if `<cPrinter>` can be used for printing operations. If no `<cPrinter>` passed, `LPT1` is assumed (default).
 
-* **hb_IsProcess(`<cExeFile>`) *➜* lBoolean**   
-returns .T. if `cExeFile` is running.
+* **hb_IsRegex(`<xExp>`) *➜* lBoolean**   
 
 * **hb_IsString(`<xExp>`) *➜* lResult**          
-determines if `<xExp>` evaluates to string value (type C). NOTE: It will return .F. with memo values (type M).
+determines if `<xExp>` evaluates to string value (valtype "C"). NOTE: It will return `.F.` with memo values (valtype "M).
 
 * **hb_IsSymbol(`<xExp>`) *➜* lResult**          
-determines if `<xExp>` evaluates to a symbol value (type S).
+determines if `<xExp>` evaluates to a symbol value (valtype "S).
 
 * **hb_IsTimestamp(`<xExp>`) *➜* lResult**          
-determines if `<xExp>` evaluates to a timestamp (type T).
+determines if `<xExp>` evaluates to a timestamp (valtype "T).
 
 :back: [[Home]]
