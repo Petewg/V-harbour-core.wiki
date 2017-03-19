@@ -1,10 +1,10 @@
 :back: [[Home]]    
 
+* **hb_HAllocate( `<hHash>, <nElements>`)**      
+Pre-allocates space (memory) for `<nElements>` hash items. It's useful when you intend to add a set of new items because you will save time spent in grabbing each new element separately; preallocating elements may improve speed execution of program.   
+**Note:** this function will not "truncate" or release (delete) items in the hash if the `<nElements>` required are less than the actual item count in the hash.
 
-* **hb_HAllocate( `<hHash>, <nItems>`)**      
-Pre-allocates space for <nElements> hash items. Useful when you are going to add a set of new items because you will save the time spent in grabbing each new element.
-
-* **hb_Hash(`[ <Key1>, <Value1> ], [ <KeyN>, <ValueN> ], ...` ) *➜* hsTable**       
+* **hb_Hash(`[ <Key1>, <Value1> ], [ <KeyN>, <ValueN> ], ...`) *➜* hsTable**       
 Creates a hash array and, optionally, populates it with elements (pairs of keys and values).     
 To initialize (create) a hash array, it is recommended to use literal `{=>}` instead of hb_Hash(). e.g.: `hHash := {=>}`.
 
@@ -17,8 +17,8 @@ Sets the 'binary' flag for the hash table.
 * **hb_HCaseMatch(`<hHash>, [<lFlag>]`) *➜* lPreviousFlag**    
 Sets the 'case match' flag for the hash table.
 
-* **hb_HClear(`<hHash>`) *➜* <hHash>**        
-Deletes all the elements in <hHash> leaving an empty hash.
+* **hb_HClear(`<hHash>`) *➜* hHash**        
+Deletes all the elements in `<hHash>` leaving an empty hash.
 
 * **hb_HClone(`<hHash>`) *➜* hsDestination**      
 Creates a copy of a hash table.
@@ -45,14 +45,14 @@ converts an hexadecimal number into a decimal number.
 converts a string of hexadecimal values into it's corresponding bytes stream. The inverse of 'hb_StrToHex()'.
 
 * **hb_HFill(`<hHash>, <Value>`) *➜* hHash**       
-sets the values of all the keys in <hHash> to <xValue>.
+sets the values of all the keys in `<hHash>` to `<xValue>`.
 
 * **hb_HGet(`<hHash>, <Key>`) *➜* <xValue>**        
 gets the value associated to a key. use hb_HGetDef() instead of this function, to avoid RTE when a value doesn’t exists.
 
 * **hb_HGetDef(`<hHash>, <Key>, [<DefaultValue>]`) *➜* xValue|NIL**        
 returns either the value within the hash table for the given key, or the default value `<DefaultValue>`
-if the <Key> doesn’t exist. It returns NIL when both the <Key> doesn't exist and no `<DefaultValue>` passed.
+if the <Key> doesn’t exist. It returns NIL when both the `<Key>` doesn't exist and no `<DefaultValue>` passed.
 
 * **hb_HGetRef(`<hHash>, <xKey>, [ @<xValue> ]`) *➜* <lFound>**        
 returns .T. if <xKey> exists and optionally stores its value to `@<xValue>` which must be passed by reference to retain the stored value. If the key is not found, <xValue> will become NIL.
