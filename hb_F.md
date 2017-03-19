@@ -43,12 +43,14 @@ returns `.T.` if `<cPattern>` matches to `<cFileName>`, otherwise returns `.F.`
 * **hb_FLock(`<nHandle>, <nOffset>, <nBytes> [, <nType ]`) *➜* lSuccess**         
 Locks part or all of a file with `<nHandle>` handler.
 
-* **hb_FNameDir(`<cFileName>`) *➜* cDir**        
+* **hb_FNameDir(`<cFileName>`) // ➜ cDir**        
 returns full-path-name of `<cFileName>`including drive letter and trailing path-separator.   
-f.e. : 
-> cMyfile := hb_CWD() + "mydbf.dbf"    
-> ? cMyFile *➜*  C:\Appls\bin\data\mydbf.dbf    
-> ? hb_FNameDir( cMyFile ) *➜* C:\Appls\bin\data\    
+f.e.:
+```Harbour 
+      cMyfile := hb_CWD() + "mydbf.dbf"    
+      ? cMyFile // ➜  C:\Appls\bin\data\mydbf.dbf    
+      ? hb_FNameDir( cMyFile ) // ➜ C:\Appls\bin\data\    
+```
 
 * **hb_FNameExists(`<cFileName>`) *➜* lExists**          
 return true if **any kind** of directory entry exists with the given name. It doesn't matter if it's regular file, directory, device, symbolic link or whatever is considered as directory entry, in the file system of current OS. It is somehow similar to *hb_FileExists()*, which however doesn't take into account directories.
@@ -71,16 +73,17 @@ NOTE: The validity of parameters passed are not checked, which means any invalid
 returns bare name of `<cFileName>`, that is, without path and extension.
 
 * **hb_FNameNameExt(`<cFileName>`) *➜* cNameExt**          
-returns the full name of `<cFileName>`, that is, the file name with extension (if any) but without path.
+returns the full name of `<cFileName>`, that is, the file name with extension (if any) but without path.   
 
-* **hb_FNameSplit(`<cFileName>`, [@cFullPathWithDrive], [@cName], [@cExt], [@cDriveLetter]`) *➜* NIL**   
+* **hb_FNameSplit(`<cFileName>, [@cFullPathWithDrive], [@cName], [@cExt], [@cDriveLetter]`) *➜* NIL**   
 splits out the `<cFileName>` and fills corresponding variables, being passed by reference, with each separate component. (It's the inverse of hb_FNameMerge()).      
 After execution and provided that relevant parameters have been passed by reference, they will be:      
-`cFullPathWithDrive` = Full path with drive letter in front and a path-separator at end.      
-`cName` = File name without extension.       
-`cExt` = extension of filename, if any.     
-`cDriveLetter` = the drive letter as a single character without drive-delimiter (`:` in windows)       
-NOTE: The validity of `<cFileName>` is not checked, which means incorrectly formed or invalid filenames will give invalid results (effect mainly seen in cFullPathWithDrive content).
+   - `cFullPathWithDrive` = Full path with drive letter in front and a path-separator at end.      
+   - `cName` = File name without extension.       
+   - `cExt` = extension of filename, if any.     
+   - `cDriveLetter` = the drive letter as a single character without drive-delimiter (`:` in windows)       
+
+   NOTE: The validity of `<cFileName>` is not checked, which means incorrectly formed or invalid filenames will give   invalid results (effect mainly seen in cFullPathWithDrive content).
 
 * **hb_ForNext(`[<nStart>], <nEnd>|<bEnd>, <bCode> [, nStep ]`) *➜* NIL|nEnd**        
 It's similar to `for()` function in C language. Executes (evaluates) iteratively `<bCode>` code-block until iteration counter reach `<nEnd>`, starting from `<nStart>`. `<bCode>` receives the `nCounter` of the For...Next loop as a parameter. If, instead of `nEnd`, `bEnd` code-block passed as 2nd parameter, it is evaluated first and the value returned by evaluation is used as `<nEnd>`. This means that `bEnd` should return numeric value, otherwise the function will exit immediately, without neither warning or error. When needed, the value returned by hb_ForNext() can be examined to identify the result of `bEnd`.             
