@@ -25,7 +25,7 @@ returns an array with code-pages registered (linked) in application (via a `requ
 * **hb_cdpOS() *➜* cCPID**        
 returns O/S code-page ID.
 
-* **hb_cdpSelect(`[<cNewCPID>]`) *➜* cOldCPID**        
+* <a name="hb_cdpSelect"/>**hb_cdpSelect(`[<cNewCPID>]`) *➜* cOldCPID**        
 Set/get current code-page. `<cNewCPID>` (must be in uppercase!) is an optional code-page ID to become current.      Before invoking the function, you must have REQUESTed the relevant code-page module you intend to use, e.g.: `REQUEST HB_CODEPAGE_RU866` for russian "RU866" code page.
 
 * **hb_cdpTerm() *➜* cCPID**         
