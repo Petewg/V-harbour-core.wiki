@@ -1,4 +1,4 @@
-:back: [[Home]]   
+[ :back: Home](./Home)   
 
 
 * **hb_langErrMsg(` <nErrorCode> `) *➜* cErrorMessage**      
