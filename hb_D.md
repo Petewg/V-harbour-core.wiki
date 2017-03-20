@@ -102,7 +102,8 @@ Supported types:
 displays a box at `<nTop>, <nLeft>, <nBottom>, <nRight>` drawn using `<cBoxChars>` or defaults box-chars and optionally colored with `<cColor>`.
 
 * **hb_DispOutAt(`<nRow>, <nCol>, <expression> [, <cColor>]`) *➜* NIL**     
-works like DispOutAt() but does not change cursor position.
+Displays the value of `<expression>` at speficic **screen** position, without alterning current cursor positition
+(and this is its diference from *DispOutAt()* function). Does not affected by `SET ALTERNATE` setting, which means that output is always directed to screen.
 
 * **hb_DispOutAtBox(`<nRow>, <nCol>, <expression> [, <cColor>]`) *➜* NIL**        
 Same as hb_DispOutAt(), but draws with the attribute HB_GT_ATTR_BOX, so we can use it to draw graphical elements.
