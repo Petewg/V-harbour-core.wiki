@@ -21,7 +21,6 @@ reports how many CPU and/or System seconds have elapsed since the beginning of t
 * **hb_SecToT( `<nSeconds>` ) *➜* tTime**    
 converts `<nSeconds>` seconds to tTimestamp value.   
 
-
 * **hb_Serialize(`<xValue>, [<lNumSize>], [<cCdpIN>], [<cCdpOUT>]`) *➜* cSerialized**   :gem:   
 converts `<xValue>` into a **sequence of bytes** that can be used in various ways, (e.g.: save to disk, transmit across a network et.c.).     
 `<xValue>` can be a set of data of different types like an *array* or *object* or a complex type like *timestamp*.   
@@ -33,7 +32,7 @@ reconstructs the `<cSerialized>` byte sequence, previously created (serialized) 
 The optional parameters `<cCdpIN>` and `<cCdpOUT>`, if defined, are used for code-page translation in serialization and de-serialization operations. By default `VM's` code-page is used.   
 
 * **hb_SetCodepage( `[<cCodepageID>]` )** *➜* cOldCodepageID   
-   :x: depreciated! use [**hb_cdpSelect()**](https://github.com/Petewg/V-harbour-core/wiki/hb_C#hbcdpSelec) instead of this function.
+   :x: depreciated! use [**hb_cdpSelect()**](https://github.com/Petewg/V-harbour-core/wiki/hb_C#hb_cdpSelect) instead of this function.
 
 * **hb_setEnv( `<cEnvName>, [<cNewVal>]`) *➜* lOK**    
 sets or deletes (when `<cNewVal>` is NIL) <u>process</u> environment variable `<cEnvName>`.
