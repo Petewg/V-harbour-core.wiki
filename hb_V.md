@@ -22,7 +22,8 @@ This `<nAttr>` value is a bitwise combination of all file attribute flags that h
 * **hb_vfAttrSet( `<cFileName>, <nAttr>` ) *➜* lOk**     
 attempts to set the `<nAttr>` flag(s) for file `<cFileName>`. returns TRUE on success, otherwise FALSE (i.e. when failed to set new attributes).   
 
-   - For a complete list of file attributes supported by both the above functions, see [fileio.ch](https://github.com/harbour/core/blob/master/include/fileio.ch) _[File attributes flags]_ section.
+   - For a complete list of file attributes supported by both the above functions, see [fileio.ch](https://github.com/harbour/core/blob/master/include/fileio.ch)   
+_[File attributes flags]_ section.
 
 * **hb_vfClose( `<pHandle>` ) *➜* lOk**      
 
