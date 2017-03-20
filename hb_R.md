@@ -4,7 +4,7 @@
 returns a randomly grabbed integer between `0` and `0xFFFFFFFF` inclusive. - (0xFFFFFFFF = 4.294.967.295)
 
 * **hb_Random( `[<x> [, <y>]]` ) *➜* nRandomReal**      
-returns a real number `<n>` so that: `0 <= n < 1` (if no params passed), or `0 <= n < x` (if `<x>` passed), or `x <= n < y` (if `x,y` passed). Note: value of `<y>` (if any), is NOT included in values returned.
+returns a real number `<n>` so that: `0 <= n < 1` (if no params passed), or `0 <= n < x` (if only `<x>` passed), or `x <= n < y` (if `<x>, <y>` passed). **Note:** value of `<y>` (if any), is **NOT** included in values returned.
 
 * **hb_RandomInt( `[<x> [, <y>]]` ) *➜* nRandomInt**      
 returns an integer number `<n>` so that: `1 <= n <= x` (when only `x` passed), or `x <= n <= y` (when `x` and `y` passed), or `0s` and `1s` almost evenly distributed (when no params passed). Note: values of `x,y` (if any), are INCLUDED in values returned.
@@ -25,7 +25,7 @@ It finds the last (rightmost) match of `<cSearchFor>` into `<cIntoString>` in th
 
 * **hb_rddInfo( `<nConstandIndex>, [<xNewSetting>], [<xcRDDName>], [<nConnection>]` ) *➜* xCurrentSetting**     
 retrieves and optionally sets configuration settings for RDD used.    
-For a complete list of settings refer to `dbinfo.ch`. Not all settings are supported by all RDDs.        
+For a complete list of settings refer to [`dbinfo.ch`](https://github.com/harbour/core/blob/master/include/dbinfo.ch) header file. Not all settings are supported by all RDDs.        
 Returns the current setting, i.e. the value which is / was current, *before* the new setting (if any) applied.
 
 * **hb_releaseCPU() *➜* NIL**        
