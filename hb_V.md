@@ -86,7 +86,7 @@ Creates a <a href="https://en.wikipedia.org/wiki/Symbolic_link" target="_blank" 
     the function attempts to perform a simple rename operation. 
     If it fails then tries to copy the file to `<cFileDst>` and remove the source `<cFileSrc>`.    
     **Return value:** `0` on success, `-1` on failure. (Use FError() to determine the reason of failure)   
-    <u>**NOTE:**</u> this is a new function, that's been added with `2017-03-15 09:50 UTC+0100` commit (it's not available on earlier versions).
+    <u>**NOTE:**</u> this is a new function, that's been added with [`2017-03-15 09:50 UTC+0100` commit](https://github.com/harbour/core/commit/06c1134d2c992b44101c05d6037bb1675baafa98) (it's **not** available on earlier versions).
 
 * **hb_vfOpen( `[@]<cFileName>, [ <nModeAttr> ]` ) *➜* pHandle | NIL**    
 
