@@ -25,4 +25,4 @@ sets `<cNewLang>` as default language module for national messages like date/mon
 returns .T. when all characters (with the given order) of `<cSubString>` matching to leftmost (same length) part of `<cString>`. Same as 'hb_LeftEq()' but **case insensitive!**
 
 
-:back: [[Home]]
+[**:back:Home**](./Home)
