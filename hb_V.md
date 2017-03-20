@@ -16,9 +16,13 @@ retruns Harbour version info. where `<n>` can be: 2 => HB_VERSION_MAJOR (num), 3
 -------
 
 ## [Harbour FILE IO functions](https://github.com/harbour/core/blob/master/src/rtl/vfile.c) 
-* **hb_vfAttrGet( `<cFileName>, @<nAttr>` ) *➜* lOk**      
+* **hb_vfAttrGet( `<cFileName>, [@<nAttr>]` ) *➜* lOk**  
+retrieves the file attributes of `<cFileName>` and store them into `<nAttr>` variable that must be passed by reference.   
+This `<nAttr>` value is a bitwise combination of all file attribute flags that have been set for the file.
+* **hb_vfAttrSet( `<cFileName>, <nAttr>` ) *➜* lOk**     
+attempts to set the `<nAttr>` flag(s) for file `<cFileName>`. returns TRUE on success, otherwise FALSE (i.e. when failed to set new attributes).   
 
-* **hb_vfAttrSet( `<cFileName>, <nAttr>` ) *➜* lOk**      
+   For a complete list of file attributes supported by both the above functions, see [fileio.ch](https://github.com/harbour/core/blob/master/include/fileio.ch) (_[File attributes flags]_ section)
 
 * **hb_vfClose( `<pHandle>` ) *➜* lOk**      
 
