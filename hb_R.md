@@ -11,11 +11,11 @@ returns an integer number `<n>` so that: `1 <= n <= x` (when only `x` passed), o
 
 * **hb_RandomIntMax() *➜* 2147483645** 
 
-* **hb_RandomSeed( <nSeed> ) *➜* NIL**       
-seeds (i.e. initializes) the random number generator used by `hb_Rand*` family functions. Should be invoked once before calling a 'randomizer' function. If the parameter nSeed is 0, then first call to hb_Random() or hb_RandomInt() activates initialization which generates new seed using current time in milliseconds and HVM stack address (for MT modes). If repeatable results needed from hb_Random() and hb_RandomInt() then the seed should be initialized for each thread with some fixed value i.e. hb_RandomSeed( 123456789 )
+* **hb_RandomSeed( `<nSeed>` ) *➜* NIL**       
+seeds (i.e. initializes) the random number generator used by `hb_Rand*` family functions. It may be invoked **once,** before calling a 'randomizer' function. If the parameter `nSeed` is `0`, then first call to hb_Random() or hb_RandomInt() activates initialization which generates new seed using *current time in milliseconds* and *HVM stack address* (for MT modes). If repeatable results needed from hb_Random() and hb_RandomInt() then the seed should be initialized for each thread with some fixed value i.e. hb_RandomSeed( 123456789 )
 
-* **hb_RandStr( `<n>` ) *➜* cRandChars**     
-returns a string of `<n>` random characters.
+* **hb_RandStr( `<nChars>` ) *➜* cRandChars**     
+returns a string of `<nChars>` random characters.
 
 * **hb_RAScan( `<aArray>, <uValue> [, <nStart>, <nCount>, <lExact>]` ) *➜* nPosition**     
 scans (right to left) for `<uValue>` into `<aArray>` and returns `<nPosition>` of found or `<zero>` if nothing found.
