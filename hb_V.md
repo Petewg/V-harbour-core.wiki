@@ -15,7 +15,7 @@ retruns Harbour version info. where `<n>` can be: 2 => HB_VERSION_MAJOR (num), 3
 
 -------
 
-## hb_vf* family functions  
+## [Harbour FILE IO functions](https://github.com/harbour/core/blob/master/src/rtl/vfile.c) 
 * **hb_vfAttrGet( `<cFileName>, @<nAttr>` ) *➜* lOk**      
 
 * **hb_vfAttrSet( `<cFileName>, <nAttr>` ) *➜* lOk**      
