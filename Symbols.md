@@ -1,4 +1,4 @@
-Back To [[Home]]   
+:back: **[[Home]]**
 
 ### Dynamic symbol table management
 
@@ -6,8 +6,6 @@ Harbour maintains a dynamic symbol table which can store up to **65535** symbols
 Each *non-static* **function, object message, alias, field, private and public** name 
 allocates one item in symbol table. _The same names share one symbol._   
 Below, are the available functions that help exporting several info, regarding the dynamic symbol table.   
-<hr>
-
 
 * **__dynsCount()→ nSymbols**     
 How much symbols have been already allocated/stored in dynamic symbol table? 
@@ -62,4 +60,4 @@ do that regardless of the limit, i.e. using code like:
 ```
 <hr width="100%" background-color="red" size=2>
 
-Back To [[Home]]   
+:back: **[[Home]]**
