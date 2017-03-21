@@ -1,8 +1,8 @@
 [Back to Home](../wiki)   
 
----
 
-### **Must visit** sites</u>  with valuable Harbour documentation
+
+### <u>**_Must visit_**</u> sites with valuable Harbour documentation</u>
 
  * [Harbour Reference Guide!](https://harbour.github.io/doc/)
  * [Harbour for beginners (by Alexander Kresin)](http://www.kresin.ru/en/hrbfaq_3.html#Doc)
@@ -25,7 +25,7 @@ See also:
 
 ***
 
-### **Must read** documents found into Harbour repository
+### <u>**_Must read_**</u> documents found into Harbour repository
  * **ChangeLog.txt**    
 More than 16 years of harbour development have yielded a huge logging file (9+ MiB) of text.
 [(try to read the on-line version in Harbour repository at GitHub)](https://raw.githubusercontent.com/harbour/core/master/ChangeLog.txt)
