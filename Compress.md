@@ -1,4 +1,4 @@
-Back To [[APIs]]    
+:back: **[[Home]]**
 
 ### hbmzip library
 
@@ -188,9 +188,7 @@ return array with filenames in `<cZipFile>`. If `<lVerbose>`=.T. then each eleme
 * **hb_SetBuffer( `[<nWriteBuffer>], [<nExtractBuffer>], [<nReadBuffer>]` ) → NIL**       
 sets the size of the internal buffers for write/extract/read operation. If the sizes is smaller than the default, the function will automatically use the default values, (65535/16384/32768). This function be called before any of the compression/decompression hbziparc function.
 
----    
-
-Back To [[APIs]]   
+:back: **[[Home]]**
 
 
 
