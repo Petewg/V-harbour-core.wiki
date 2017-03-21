@@ -1,6 +1,4 @@
-[Back to Home](../wiki)   
-
-
+:back: [[Home]]
 
 ### <u>**_Must visit_**</u> sites with valuable Harbour documentation</u>
 
@@ -38,4 +36,4 @@ as well as, **every `.txt`** found into `Harbour/doc/*` and into `Harbour/contri
 
 ***
 
-[Back to Home](../wiki)
+:back: [[Home]]
