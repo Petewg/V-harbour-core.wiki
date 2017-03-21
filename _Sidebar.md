@@ -9,8 +9,19 @@
 [[hb_G]]      
 [[hb_H]]      
 [[hb_I]]      
-[[hb_J]]      
-[[hb_K]]      
+[[hb_J_K]]      
 [[hb_L]]      
+[[hb_M]]      
+[[hb_N_O]]      
+[[hb_P]]      
+[[hb_R]]      
+[[hb_S]]      
+[[hb_T]]      
+[[hb_U]]      
+[[hb_X]]      
+[[hb_W]]      
+
+
+
 
 
