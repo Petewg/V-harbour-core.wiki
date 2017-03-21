@@ -1,6 +1,6 @@
 
 * [[Home]]  
-   - Functions List       
+   - Core functions List       
 **[[hb_A]]   
 [[hb_B]]   
 [[hb_C]]   
@@ -22,7 +22,7 @@
 [[hb_V]]      
 [[hb_W]]**      
 
-
-
+   - Contrib libs   
+[[HBWIN]]
 
 
