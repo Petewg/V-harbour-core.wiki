@@ -3,7 +3,8 @@
 ### <u>**Must visit** sites</u>  with valuable Harbour documentation
 
  * [**Harbour Reference Guide**](https://harbour.github.io/doc/)    
-  
+  <a href="https://harbour.github.io/doc/" target="_blank">Harbour Reference Guide!</a> 
+
 
  ------   
  * [Harbour for beginners (by Alexander Kresin)](http://www.kresin.ru/en/hrbfaq_3.html#Doc)
