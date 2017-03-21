@@ -11,7 +11,7 @@ compiles a regular expression pattern.
 `<lMultiLine>` specifies wheter the compiled reg-expression will use the multi-line mode for matching. (default `.F.`)   
 returns `POINTER` to regex-code.
 
-* **hb_IsRegEx( `<uExp>` ) → <lIsCompRegEx>**        
+* **hb_IsRegEx( `<uExp>` ) → lIsCompRegEx**        
 returns `.T.` if `<uExp>` is a *compiled* regular expression, otherwise `.F.`
 
 * **hb_RegEx(`<hRegEx>|<cRegEx>, <cText> [ , <lCaseSensitive>, <lMultiLine> ]`) → aMatch**       
@@ -30,7 +30,7 @@ If no match found, returned array will be empty. (for details about optional par
 returns .T. if a compiled (`<hRegEx>`) or a raw (`<cRegEx>`) regular expression matches the complete content 
 of `<cText>`.
 
-* **hb_RegExHas(`<hRegEx>|<cRegEx>, <cText> [, <lCaseSensitive>] [, <lMultiLine>]`) → <lMatches**      
+* **hb_RegExHas(`<hRegEx>|<cRegEx>, <cText> [, <lCaseSensitive>] [, <lMultiLine>]`) → lMatches**      
 returns .T. if a compiled (`<hRegEx>`) or a raw (`<cRegEx>`) regular expression is found in `<cText>`.
 
 * **hb_RegExSplit(`<hRegEx>|<cRegEx>, <cText> [, <lCaseSensitive>] [, <lMultiLine>] [, <nMaxMatches>]`) → aChunks**   
