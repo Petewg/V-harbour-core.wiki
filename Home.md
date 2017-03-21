@@ -71,16 +71,16 @@ created for the sole purpose to be used as a **quick reference**. It's a [work][
   <tr>
     <td>[[HBWIN]] (Windows API) 🇼 </td>
     <td>[[Compress]] 🗜️ </td>
-    <td>[[Harbour Socket API]]</td>
+    <td>[[Harbour Socket API]] 😕</td>
   </tr>
   <tr>
-    <td>[[Serial Communication API]]</td>
-    <td>[[Harbour INET API]]</td>
-    <td>[[MultiThreading]]</td>
+    <td>[[Serial Communication API]] 🚂</td>
+    <td>[[Harbour INET API]] 🔗 </td>
+    <td>[[MultiThreading]] 👣</td>
   </tr>
   <tr>
-    <td>[[Statements]] 📋 </td>
-    <td>[[Symbols]] 🇸  </td>
+    <td>[[Statements]] 🤔 </td>
+    <td>[[Symbols]] 🤓  </td>
     <td> Misc, tips, [[et-cetera]]. 🕵️</td> 
   </tr>
   <tr>
