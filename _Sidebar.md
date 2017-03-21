@@ -1,7 +1,6 @@
 ## Harbour functions
-[[Home]]
----
-**[[hb_A]]   
+* [[Home]]  
+     - **[[hb_A]]   
 [[hb_B]]   
 [[hb_C]]   
 [[hb_D]]      
