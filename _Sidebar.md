@@ -1,6 +1,6 @@
 
 * [[Home]]  
-   - Core functions List       
+   - Harbour core functions list       
 **[[hb_A]]   
 [[hb_B]]   
 [[hb_C]]   
