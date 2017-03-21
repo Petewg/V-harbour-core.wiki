@@ -1,4 +1,4 @@
-Back To [[APIs]]
+:back: **[[Home]]**   
 
 * **win_bitmapIsSupported(`<hDC>, <cBMPbuffer>`) → nRetval**    
     returns `0` if supported, `< 0` otherwise.
@@ -155,4 +155,4 @@ suspends the execution of the current thread until the time-out interval <nMilli
 
 
 
-Back To [[APIs]]
+:back: **[[Home]]**   
