@@ -1,10 +1,8 @@
 ## Harbour functions
 [[Home]]
 ---
-[[hb_A]]   
----
+**[[hb_A]]   
 [[hb_B]]   
----
 [[hb_C]]   
 [[hb_D]]      
 [[hb_E]]      
@@ -22,7 +20,7 @@
 [[hb_T]]      
 [[hb_U]]      
 [[hb_V]]      
-[[hb_W]]      
+[[hb_W]]**      
 
 
 
