@@ -84,6 +84,7 @@ created for the sole purpose to be used as a **quick reference**. It's a [work][
     <td> Misc, tips, [[et-cetera]]. 🕵️</td> 
   </tr>
   <tr>
+    <td> [[Regular Expressions]] 🤖 </td>
     <td> [[hbmk2]] Harbour make 🛠</td>
   </tr>
 </table>
