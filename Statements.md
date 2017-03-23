@@ -1,5 +1,11 @@
 :back: **[[Home]]**
 
+[FOR EACH]
+
+[SWITCH](#switch----endswitch)
+
+
+
 FOR EACH  ...  NEXT
 =========
 - Harbour supports `For Each ... Next` enumeration loop with the following syntax:
