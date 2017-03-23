@@ -1,14 +1,14 @@
 :back: **[[Home]]**
 
-#### Harbour Statements
+### Harbour Statements
 
-* **[FOR EACH](#for-each--next)**
+* **[FOR EACH ... NEXT](#for-each--next)**
 
-* **[SWITCH](#switch----endswitch)**
+* **[SWITCH ... ENDSWITCH](#switch----endswitch)**
 
-* **[BEGIN SEQUENCE](#begin-sequence----end-sequence)**
+* **[BEGIN SEQUENCE ... ENDSEQUENCE](#begin-sequence----end-sequence)**
 
-* **[WITH OBJECT](#with-object----endwith)**
+* **[WITH OBJECT ... END](#with-object----endwith)**
 
 ---
 
