@@ -1,6 +1,6 @@
 :back: **[[Home]]**
 
-### Multi threading
+### [Multi threading](https://github.com/harbour/core/blob/master/src/vm/thread.c)
 *for a quite detailed reference about Harbour multi thread programming, see* <u>[Alexander's Kresin pages.](http://www.kresin.ru/en/hrbfaq_3.html#Doc11)</u> Also refer to <u>Harbour/doc/xhb-diff.txt,</u> (section *MULTI THREAD SUPPORT* and followings).       
 
 * **hb_threadStart(`[<nThreadAttrs>,] <@sStart()>|<bStart>|<cStart> [, <params,...>]` ) → pThreadID|NIL**     
