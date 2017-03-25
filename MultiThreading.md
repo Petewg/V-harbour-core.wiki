@@ -1,7 +1,8 @@
 :back: **[[Home]]**
 
 ### [Multi threading](https://github.com/harbour/core/blob/master/src/vm/thread.c)
-*for a quite detailed reference about Harbour multi thread programming, see* <u>[Alexander's Kresin pages.](http://www.kresin.ru/en/hrbfaq_3.html#Doc11)</u> Also refer to <u>Harbour/doc/xhb-diff.txt,</u> (section *MULTI THREAD SUPPORT* and followings).       
+*For a quite detailed reference about Harbour multi thread programming, see* <u>[Alexander's Kresin pages.](http://www.kresin.ru/en/hrbfaq_3.html#Doc11)</u>   
+*Also refer to* <u>[Harbour/doc/xhb-diff.txt](https://raw.githubusercontent.com/harbour/core/master/doc/xhb-diff.txt)</u>  *(scroll down to reach* MULTI THREAD SUPPORT *section)*.       
 
 * **hb_threadStart(`[<nThreadAttrs>,] <@sStart()>|<bStart>|<cStart> [, <params,...>]` ) → pThreadID|NIL**     
 attempts to create a new thread and start executing the code specified by `<@sStart()>|<bStart>|<cStart>` which can be a function Symbol or a code-Block or a function Name. `<params,...>` is an optional list of parameters passed to the function or code-block. `[<nThreadAttrs>]`, if passed, specifies the attributes of thread, as defined into *hbthread.ch*   
