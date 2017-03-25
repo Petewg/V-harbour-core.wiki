@@ -65,6 +65,6 @@ unlocks a previously locked mutex. Returns .T. on successful unlocking, .F. othe
 * **hb_mutexQueueInfo(`<pMutex>, [ @<nWaitersCount>] [, @<nQueueLength>]`) → .T.**      
 
 * **hb_mtvm() → lMultiThreadVM**  
-checks if the application is multi-thread ready, which, btw, can be achieved by compiling with `-mt` switch.
+checks if the application is multi-thread ready, which, by the way, can be enabled by compiling the application with `-mt` Harbour switch.
 
 :back: **[[Home]]**
