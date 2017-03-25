@@ -40,7 +40,7 @@ Returns the `ID` number of the thread completed, or the total number of the thre
 returns the number of active threads.
 
 * **hb_mutexCreate() → pMutex**       
-creates [<u>a mutex</u>](http://stackoverflow.com/questions/34524/what-is-a-mutex) and returns its handle (pointer).    
+creates [<u><strong>a mutex</strong></u>](http://stackoverflow.com/a/34558) and returns its handle (pointer).    
 In general, a *mutex* is a kind of a *flag* visible and respected by all running threads. It is used by a thread (which can hold the mutex by locking it) to "inform" the other threads, that it is entering into a critical stage during which it will use and probably alter(!) some shared resources (usually variables with application-wide scope) and because of this, they do not permitted accessing/utilizing of those resources; therefore, they have to wait until the mutex be unlocked. This mechanism prevents the so called ["race conditions"](http://stackoverflow.com/questions/34510/what-is-a-race-condition) that may happen in a multi-threading application.
 
 * **hb_mutexLock(`<pMutex> [, <nTimeOut>]`) → lLocked**      
