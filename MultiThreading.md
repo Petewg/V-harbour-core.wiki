@@ -1,6 +1,6 @@
 :back: **[[Home]]**
 
-### [Multi threading](https://github.com/harbour/core/blob/master/src/vm/thread.c)
+### [Multiple Threads and Mutexes](https://github.com/harbour/core/blob/master/src/vm/thread.c)
 *For a quite detailed reference about Harbour multi thread programming, see* <u>[Alexander's Kresin pages.](http://www.kresin.ru/en/hrbfaq_3.html#Doc11)</u> *Also refer to* <u>[Harbour/doc/xhb-diff.txt](https://raw.githubusercontent.com/harbour/core/master/doc/xhb-diff.txt)</u>  *(scroll down to reach* MULTI THREAD SUPPORT *section)*.       
 
 * **hb_threadStart(`[<nThreadAttrs>,] <@sStart()>|<bStart>|<cStart> [, <params,...>]` ) → pThreadID|NIL**     
@@ -38,6 +38,8 @@ Returns the `ID` number of the thread completed, or the total number of the thre
 
 * **__vmCountThreads(`[@<nStacks>], [@<nThreads>]`) → nThreads**     
 returns the number of active threads.
+
+---
 
 * **hb_mutexCreate() → pMutex**       
 creates [<u><strong>a mutex</strong></u>](http://stackoverflow.com/a/34558) and returns its handle (pointer).    
