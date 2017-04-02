@@ -25,10 +25,12 @@ saving file dialog, returns same value(s) as the above *win_GetOpenFileName()* f
 * **win_LoadResource(` [<cResourceName>]|[, <cResourceType>]`) → hResourceHanle**      
 
 * **win_N2P(`<nNum>`) → pPointer**    
-converts an unsigned numeric value to a value of type pointer.
+converts an unsigned numeric value to a value of type pointer.   
+❗️ **NOTE:** removed from hb 3.4
 
 * **win_P2N(`<pPointer>`) → nNum**      
-converts a value of type pointer to unsigned numeric value.
+converts a value of type pointer to unsigned numeric value.   
+❗️ **NOTE:** removed from hb 3.4
 
 * **win_osIsVistaOrUpper() → .T. | .F.**   
    check if windows version is **Vista** or a later (higher) version.
@@ -88,7 +90,7 @@ checks if UNICODE encoding is in use or not.
 * **wapi_FindWindow(`[cClassName], [cWindowName]`) → hWnd**    
  returns a handle to the top-level window whose window name (i.e. title) match the `cWindowName`.   
    - <u>**IMPORTANT NOTE:**</u> The `hWnd` returned by this function is a pointer (valtype==`P`).   
-Use `win_P2N( hWnd )`, **if needed**, to convert it to a usable numeric handler. The same apply for all the hbwin functions that return a `hWnd`.
+Use `win_P2N( hWnd )`, **if needed, (as f.e.: in MiniGUI library)** to convert it to a usable numeric handler. The same apply for all the hbwin functions that return a `hWnd`.
 
 
 * **wapi_GetACP() → nCodePage**    
