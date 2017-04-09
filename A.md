@@ -78,7 +78,8 @@ When the number of elements is decreased, elements are removed from the end of `
 returns reference to sized array.
 
 * **ASort( `<aArray>, [<nStart>], [<nCount>], [<bSort>]` ) → aArray**       
-sorts an array entirely or partially. If the code block `<bSort>` is omitted, the function expects `<aArray>` to be a one dimensional array containing simple data types.
+sorts an array entirely or partially. If the code block `<bSort>` is omitted, the function expects `<aArray>` to be a one dimensional array containing simple data types.   
+**NOTE:** Character elements are sorted by their ASCII values, which means that their sorting is **case sensitive!**
 
 * **At( `<cSearchFor>, <cIntoString>` ) → nPosition**       
 returns the position in `<cIntoString>` where `<cSearchFor>` is found or `0` (zero) when `<cSearchFor>` is not found. NOTE: Search is *case sensitive!*
