@@ -55,7 +55,7 @@ removes compressed files from an Archive.
 returns `nError == ZIP_OK (0)` on success, or `nError != 0` on error. 'hb_zipErrorStr( nError )' can be used to get 
 clue about error happened (if any).   
 
-* **hb_zipErrorStr( <nError>` ) *➜* cErrorDescription**
+* **hb_zipErrorStr( `<nError>` ) *➜* cErrorDescription**    
 returns a descriptive abbreviation of `nError`, that is somehow useful to get a clue about error happened during zip operations.
     
 
@@ -65,7 +65,7 @@ can be used in 'hb_zipFileCreate()' to calculate, *on the fly*, checksum of file
 
 * **hb_unzipClose( `hUnzip` ) *➜* nError**        
 
-* **hb_unzipErrorStr( <nError>` ) *➜* cErrorDescription**
+* **hb_unzipErrorStr( `<nError>` ) *➜* cErrorDescription**    
 returns a descriptive abbreviation of `nError`, that is somehow useful to get a clue about error happened during unzip operations.
         
 * **hb_unzipExtractCurrentFile( `hUnzip, [ cFileName ], [ cPassword ]` ) *➜* nError**         
