@@ -53,6 +53,11 @@ removes compressed files from an Archive.
 `<cZipFile>` is the Archive filename from which files will be removed (e.g. "test.zip" ).       
 `<cFileMask>` is the file or group of files that will be removed. Wildcards are supported (e.g. "*.prg").         
 returns `nError == ZIP_OK (0)` on success, or `nError != 0` on error. 'hb_zipErrorStr( nError )' can be used to get 
+clue about error happened (if any).   
+
+* **hb_zipErrorStr( <nError>` ) *➜* cErrorDescription**
+returns a descriptive abbreviation of `nError`, that is somehow useful to get a clue about error happened during zip operations.
+    
 
 * **hb_zipFileCRC32( `<cFileName>` ) *➜* CRC32 | 0**        
 calculates and returns `CRC32` checksum for `<cFileName>` or `0` on error.
@@ -60,6 +65,9 @@ can be used in 'hb_zipFileCreate()' to calculate, *on the fly*, checksum of file
 
 * **hb_unzipClose( `hUnzip` ) *➜* nError**        
 
+* **hb_unzipErrorStr( <nError>` ) *➜* cErrorDescription**
+returns a descriptive abbreviation of `nError`, that is somehow useful to get a clue about error happened during unzip operations.
+        
 * **hb_unzipExtractCurrentFile( `hUnzip, [ cFileName ], [ cPassword ]` ) *➜* nError**         
 
 * **hb_unzipExtractCurrentFileToHandle( `hZip, fhnd, [ cPassword ]` ) *➜* nError**         
