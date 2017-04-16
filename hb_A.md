@@ -4,7 +4,7 @@ It returns array with all command line parameters. Unlike 'hb_AParams(__dbgProcL
 hb_ACmdLine() returns all parameters also hidden ones, just like 'hb_CmdLine()' function and 'hb_argv()/hb_argc()'.
 
 * **hb_ADel(`<aArray> [, <nPos>, <lAutoSize>]`) *➜* aArray**     
-Deletes the value at position `<nPos>` of array `<aArray>` moving all the following values to the previous position.    If `<lAutoSize>` is .T., then the last element is deleted and the size of the array is decreased by one, otherwise `NIL` will be stored in the last element of the array, as in 'ADel()'. Default values: `<nPos>` = 1, `<lAutoSize>` = .F. 
+Deletes the value at position `<nPos>` of array `<aArray>` moving all the following values to the previous position.    If `<lAutoSize>` is .T., then the last element is deleted and the size of the array is decreased by one, otherwise `NIL` will be stored in the last element of the array, as in 'ADel()'. Default values for optional parameters: `<nPos>` = 1, `<lAutoSize>` = .F. 
 
 * **hb_Adler32(`<cValue> [, <nStart>]`) *➜* nChkSum**    
 calculates and returns the checksum of `<cValue>` using `Adler32` algorithm.
