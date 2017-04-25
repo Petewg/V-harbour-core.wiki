@@ -43,7 +43,7 @@ returns `.T.` if `<cPattern>` matches to `<cFileName>`, otherwise returns `.F.`
 * **hb_FLock(`<nHandle>, <nOffset>, <nBytes> [, <nType ]`) *➜* lSuccess**         
 Locks part or all of a file with `<nHandle>` handler.
 
-* **hb_FNameDir(`<cFileName>`) // ➜ cDir**        
+* **hb_FNameDir(`<cFileName>`) *➜* cDir**        
 returns full-path-name of `<cFileName>`including drive letter and trailing path-separator.   
 f.e.:
 ```Harbour 
@@ -53,7 +53,7 @@ f.e.:
 ```
 
 * **hb_FNameExists(`<cFileName>`) *➜* lExists**          
-return true if **any kind** of directory entry exists with the given name. It doesn't matter if it's regular file, directory, device, symbolic link or whatever is considered as directory entry, in the file system of current OS. It is somehow similar to *hb_FileExists()*, which however doesn't take into account directories.
+return true if **any kind** of *directory entry* exists with the given name. It doesn't matter if it's a regular file, directory, device, symbolic link or whatever is considered as directory entry, in the file system of host OS. It is somehow similar to *hb_FileExists()*, which however doesn't take into account directories.
 
 * **hb_FNameExt(`<cFileName>`) *➜* cExt**     
 returns the extension of `<cFileName>`, if any, including a leading dot separator. e.g. `.txt`        
