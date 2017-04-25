@@ -91,9 +91,10 @@ NOTES:
 (1) when 2nd parameter is not code-block hb_ForNext() returns NIL.       
 (2) If `<nStart>` is NIL or non-numeric, defaults to 0 (zero).         
 Example usage:        
-`? hb_ForNext( 1, { || Iif( .T., 15, 0 ) }, { | i | Qout( i^i ) }, 2 )`       
-`? hb_ForNext( 1, 10, { | i | Qout( Sqrt( i ) ) }, 1 )`
-
+```Harbour 
+      ? hb_ForNext( 1, 10, { | i | Qout( Sqrt( i ) ) }, 1 )
+      ? hb_ForNext( 1, { || Iif( .T., 15, 0 ) }, { | i | Qout( i^i ) }, 2 )       
+```
 * **hb_FReadLen(`<nFHandle>, <nBytesToRead>`) *➜* cBytesRead**          
 returns a string with length equal or less than `<nBytesToRead>` or null string if invalid parameters have been passed.
 
