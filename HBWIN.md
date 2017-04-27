@@ -24,7 +24,7 @@ saving file dialog, returns same value(s) as the above *win_GetOpenFileName()* f
 * **win_LoadBitmapFile(`<cBMPFile>`) → cBMPbuffer**    
 * **win_LoadResource(` [<cResourceName>]|[, <cResourceType>]`) → hResourceHanle**      
 
-* **win_N2P(`<nNum>`) → pPointer**    
+* <a name="win_N2P"></a> **win_N2P(`<nNum>`) → pPointer**    
 converts an unsigned numeric value to a value of type pointer.   
 ❗️❗️<u>**REMARK:**</u> After [this commit](https://github.com/vszakats/harbour-core/commit/74c3092beb984f4d5d0499fa7a4fd6fc591d16d1), this function has been removed from **hb 3.4**   
 Users of hb 3.4 fork, might want to refer to [this](https://github.com/vszakats/harbour-core/commit/47d4405e4d1087d641fbd4e366fc3d45e65def63) and [this](https://github.com/vszakats/harbour-core/blob/0dd55d8cd76774060ca811a6f7daadec29353262/contrib/hbwin/win_misc.c#L221-L229) for a workaround.
@@ -92,7 +92,7 @@ checks if UNICODE encoding is in use or not.
 * **wapi_FindWindow(`[cClassName], [cWindowName]`) → hWnd**    
  returns a handle to the top-level window whose window name (i.e. title) match the `cWindowName`.   
    - <u>**IMPORTANT REMARK:**</u> The `hWnd` returned by this function is a pointer (valtype==`P`).   
-Use `win_P2N( hWnd )`, **if needed, (as f.e.: in [MiniGUI library](http://hmgextended.com/home.html))** to convert it to a usable numeric handler.   
+Use [win_P2N()](./#win_N2P) , **if needed, (as f.e.: in [MiniGUI library](http://hmgextended.com/home.html))** to convert it to a usable numeric handler.   
 *This remark applies to all functions of the HBWIN library, that return a **handle**.*
 
 
