@@ -89,8 +89,9 @@ checks if UNICODE encoding is in use or not.
 
 * **wapi_FindWindow(`[cClassName], [cWindowName]`) → hWnd**    
  returns a handle to the top-level window whose window name (i.e. title) match the `cWindowName`.   
-   - <u>**IMPORTANT NOTE:**</u> The `hWnd` returned by this function is a pointer (valtype==`P`).   
-Use `win_P2N( hWnd )`, **if needed, (as f.e.: in MiniGUI library)** to convert it to a usable numeric handler. The same apply for all the hbwin functions that return a `hWnd`.
+   - <u>**IMPORTANT REMARK:**</u> The `hWnd` returned by this function is a pointer (valtype==`P`).   
+Use `win_P2N( hWnd )`, **if needed, (as f.e.: in MiniGUI library)** to convert it to a usable numeric handler.   
+This remark applies to all the HBWIN functions that return a **handle**.
 
 
 * **wapi_GetACP() → nCodePage**    
