@@ -130,6 +130,19 @@ retrieves the path of the windows directory (f.e. *C:\Windows*)
 
 * **wapi_LoadImage(`[<hInstance>], <cName>, [<nType>], [<nWidth>], [<nHeight>], [<nFlags>]`) → hImage**   
 
+* **wapi_LoadLibraryEx(`[<cDllName>], NIL, [<nFlags>]`) → hLib**   
+   Returns a handle (pointer) to the loaded `<cDllName>` module. If the function fails, the return value is `NIL`.   
+   For `<nFlags>` possible values and meaning, see [this MS page.](https://msdn.microsoft.com/en-us/library/windows/desktop/ms684179(v=vs.85).aspx)
+
+* **wapi_LoadLibrary(`[<cDllName>]`) → hLib**   
+   Returns a handle (pointer) to the loaded `<cDllName>` module. If the function fails, the return value is `NIL`.   
+   For more details see [this MS page.](https://msdn.microsoft.com/en-us/library/windows/desktop/ms684175(v=vs.85).aspx)
+
+* **wapi_FreeLibrary(`[<hLib>]`) → lSucces**   
+   Frees (unloads) a previously loaded dynamic-link library (DLL) module.   
+   `<hLib>` is the handle been returned by a previously invoked `wapi_LoadLibrary(Ex)` function.   
+   Returns `TRUE` on success, otherwise `FALSE`.
+
 * **wapi_MessageBeep(`<nType>`) → lOk**   
 Plays a waveform sound of a certain type. refer to `hbwin.ch` for nTypes.
 
