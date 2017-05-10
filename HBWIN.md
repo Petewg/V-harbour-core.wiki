@@ -86,7 +86,8 @@ for example:
    [...] // lines of code,
    [...] // to be clocked (measured).
    WAPI_QueryPerformanceCounter( @nCounterEnd )
-   ? "total execution time: ", WIN_QPCOUNTER2SEC( nCounterEnd - nCounterStart ), " sec."
+   ? "total execution time in secs: " 
+   ?? WIN_QPCOUNTER2SEC( nCounterEnd - nCounterStart ), " sec."
 ```
 
 * **win_ShellNotifyIcon(`[<hWnd>], [<nUID>], [<nMessage>], [<hIcon>], [<cTooltip>], [<lAddDel>]`) → lOK**    
