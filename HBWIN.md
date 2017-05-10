@@ -77,6 +77,18 @@ returns status of `cPrinterName` printer, or status of default printer if no `cP
 sends contents of file `cFileName` to printer `cPrinterName`. 
 Returns number of bytes printed or negative value on error.
 
+* **WIN_QPCOUNTER2SEC( `<nCounter>` ) -> nSeconds**   
+It converts to seconds the difference between two calls to *WAPI_QueryPerformanceCounter()*,  
+that can be used to measure time of code execution (time-interval measurements).   
+for example:
+```Harbour
+   WAPI_QueryPerformanceCounter( @nCounterStart )
+   [...] // lines of code,
+   [...] // to be clocked (measured).
+   WAPI_QueryPerformanceCounter( @nCounterEnd )
+   ? "total execution time: ", WIN_QPCOUNTER2SEC( nCounterEnd - nCounterStart ), " sec."
+```
+
 * **win_ShellNotifyIcon(`[<hWnd>], [<nUID>], [<nMessage>], [<hIcon>], [<cTooltip>], [<lAddDel>]`) → lOK**    
 
 * **win_SysRefresh(`<nMilisecs>`) → 0**     
@@ -155,6 +167,11 @@ NOTE:  this value is not the positional number of the button (as is f.e in Alert
 --[refer to MSDN](https://msdn.microsoft.com/en-us/library/windows/desktop/ms645505(v=vs.85).aspx) for more. 
 Also, refer to `hbwin.ch` for supported nTypes. 
 
+* **WAPI_QueryPerformanceCounter( `<@nCounter>` ) -> lSuccess**   
+«Retrieves the current value of the performance counter, which is a high resolution (`<1us) time stamp that can be used for time-interval measurements».([reference: MS](https://msdn.microsoft.com/en-us/library/windows/desktop/ms644904(v=vs.85).aspx)) 
+
+* **WAPI_QueryPerformanceFrequency( `<@nFrequency>` ) -> lSuccess**   
+«Retrieves the frequency of the performance counter. The frequency of the performance counter is fixed at system boot and is consistent across all processors. Therefore, the frequency need only be queried upon application initialization, and the result can be cached». ([reference: MS](https://msdn.microsoft.com/en-us/library/windows/desktop/ms644905(v=vs.85).aspx)) 
 
 * **wapi_SetFocus(`<hWnd>`) → prevhWnd**  
 Sets the keyboard focus to the specified window. Returns the handle to the window that 
