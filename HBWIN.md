@@ -83,8 +83,8 @@ that can be used to measure time of code execution (time-interval measurements).
 for example:
 ```Harbour
    WAPI_QueryPerformanceCounter( @nCounterStart )
-   [...] // lines of code,
-   [...] // to be clocked (measured).
+   [...] // lines of code, for which
+   [...] // we want to measure execution time-interval.
    WAPI_QueryPerformanceCounter( @nCounterEnd )
    ? "total execution time in secs: " 
    ?? WIN_QPCOUNTER2SEC( nCounterEnd - nCounterStart ), " sec."
