@@ -78,7 +78,7 @@ sends contents of file `cFileName` to printer `cPrinterName`.
 Returns number of bytes printed or negative value on error.
 
 * **WIN_QPCOUNTER2SEC( `<nCounter>` ) -> nSeconds**   
-It converts to seconds the difference between two calls to *WAPI_QueryPerformanceCounter()*,  
+It converts to seconds the difference between two calls to [*WAPI_QueryPerformanceCounter()*](./HBWIN/#PerformanceCounter),  
 that can be used to measure time of code execution (time-interval measurements).   
 for example:
 ```Harbour
@@ -168,7 +168,7 @@ NOTE:  this value is not the positional number of the button (as is f.e in Alert
 --[refer to MSDN](https://msdn.microsoft.com/en-us/library/windows/desktop/ms645505(v=vs.85).aspx) for more. 
 Also, refer to `hbwin.ch` for supported nTypes. 
 
-* **WAPI_QueryPerformanceCounter( `<@nCounter>` ) -> lSuccess**   
+* <a name="PerformanceCounter"></a> **WAPI_QueryPerformanceCounter( `<@nCounter>` ) -> lSuccess**   
 «Retrieves the current value of the performance counter, which is a high resolution (`<1us) time stamp that can be used for time-interval measurements».([reference: MS](https://msdn.microsoft.com/en-us/library/windows/desktop/ms644904(v=vs.85).aspx)) 
 
 * **WAPI_QueryPerformanceFrequency( `<@nFrequency>` ) -> lSuccess**   
