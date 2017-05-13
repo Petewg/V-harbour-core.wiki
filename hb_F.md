@@ -34,7 +34,7 @@ returns a single character indicating the data type of the specified field, or a
 removes files which match given `<cFileMask>` (it may contain path) and returns `.T.` if at least one file was deleted. Optional `<cAttr>` parameter can be used to include system `"S"` and hidden `"H"` files. If `<cAttr>` contains `"R"` letter then before deleting READONLY attribute is removed.
 
 * **hb_FileExists(`<cFileName>`) *➜* lExists**        
-Checks if `cFileName` exists. Wildcards NOT supported. DOES recognize hidden and/or system files. If `<cFileName>` does not include a path, then it searches ONLY into current working directory (i.e. ignores any `SET DEFAULT` and `SET PATH` setting).
+Checks if `cFileName` exists. Wild-cards NOT supported. DOES recognize hidden and/or system files. If `<cFileName>` does not include a path, then it searches ONLY into current working directory (i.e. ignores any `SET DEFAULT` and `SET PATH` setting).
 
 * **hb_FileMatch(`<cFileName>, <cPattern>`) *➜* lMatch**    
 returns `.T.` if `<cPattern>` matches to `<cFileName>`, otherwise returns `.F.`     
@@ -105,8 +105,8 @@ sets `<nAttr>` to `<cFileName>`.
 apply a new date/time to `<cFileName>`. If invalid date passed, the current system date/time will be used/set.
 
 * **hb_FSize(`<cFileName>, [<lUseDirEntry>]`) *➜* nBytes**       
-returns the size of `<cFileName>` in bytes.   
-If Optional `<lUseDirEntry>` parameter is omitted or is `.F.`, then the file size is determined using internal harbour low-level file access methods, otherwise if it's `.T.` the returned file size is that as it's reported by OS's directory entry.
+returns the size of `<cFileName>` in bytes. If the specified file does not exist or is empty, returned value is `0` (zero).   
+If Optional `<lUseDirEntry>` parameter is omitted or is `.F.`, then the file size is determined using internal harbour low-level file access mechanism, otherwise if it's `.T.` the returned file size is that as it's reported by OS's file system (directory entry).
 
 * **hb_FTempCreate(`[<cTempDir>], [<cPrefix>], [<nFileAttr>], [@<cFileName>]`) *➜* nFileHandle**       
 Creates and opens a temporary file. The file name of the newly created file is unique with a default `.tmp` extension. To obtain the file name of the temporary file, parameter `<cFileName>` must be passed by reference and it can be used to remove the temporary file from disk when it is no longer needed.
