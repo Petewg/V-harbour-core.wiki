@@ -104,8 +104,9 @@ sets `<nAttr>` to `<cFileName>`.
 * **hb_FSetDateTime(`<cFileName>, [<dDate>], [<cTime HH;MM;SS>]`) *➜* lSuccess**     
 apply a new date/time to `<cFileName>`. If invalid date passed, the current system date/time will be used/set.
 
-* **hb_FSize(`<cFileName>`) *➜* nBytes**       
-returns the size of `<cFileName>` in bytes.
+* **hb_FSize(`<cFileName>, [<lUseDirEntry>]`) *➜* nBytes**       
+returns the size of `<cFileName>` in bytes.   
+If Optional `<lUseDirEntry>` parameter is omitted or is `.F.`, then the file size is determined using internal harbour low-level file access methods, otherwise if it's `.T.` the returned file size is that as it's reported by OS's directory entry.
 
 * **hb_FTempCreate(`[<cTempDir>], [<cPrefix>], [<nFileAttr>], [@<cFileName>]`) *➜* nFileHandle**       
 Creates and opens a temporary file. The file name of the newly created file is unique with a default `.tmp` extension. To obtain the file name of the temporary file, parameter `<cFileName>` must be passed by reference and it can be used to remove the temporary file from disk when it is no longer needed.
