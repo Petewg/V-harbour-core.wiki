@@ -1,6 +1,6 @@
 # ![id0](https://harbour.github.io/art/harbour-button.png) [**Harbour**](https://github.com/harbour/core) functions dictionary
 
-**This is an alphabetical index of Harbour Functions,** along with a *short* syntax description,   
+**This is an alphabetical index of Harbour Functions,** along with a *brief* syntax description,   
 created for the sole purpose to be used as a **quick reference**. It's a [work][id1] in progress and always... *"under construction".*        
 
 ---
@@ -89,7 +89,7 @@ created for the sole purpose to be used as a **quick reference**. It's a [work][
   </tr>
 </table>
 
-* **Don't miss the [[References]] (several links worth to visit)**
+### See also: the **[[References]]** page (several links worth to visit).**
 
 [id1]: https://github.com/Petewg/V-harbour-core/wiki#harbour-functions-dictionary "Most of the herein entries have been “mined” out of various sources (see References), and some of them have been written from scratch. - Pete D. 2016-2017"
 
