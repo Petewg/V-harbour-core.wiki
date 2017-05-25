@@ -73,7 +73,9 @@ It is like the `printf()` function in `C` language, but stripped down to fit the
 replaces different sub-strings in given string. If 2nd parameter is *string* then each character in `<cString>` which exists in `<cSource>` at `<n>` position is replaced by corresponding character at `<n>` position in `<cDest>` or string from `<acDest>[<n>]`. If 2nd parameter is *array* then each `<cString>` sub-string which exists in `<acSource>` at `<n>` position is replaced by corresponding character at `<n>` position in `<cDest>` or string from `<acDest>[<n>]`. If `<n>` is longer then LEN() of `<cDest>` or `<acDest>` then given character/sub-string is removed from result.
 
 * **hb_StrShrink( `<cString> [, <nCount>]` ) *➜* cNewString**        
-Shrinks the string by 'eating' `<nCount>` characters from right side of the string. Alike to `Left( cString, Len( cString ) - nCount )`.
+Shrinks the string by 'eating' `<nCount>` characters from right side of the string.   
+It's similar to `Left( cString, Len( cString ) - nCount )` but simpler and faster.  
+If optional parameter `<nCount>` is omitted it defaults to `1`.
 
 * **hb_StrToExp( `<cString> [, <lEscaped>]` ) *➜* cExpression**         
 converts string item to valid expression which can be compiled by macro compiler. String may contain any characters. However, if `<lEscaped>` passed as .T., the string returned will be prefixed by the escape literal 'e' (e.g.: e"String").
