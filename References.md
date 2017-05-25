@@ -17,7 +17,7 @@
   * [Users' Mailing List](https://groups.google.com/group/harbour-users/) (English language)   
     ▸ *got questions? try to post 'em out there; chances are you get one or more good answers.* 🤓   
 
-#### See also: 
+### See also: 
  * [Harbour Playground! (by Aleksander Czajczynski)](https://os.allcom.pl/harbour/)   
   *"a web service that receives a Harbour program (code snippet), compiles, links, and runs the program inside a sandbox, then returns the output."*
  
@@ -27,7 +27,7 @@
  * [Harbourdoc (by José Quintas)](http://www.harbourdoc.com.br/)   
  * [Harbour Language programming (by Massimo Belgrano)](http://harbourlanguage.blogspot.com/)
    
-#### And don't miss this:
+### And don't miss this:
  * [**The Oasis!** (legendary Clipper repository of Phil Barnett (r.i.p.), from the old good times)](https://harbour.github.io/the-oasis/)    
 (transferred, by Viktor, into harbour's github repository!)
 
