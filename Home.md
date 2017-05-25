@@ -89,7 +89,7 @@ created for the sole purpose to be used as a **quick reference**. It's a [work][
   </tr>
 </table>
 
-### See also: the **[[References]]** page (several links worth to visit).**
+### See also: the **[[References]]** page (interesting links that worth to visit).   
 
 [id1]: https://github.com/Petewg/V-harbour-core/wiki#harbour-functions-dictionary "Most of the herein entries have been “mined” out of various sources (see References), and some of them have been written from scratch. - Pete D. 2016-2017"
 
