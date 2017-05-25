@@ -75,7 +75,7 @@ replaces different sub-strings in given string. If 2nd parameter is *string* the
 * **hb_StrShrink( `<cString> [, <nCount>]` ) *➜* cNewString**        
 Shrinks the string by 'eating' `<nCount>` characters from right side of the string.   
 It's similar to `Left( cString, Len( cString ) - nCount )` but simpler and faster.  
-If optional parameter `<nCount>` is omitted, it defaults to `1`.
+If optional parameter `<nCount>` is omitted, it defaults to `1`. If `<nCount>` is equal to or greater than *Len(`<cString>`)* then a null string is returned.
 
 * **hb_StrToExp( `<cString> [, <lEscaped>]` ) *➜* cExpression**         
 converts string item to valid expression which can be compiled by macro compiler. String may contain any characters. However, if `<lEscaped>` passed as .T., the string returned will be prefixed by the escape literal 'e' (e.g.: e"String").
