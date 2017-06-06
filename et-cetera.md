@@ -84,7 +84,7 @@ for `harbour 3.2` it will return `197120` which in Hexadecimal notation is `0x03
 "deciphered" as: MajorVersion =`03` MinorVersion =`02` Release =`00`      
 whereas for `harbour 3.4` (Viktor's fork) it will be: `197632` or `0x030400` in Hexadecimal.     
 (*see also hb_Version() & Version() functions*)
-(ref: [](https://gcc.gnu.org/onlinedocs/cpp/Standard-Predefined-Macros.html#Standard-Predefined-Macros)
+([also, take a look there](https://gcc.gnu.org/onlinedocs/cpp/Standard-Predefined-Macros.html#Standard-Predefined-Macros)
 
 [Back to Top](#Top)   
 
