@@ -2,7 +2,7 @@
 
 <a name="Top"></a>
 * [Extended Literals](#literals)
-* [Dynamically created CONSTANTS](#dynamic_constants)
+* [Predefined Macros](#dynamic_constants)
 * [Harbour compiler options (switches)](#Switches)
 * [System Error Codes](#DosCodes) (win)
 
@@ -57,9 +57,9 @@ Harbour supports extended strings with C-like escaped values as `e"..."`
 [Back to Top](#Top)   
 
 ---------------------------   
-### Dynamic Definitions<a name="dynamic_constants"></a>
+###  Predefined Macros<a name="dynamic_constants"></a>
 
-Harbour preprocessor recognizes and dynamically initializes several definitions, which are evaluated (during preprocessing) and be substituted by specific internal information about code being processed, e.g. filename and line, the compilation date/time, as well as, harbour  version, environment platform, architecture, endianness and such.
+Harbour preprocessor recognizes and dynamically initializes several macros (kind of inbuild `defines`), which are evaluated (during preprocessing) and be substituted by specific internal information about code being processed, e.g. filename and line, the compilation date/time, as well as, harbour  version, environment platform, architecture, endianness and such.
 These definitions can be referenced inside user code using their literal identifiers; some of the most common of them are:   
 
 
