@@ -57,10 +57,9 @@ Harbour supports extended strings with C-like escaped values as `e"..."`
 [Back to Top](#Top)   
 
 ---------------------------   
-###  Predefined Macros<a name="dynamic_constants"></a>
-
-Harbour preprocessor recognizes and dynamically initializes several macros (kind of inbuild `defines`), which are evaluated (during preprocessing) and be substituted by specific internal information about code being processed, e.g. filename and line, the compilation date/time, as well as, harbour  version, environment platform, architecture, endianness and such.
-These definitions can be referenced inside user code using their literal identifiers; some of the most common of them are:   
+###  Predefined Macros<a name="dynamic_constants"></a>   
+Harbour automatically defines some macros, recognized by preprocessor (they're kind of inbuild `defines`), which, if present in source-code, are evaluated (during preprocessing) and be substituted by specific internal information about code being processed, e.g. filename and line, the compilation date/time, as well as, harbour  version, environment platform, architecture, endianness and such.
+These inbuild *#defines* can be referenced inside user code using their literal identifiers; some of the most common of them are:   
 
 
 **\_\_FILE__** and **\_\_LINE__**    
@@ -85,6 +84,7 @@ for `harbour 3.2` it will return `197120` which in Hexadecimal notation is `0x03
 "deciphered" as: MajorVersion =`03` MinorVersion =`02` Release =`00`      
 whereas for `harbour 3.4` (Viktor's fork) it will be: `197632` or `0x030400` in Hexadecimal.     
 (*see also hb_Version() & Version() functions*)
+(ref: [](https://gcc.gnu.org/onlinedocs/cpp/Standard-Predefined-Macros.html#Standard-Predefined-Macros)
 
 [Back to Top](#Top)   
 
