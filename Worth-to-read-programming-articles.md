@@ -9,6 +9,7 @@
      * [What are the barriers to understanding pointers...](https://stackoverflow.com/questions/5727/what-are-the-barriers-to-understanding-pointers-and-what-can-be-done-to-overcome)
      * [Pointer declaration](http://en.cppreference.com/w/c/language/pointer)
 
+  * [What is a mutex?](https://stackoverflow.com/questions/34524/what-is-a-mutex) ([..and the hilarious answer!](https://stackoverflow.com/a/34558))
 ***
 (more to come..)   
 
