@@ -1,4 +1,4 @@
-#### Draft page, with links of worthy to read articles (mostly C-oriented and usually "stackoverflowed" refs, that's been put here in no particular order)
+#### Draft page, with links of worthy to read articles -- mostly C-oriented (usually "stackoverflowed") references, that's been put here in no particular order.
  
   * [What is the difference between a definition and a declaration?](https://stackoverflow.com/questions/1410563/what-is-the-difference-between-a-definition-and-a-declaration)
   * [Printing all environment variables in C / C++](https://stackoverflow.com/questions/2085302/printing-all-environment-variables-in-c-c)
