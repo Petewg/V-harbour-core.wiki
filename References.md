@@ -35,6 +35,7 @@ differences between official Harbour-project and xHarbour fork (along with refer
 as well as, **every `.txt`** found into `Harbour/doc/*` and into `Harbour/contrib/*` sub-folders. 
 [(browse the /doc/* sub-folder at GitHub)](https://github.com/harbour/core/tree/master/doc)
 ***
-#### <u>**[[Worth reading]]**</u> programming articles
- * [more to come...]   
+#### <u>**_Additional reading_**</u>
+  * Random collection of [[Worth to read programming articles]]
+
 :back: [[Home]]
