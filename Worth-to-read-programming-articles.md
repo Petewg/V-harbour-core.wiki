@@ -10,6 +10,8 @@
      * [Pointer declaration](http://en.cppreference.com/w/c/language/pointer)
 
   * [What is a mutex?](https://stackoverflow.com/questions/34524/what-is-a-mutex) ([along with a ... hilarious, yet plainly understandable answer!](https://stackoverflow.com/a/34558))
+
+  * [The ternary (conditional) operator in C](https://stackoverflow.com/questions/758849/the-ternary-conditional-operator-in-c)
 ***
 (more to come..)   
 
