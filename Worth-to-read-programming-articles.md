@@ -8,6 +8,7 @@
      * [A Tutorial on Pointers and Arrays in C](http://pweb.netcom.com/~tjensen/ptr/pointers.htm)
      * [What are the barriers to understanding pointers...](https://stackoverflow.com/questions/5727/what-are-the-barriers-to-understanding-pointers-and-what-can-be-done-to-overcome)
      * [Pointer declaration](http://en.cppreference.com/w/c/language/pointer)
+     * [Pointers and const Type Qualifier](https://randu.org/tutorials/c/pointers.php)
 
   * [What is a mutex?](https://stackoverflow.com/questions/34524/what-is-a-mutex) ([along with a ... hilarious, yet plainly understandable answer!](https://stackoverflow.com/a/34558))
 
