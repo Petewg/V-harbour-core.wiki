@@ -46,7 +46,7 @@ set automatic output character translation.(see params description below).
 Sets terminal code-page and enables automatic translation between `<cHostCP>`
 (HVM CDP) and `<cTermCP>` in both, input (keyboard) and output (screen) operations. 
 
-   <u>PARAMS</u> of the above:point_up: three **hb_Set\*CP** functions:    
+   <u>PARAMS</u> of the above:point_up: three **hb_Set...CP()** functions:    
     - **`<cTermCP>`** is the encoding used on external (terminal) side.   
     - **`<cHostCP>`** is the encoding used internally; if not given, then the current code page is used. Some of `GTs` which uses unicode output may ignore `<cTermCP>`.     
     - **`<lBoxChar>`** is an optional parameter which interacts with dispbox() output disabling switching to alternate character set in some `GTs`. It effectively causes that if internal (host) code page contains some letters on the box char positions then they will be shown also by box drawing functions like DispBox() instead of CP437 characters.
