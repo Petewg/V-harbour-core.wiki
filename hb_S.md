@@ -43,8 +43,8 @@ set automatic input character translation. (see params description below).
 * **hb_SetDispCP(`<cTermCP> [, <cHostCP>] [,<lBoxChar>]`)**    
 set automatic output character translation.(see params description below).
 * **hb_SetTermCP(`<cTermCP> [, <cHostCP>] [,<lBoxChar>]`)**    
-Sets terminal CP and enables automatic translation between <cHostCP>
-(HVM CDP) and <cTermCP> in both, input (keyboard) and output (screen) operations. 
+Sets terminal code-page and enables automatic translation between `<cHostCP>`
+(HVM CDP) and `<cTermCP>` in both, input (keyboard) and output (screen) operations. 
 
    <u>PARAMS</u> of the above:point_up: three **hb_Set\*CP** functions:    
     - **`<cTermCP>`** is the encoding used on external (terminal) side.   
