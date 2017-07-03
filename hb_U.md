@@ -11,7 +11,7 @@ return string with `U+nCode` character in HVM CP encoding.
 return Unicode value of 1-st character (not byte) in given string. Similar to 'hb_UTF8Asc()'.
 
 * **hb_ULen( `<cText>` ) *➜* nChars**       
-return string length in characters.
+returns the length of unicode string `<cText>`, in characters.
 
 * **hb_ULeft( `<cString>, <nCount>` ) *➜* cSubstring**      
 same as 'Left()' but applicable to UTF8 encoded text.
