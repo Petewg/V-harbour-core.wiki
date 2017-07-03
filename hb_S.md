@@ -37,7 +37,7 @@ The optional parameters `<cCdpIN>` and `<cCdpOUT>`, if defined, are used for cod
 * **hb_setEnv( `<cEnvName>, [<cNewVal>]`) *➜* lOK**    
 sets or deletes (when `<cNewVal>` is NIL) <u>process</u> environment variable `<cEnvName>`.
 
-
+***
 * **hb_SetKeyCP(`<cTermCP> [, <cHostCP>]`)**    
 set automatic input character translation. (see params description below).
 * **hb_SetDispCP(`<cTermCP> [, <cHostCP>] [,<lBoxChar>]`)**    
@@ -46,14 +46,14 @@ set automatic output character translation.(see params description below).
 Sets terminal code-page and enables automatic translation between `<cHostCP>`
 (HVM CDP) and `<cTermCP>` in both, input (keyboard) and output (screen) operations. 
 
-   <u>PARAMS</u> of the above:point_up: three **hb_Set...CP()** functions:    
+   <u>PARAMS</u> of the  above-mentioned:point_up: three **hb_Set...CP()** family functions:    
     - **`<cTermCP>`** is the encoding used on external (terminal) side.   
     - **`<cHostCP>`** is the encoding used internally; if not given, then the current code page is used. Some of `GTs` which uses unicode output may ignore `<cTermCP>`.     
     - **`<lBoxChar>`** is an optional parameter which interacts with dispbox() output disabling switching to alternate character set in some `GTs`. It effectively causes that if internal (host) code page contains some letters on the box char positions then they will be shown also by box drawing functions like DispBox() instead of CP437 characters.
 In some cases it could be useful. By default `<lBoxChar>` is not set and `GTs` which can switch between standard
 and alternate character set (GTCRS, GTSLN) will try to use alternate character set for box drawing functions.    
 If `<lBoxChar>` is `.T.` then it **forces** using national letters also in box drawing, thereby *disabling CP437* box characters in DispBox() and related functions.
-
+***
      
 * **hb_StoD( `[ <cDate> ]` ) *➜* dDate**      
 converts a string representing a date with the format `YYYYMMDD` to a date value. If no `<cDate>` is supplied, an empty date string will be returned. (counterpart of the standard DtoS() function).
