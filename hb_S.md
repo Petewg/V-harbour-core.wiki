@@ -62,6 +62,15 @@ converts a datetime string to timestamp value (T).
 * **hb_StrClear( `@<cVar>` ) *➜* lResult**        
 safely erases the content of a string variable, replacing every byte of it with `Chr(0)`.
 
+* **hb_StrDecodEscape( `<cEscSeqStr>` ) *➜* cDecodedString**   
+decodes a string containing `\` escape sequences.
+
+* **hb_StrCDecode( `<cStr> [, @<lCont> ]` ) *➜* cDecodedString | NIL**    
+decodes a string using `C` compiler rules.   
+If second parameter `<lCont>` is passed by reference then it allows to decode multiline strings.
+In such case `<lCont>` is set to .T. if string ends with unclosed `""` quoting.   
+The function returns decoded string or `NIL` on syntax error.
+
 * **hb_StrFormat( `<%cFormat1...%cFormatX>, <nParam1, ..., nParamN>` ) *➜* cString**        
 returns a string with the values of the `nParam1, ..., nParamN` embedded and formatted according to `<%cFormat1...%cFormatX>` [format specifiers.](https://en.wikipedia.org/wiki/Printf_format_string)
 It is like the `printf()` function in `C` language, but stripped down to fit the Harbour data types.
