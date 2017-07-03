@@ -42,7 +42,7 @@ converts array into list of items which can be used as function parameters, arra
 * **hb_AScan(`<aArray>, <uValue> [, <nStart>, <nCount>, <lExact> ]`) *➜* nPosition**     
 Scans (left to right) for `<uValue>` into `<aArray>` and returns `nPosition` of found or `zero` if nothing found. If `<lExact>` is given, overrides the `_SET_EXACT` setting.
 
-* **hb_At(`<cSearchFor>, <cIntoString>, [<nStart>], [<nEnd>]`) *➜* nPosition**    
+* **<a name="hb_At"></a>hb_At(`<cSearchFor>, <cIntoString>, [<nStart>], [<nEnd>]`) *➜* nPosition**    
 returns a positive numeric value (or zero if nothing found) which is the position in `<cIntoString>` where `<cSearchFor>` is found. Search is **case sensitive** and  starts from `<nStart>` (default=1) up to `<nEnd>` (default=Len(cIntoString)).
 
 * **hb_AtI(`<cSearch>, <cString>, [<nStart>], [<nEnd>]`) *➜* nPos**     
