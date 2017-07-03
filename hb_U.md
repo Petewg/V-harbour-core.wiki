@@ -52,7 +52,7 @@ returns the UTC offset as a signed number of seconds.
 same as 'Asc()' but applicable to UTF8 encoded text. Similar to 'hb_UCode()'.
 
 * **hb_utf8At(`<...>`)  *➜* nPos**      
-same as 'hb_At()' but applicable to UTF8 encoded text.
+same as [hb_At()](./hb_A/#hb_At) but applicable to UTF8 encoded text.
 
 * **hb_utf8Chr( `<n>` ) *➜* cUTF8Char**       
 same as 'Chr()' but applicable to UTF8 encoded text.
