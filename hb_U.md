@@ -85,7 +85,8 @@ same as 'Stuff()' but applicable to UTF8 encoded text.
 same as 'SubStr()' but applicable to UTF8 encoded text.
 
 * **hb_utf8ToStr( `<cUTF8Str> [, <cCPID>]` ) *➜* cStr**       
-it performs "translation" from UTF-8 to `<cCPID>` Harbour codepage id, f.e.: "EN", "ES", "ESWIN" etc. 
-When `<cCPID>` is not given then the default HVM codepage (f.e. that that set by hb_cdpSelect()) is used.
+it performs "translation" from UTF-8 to `<cCPID>` Harbour codepage id, f.e.: "EN", "ES", "ESWIN" etc.   
+`<cUTF8Str>` supposed to be a UTF-8 encoded string.   
+When `<cCPID>` is not given then the default HVM codepage (i.e. that set by hb_cdpSelect()) is used.
 
 [**:back:  Home**](./Home)   
