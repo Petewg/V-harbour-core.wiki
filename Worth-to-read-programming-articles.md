@@ -1,4 +1,4 @@
-#### *Draft page*, with links of worthy to read articles. They're mostly C-oriented, usually «catches» from the vast «starckoveflow ocean» as well as other sources, that are cited here without any particular order.
+##### *Draft page*, with links of worthy to read articles. They're mostly C-oriented, usually «catches» from the vast «starckoveflow ocean» as well as other sources, that are cited here without any particular order.
 
 ***
   * [What is the difference between a definition and a declaration?](https://stackoverflow.com/questions/1410563/what-is-the-difference-between-a-definition-and-a-declaration)
@@ -11,6 +11,8 @@
      * [What are the barriers to understanding pointers...](https://stackoverflow.com/questions/5727/what-are-the-barriers-to-understanding-pointers-and-what-can-be-done-to-overcome)
      * [Pointer declaration](http://en.cppreference.com/w/c/language/pointer)
      * [Pointers and const Type Qualifier](https://randu.org/tutorials/c/pointers.php)
+
+---
 
   * [What is a mutex?](https://stackoverflow.com/questions/34524/what-is-a-mutex) ([along with a ... hilarious, yet plainly understandable answer!](https://stackoverflow.com/a/34558))
 
