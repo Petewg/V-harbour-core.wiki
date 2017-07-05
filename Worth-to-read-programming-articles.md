@@ -1,5 +1,6 @@
 #### Draft page, with links of worthy to read articles (they're mostly C-oriented and usually "stackoverflow" catches), that are thrown over here in no particular order.
  
+***
   * [What is the difference between a definition and a declaration?](https://stackoverflow.com/questions/1410563/what-is-the-difference-between-a-definition-and-a-declaration)
   * [Printing all environment variables in C / C++](https://stackoverflow.com/questions/2085302/printing-all-environment-variables-in-c-c)
   * [GCC Command line Options](https://gcc.gnu.org/onlinedocs/gcc-2.95.2/gcc_2.html#SEC2)
@@ -14,6 +15,8 @@
 
   * [The ternary (conditional) operator in C](https://stackoverflow.com/questions/758849/the-ternary-conditional-operator-in-c)
 ***
+  * [(do you ever wondered) what's the difference between <u>**.cmd** & **.bat**</u> files?](https://stackoverflow.com/questions/148968/windows-batch-files-bat-vs-cmd)
+
 (more to come..)   
 
 :back: [[References]]
