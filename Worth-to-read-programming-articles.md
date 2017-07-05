@@ -20,7 +20,7 @@
 
 ---
 
-  * [(do you ever wondered) what's the difference between <u>**.cmd** & **.bat**</u> files?](https://stackoverflow.com/questions/148968/windows-batch-files-bat-vs-cmd)   
+  * [(Do you ever wondered) what's the difference between <u>**.cmd** & **.bat**</u> files?](https://stackoverflow.com/questions/148968/windows-batch-files-bat-vs-cmd)   
       (sort answers below:)   
 
       1. Under some circumstances, they're handling **ERRORLEVEL** in a **different** way.
