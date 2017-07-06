@@ -36,11 +36,11 @@ Check if an **internal** switch has been set when the program started. Internal 
 updates the parameters list (that are retrieved/utilized by 'hb_arg*()' family functions) by removing the 1-st one and replacing it by others. If `<lShift>` is `.T.` then first non internal parameter is moved to hb_argv(0) (i.e. hb_progname()) and all next are shifted.
 
 * **hb_argString( `<cArg>` ) *➜* cValue**      
-returns the value of the `<cArg>` internal switch. If the `<cArg>` is not set or has not assigned a value to it, the function returns a NULL string. 
+returns the value assigned to `<cArg>` **internal** switch. If the `<cArg>` is not set or has not assigned a value to it, the function returns a NULL string. 
 
       e.g.: myprogram.exe //SWITCH1somevalue //SWITCH2
       ? hb_argString("SWITCH1") --> "somevalue"
-      ? hb_argString("SWITCH2") --> "" (null string, since no value is assigned to SWITCH2)
+      ? hb_argString("SWITCH2") --> "" (null string, since no value assigned to SWITCH2)
       ? hb_argString("SWITCH3") --> "" (null string, since SWITCH3 is not set)
 
 
