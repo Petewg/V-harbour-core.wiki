@@ -23,7 +23,7 @@
 [[hb_W]]**      
    - Contrib libs   
 **[[HBWIN]]**   
-[[WindowsDataTypes]] :new:   
+[[Worth to read programming articles]] :new:   
 **[[Compress]]** *(hbmzip etc)*
 
 
