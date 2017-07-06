@@ -40,8 +40,8 @@ returns the value assigned to `<cArg>` **internal** switch. If the `<cArg>` is n
 
       e.g.: myprogram.exe //SWITCH1somevalue //SWITCH2
       ? hb_argString("SWITCH1") --> "somevalue"
-      ? hb_argString("SWITCH2") --> "" (null string, since no value assigned to SWITCH2)
-      ? hb_argString("SWITCH3") --> "" (null string, since SWITCH3 is not set)
+      ? hb_argString("SWITCH2") --> "" (null string, no value assigned to SWITCH2)
+      ? hb_argString("SWITCH3") --> "" (null string, SWITCH3 is not set)
 
 
 * **hb_argv(`[<nArg>]`) *➜* cArg**     
