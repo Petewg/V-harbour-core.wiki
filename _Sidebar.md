@@ -24,7 +24,7 @@
    - Contrib libs   
 **[[HBWIN]]**   
 **[[Compress]]** *(hbmzip etc)*   
-   - Drafts   
+   - Praeterea lectio...   
 [[Worth to read programming articles]] :new:   
 
 
