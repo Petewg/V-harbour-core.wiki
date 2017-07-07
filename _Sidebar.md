@@ -21,10 +21,10 @@
 [[hb_U]]      
 [[hb_V]]      
 [[hb_W]]**      
-   - Contrib libs   
+   - `Contrib libs`   
 **[[HBWIN]]**   
 **[[Compress]]** *(hbmzip etc)*   
-   - Praeterea lectio...   
+   - `Praeterea lectio...`   
 [[Worth to read articles]] :new:   
 
 
