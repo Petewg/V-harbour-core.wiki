@@ -25,7 +25,7 @@
 **[[HBWIN]]**   
 **[[Compress]]** *(hbmzip etc)*   
    - Praeterea lectio...   
-[[Worth to read programming articles]] :new:   
+[[Worth to read articles]] :new:   
 
 
 
