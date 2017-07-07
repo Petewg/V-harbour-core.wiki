@@ -1,6 +1,6 @@
 
 * [[Home]]  
-   - Harbour core functions       
+   - `Harbour core functions`       
 **[[hb_A]]   
 [[hb_B]]   
 [[hb_C]]   
