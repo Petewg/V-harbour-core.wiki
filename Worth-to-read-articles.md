@@ -1,4 +1,4 @@
-##### *Draft page*, with links of worthy to read articles. They're mostly C-oriented, usually «catches» from the vast «starckoveflow ocean» as well as other sources, that are cited here without any particular order.
+##### *Draft page*, with links of «worth to read» articles/forum-messages/blog-posts/documentation-excerpts etc.. (They're mostly C-oriented, usually «catches» from the vast «starckoveflow ocean» as well as other sources, that are cited here without any particular order.)
 
 ***
   * [What is the difference between a definition and a declaration?](https://stackoverflow.com/questions/1410563/what-is-the-difference-between-a-definition-and-a-declaration)
