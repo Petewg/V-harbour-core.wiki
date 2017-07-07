@@ -32,7 +32,7 @@ created for the sole purpose to be used as a **quick reference**. It's a [work][
   </tr>
 </table>
 
-* **Cl\*pper compatibility functions**   
+* **Cl\*pper compatible functions**   
 <table>
   <tr>
     <td>[[A]]</td>
