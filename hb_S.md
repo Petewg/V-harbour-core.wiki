@@ -39,12 +39,12 @@ sets or deletes (when `<cNewVal>` is NIL) <u>process</u> environment variable `<
 
 ***
 * **hb_SetKeyCP(`<cTermCP> [, <cHostCP>]`)**    
-set automatic input character translation. (see params description below).
+set automatic **input** (keyboard) character translation. (see params description below).
 * **hb_SetDispCP(`<cTermCP> [, <cHostCP>] [,<lBoxChar>]`)**    
-set automatic output character translation.(see params description below).
+set automatic **output** (screen) character translation.(see params description below).
 * **hb_SetTermCP(`<cTermCP> [, <cHostCP>] [,<lBoxChar>]`)**    
 Sets terminal code-page and enables automatic translation between `<cHostCP>`
-(HVM CDP) and `<cTermCP>` in both, input (keyboard) and output (screen) operations. 
+(HVM CDP) and `<cTermCP>` in **both**, input (keyboard) and output (screen) operations. 
 
    <u>PARAMS</u> of the  above-mentioned:point_up: three **hb_Set...CP()** family functions:    
     - **`<cTermCP>`** is the encoding used on external (terminal) side.   
