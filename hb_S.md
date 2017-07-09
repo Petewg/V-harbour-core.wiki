@@ -75,7 +75,9 @@ decodes a string containing `\` escape sequences.
 
 * **hb_StrFormat( `<%cFormat1...%cFormatX>, <nParam1, ..., nParamN>` ) *➜* cString**        
 returns a string with the values of the `nParam1, ..., nParamN` embedded and formatted according to `<%cFormat1...%cFormatX>` [format specifiers.](https://en.wikipedia.org/wiki/Printf_format_string)
-It is like the `printf()` function in `C` language, but stripped down to fit the Harbour data types.
+It is like the `printf()` function in `C-language`, but stripped down to fit the Harbour data types;
+currently the format specifiers that are recognized/processed are: **`%c`, `%d`, `%x`, `%X`, `%f`** and **`%s`**.
+
 
 * **hb_StrIsUTF8( `<cString>` ) *➜* .T|.F.**      
  check if a string contains UTF8 characters(?).
