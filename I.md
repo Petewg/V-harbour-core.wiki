@@ -3,7 +3,8 @@ Back to [[Home]]
 
 * **IIf(`<lCondition>, <expTrue>, <expFalse>`) → Value**     
 returns `<expTrue>` if `<lCondition>` is TRUE otherwise returns `<expFalse>`.        
-example: **`? Iif(File( "foo.bar" ), "File <foo.bar> exists.", "File <foo.bar> not found!")`**     
+example usage:   
+**`? Iif( File( "foo.bar" ), "File <foo.bar> exists.", "File <foo.bar> not found!" )`**     
    - It's similar to ternary operator `?:` in `C` language.   
       - example C code: `value = a > b ? x : y;`
       - Harbour code   : `value := Iif( a > b, x, y )`
