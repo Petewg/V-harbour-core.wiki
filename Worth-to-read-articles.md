@@ -2,13 +2,8 @@
 
 ***
   * [C Programming](http://www.eskimo.com/~scs/cclass/) (a very good online tutorial for C)
-  * [What is the difference between a definition and a declaration?](https://stackoverflow.com/questions/1410563/what-is-the-difference-between-a-definition-and-a-declaration)
-  * [Printing all environment variables in C / C++](https://stackoverflow.com/questions/2085302/printing-all-environment-variables-in-c-c)
-  * [GCC Command line Options](https://gcc.gnu.org/onlinedocs/gcc-2.95.2/gcc_2.html#SEC2)
-  * [ISO C documentation](http://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf#page=19)
-  * [What is the difference between #include \<filename\> and #include “filename”?](https://stackoverflow.com/questions/21593/what-is-the-difference-between-include-filename-and-include-filename)
 ---
-  * C-pointers. The great hassle or... struggling to ride the bicycle! :-)
+  * C-pointers. The great hassle or... struggling to "ride the bicycle!" :-)
      * [The C book (chap: Pointers)](http://publications.gbdirect.co.uk/c_book/chapter5/pointers.html)
      * [A Tutorial on Pointers and Arrays in C](http://pweb.netcom.com/~tjensen/ptr/pointers.htm)
      * [What are the barriers to understanding pointers...](https://stackoverflow.com/questions/5727/what-are-the-barriers-to-understanding-pointers-and-what-can-be-done-to-overcome)
@@ -16,6 +11,12 @@
      * [Pointers and const Type Qualifier](https://randu.org/tutorials/c/pointers.php)
 
 ---
+  * [GCC Command line Options](https://gcc.gnu.org/onlinedocs/gcc-2.95.2/gcc_2.html#SEC2)
+  * [ISO C documentation](http://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf#page=19)
+---
+  * [What is the difference between a definition and a declaration?](https://stackoverflow.com/questions/1410563/what-is-the-difference-between-a-definition-and-a-declaration)
+  * [Printing all environment variables in C / C++](https://stackoverflow.com/questions/2085302/printing-all-environment-variables-in-c-c)
+  * [What is the difference between #include \<filename\> and #include “filename”?](https://stackoverflow.com/questions/21593/what-is-the-difference-between-include-filename-and-include-filename)
 
   * [What is a mutex?](https://stackoverflow.com/questions/34524/what-is-a-mutex) ([along with a ... hilarious, yet plainly understandable answer!](https://stackoverflow.com/a/34558))
 
@@ -28,7 +29,7 @@
 
       1. Under some circumstances, they're handling **ERRORLEVEL** in a **different** way.
       2. A **\*.bat** file takes execution **precedence**, when inside the executing folder there exist both a **.bat** and a **.cmd**, with identical filenames. (e.g.: when **xxx.bat** coexists with a **xxx.cmd** then typing just **xxx** it is the **xxx.bat** the will be run. In order to run **xxx.cmd** you have to explicitly type it along with its extension: **xxx.cmd**.
-
+---
 (more to come..)   
 
 :back: [[References]]
