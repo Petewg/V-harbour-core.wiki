@@ -2,6 +2,7 @@
 
 ***
   * [C Programming](http://www.eskimo.com/~scs/cclass/) (a very good online tutorial for C)
+  * ["Where is some C code I can study and learn from?"(1)](http://www.eskimo.com/~scs/src/)
 ---
   * C-pointers. The great hassle or... struggling to "ride the bicycle!" :-)
      * [The C book (chap: Pointers)](http://publications.gbdirect.co.uk/c_book/chapter5/pointers.html)
