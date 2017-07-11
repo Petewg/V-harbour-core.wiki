@@ -2,6 +2,7 @@
 
 ***
   * [C Programming](http://www.eskimo.com/~scs/cclass/) (a very good online tutorial for C)
+  * [C Programming Reference Guide](http://os.camden.rutgers.edu/c_resources/c_manual/C/master_index.html)
   * ["Where is some C code I can study and learn from?"(1)](http://www.eskimo.com/~scs/src/)
   * ["Where is some C code I can study and learn from?"(2)](https://github.com/ronreiter/interactive-tutorials/tree/master/tutorials/learn-c.org/en)
 ---
