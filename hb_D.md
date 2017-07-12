@@ -5,6 +5,13 @@ Harbour extension to the Date() function that returns a date value from the supp
 * **hb_DateTime(`[<nYear>, <nMonth>, <nDay>, <nHour>, <nMinute>, <nSecond>, <nFragment>]`) *➜* tTimeStamp**     
 Returns a timestamp value from the supplied day, month, year, hour, minute, second and second-fragment values. If none of them is supplied, the current date and time is returned.
 
+* **hb_DtoC(`<dDate>|<tTimeStamp> [, <cDateFormat>]`) *➜* cDate**      
+Harbour extension to the DtoC() function. It converts a date value `<dDate>` (or the date value of `<tTimeStamp>`) to a string. If no date format is supplied the `_SET_DATEFORMAT` format will be used.
+
+* **hb_DtoT(`<dDate> [, <cnTime>]`) *➜* tTimeStamp**     
+returns a `timestamp` from the date and time values. `<dDate>` is a date value and `<cnTime>` is the time part and could be a number (as from Seconds()) or a string (as from Time()), (see time string format).
+
+----
 * **hb_dbCreateTemp(`<cAlias>, <aStruct>, <cRDD>, <cCodePage>, <nConnection>`) *➜* lSuccess**        
 Generates and opens a new `.dbf` file with a temporary filename in exclusive mode, deletes it automatically when closed. All indexes created for this table, should ideally have the temporary flag on, so those get deleted too, when closed.
 
@@ -31,7 +38,7 @@ restores area from the holder (see `hb_dbDetach()`) and attach it to calling thr
 
 * **hb_dbZap() *➜* NIL**    
 zaps (i.e physically removes all records of) a `.dbf` file opened in current work area.
-
+---
 * **hb_Default(`<@xVar>, <xValue>`) *➜* NIL**      
 Sets the value of `<xVar>` to `<xValue>` **if either** `<xVar>` value is NIL or the types of both values doesn't match. `<xVar>` must passed by refernce!
 
@@ -87,16 +94,16 @@ the operation acts down-to-top, i.e. at first, attempts to delete the lowermost 
 
 * **hb_DiskSpace([`<cDrive>`] [,`<nType>`]) *➜* nDiskbytes**       
 returns the free space (in bytes) of `<cDrive>` (default: current working drive) or **the type** of space specified by `<nType>`.   
-Supported types:    
->
-|nType|Returned value|   
-|:---:|:---|   
-|HB_DISK_AVAIL| *➜* available disk space|
-|HB_DISK_FREE| *➜* free space (similar to above)|
-|HB_DISK_USED| *➜* used disk space|
-|HB_DISK_TOTAL| *➜* total disk space|     
+   Supported types:      
+
+     |nType|Returned value|   
+     |:---:|:---|   
+     |HB_DISK_AVAIL| *➜* available disk space|
+     |HB_DISK_FREE| *➜* free space (similar to above)|
+     |HB_DISK_USED| *➜* used disk space|
+     |HB_DISK_TOTAL| *➜* total disk space|     
           
-   >See *fileio.ch* header file. See also: hb_vfDirSpace() with similar syntax.
+    See *fileio.ch* header file. See also: hb_vfDirSpace() with similar syntax.
 
 * **hb_DispBox(`<nTop>, <nLeft>, <nBottom>, <nRight>, [<cBoxChars>], [<cColor>]`) *➜* NIL**         
 displays a box at `<nTop>, <nLeft>, <nBottom>, <nRight>` drawn using `<cBoxChars>` or defaults box-chars and optionally colored with `<cColor>`.
@@ -108,11 +115,5 @@ Does not affected by `SET ALTERNATE` setting, which means that output is always 
 
 * **hb_DispOutAtBox(`<nRow>, <nCol>, <expression> [, <cColor>]`) *➜* NIL**        
 Same as hb_DispOutAt(), but draws with the attribute HB_GT_ATTR_BOX, so we can use it to draw graphical elements.
-
-* **hb_DtoC(`<dDate>|<tTimeStamp> [, <cDateFormat>]`) *➜* cDate**      
-Harbour extension to the DtoC() function. It converts a date value `<dDate>` (or the date value of `<tTimeStamp>`) to a string. If no date format is supplied the `_SET_DATEFORMAT` format will be used.
-
-* **hb_DtoT(`<dDate> [, <cnTime>]`) *➜* tTimeStamp**     
-returns a `timestamp` from the date and time values. `<dDate>` is a date value and `<cnTime>` is the time part and could be a number (as from Seconds()) or a string (as from Time()), (see time string format).
 
 :back: [[Home]]    
