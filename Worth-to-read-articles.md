@@ -21,7 +21,8 @@
      * [What are the barriers to understanding pointers...](https://stackoverflow.com/questions/5727/what-are-the-barriers-to-understanding-pointers-and-what-can-be-done-to-overcome)
      * [Pointer declaration](http://en.cppreference.com/w/c/language/pointer)
      * [Pointers and const Type Qualifier](https://randu.org/tutorials/c/pointers.php)
-
+---
+     * [Improving and Fixing C Code](https://web.cs.dal.ca/~jamie/UWO/C/improvecode.html)
 ---
   * [GCC Command line Options](https://gcc.gnu.org/onlinedocs/gcc-2.95.2/gcc_2.html#SEC2)
   * [ISO C documentation](http://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf#page=19)
