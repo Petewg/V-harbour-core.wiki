@@ -5,6 +5,9 @@
   * [C Programming Reference Guide](http://os.camden.rutgers.edu/c_resources/c_manual/C/)
   * [*The Ten Commandments for C Programmers*](https://web.cs.dal.ca/~jamie/UWO/C/the10fromHenryS.html)
 ---
+  * [GCC Command line Options](https://gcc.gnu.org/onlinedocs/gcc-2.95.2/gcc_2.html#SEC2)
+  * [ISO C documentation](http://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf#page=19)
+---
   * ["Where is some C code I can study and learn from?"(1)](http://www.eskimo.com/~scs/src/)
   * ["Where is some C code I can study and learn from?"(2)](https://github.com/ronreiter/interactive-tutorials/tree/master/tutorials/learn-c.org/en)
   * ["Where is some C code I can study and learn from?"(3)](http://os.camden.rutgers.edu/c_resources/c_manual/C/EXAMPLES/examples.html)
@@ -22,10 +25,7 @@
      * [Pointer declaration](http://en.cppreference.com/w/c/language/pointer)
      * [Pointers and const Type Qualifier](https://randu.org/tutorials/c/pointers.php)
 ---
-     * [Improving and Fixing C Code](https://web.cs.dal.ca/~jamie/UWO/C/improvecode.html)
----
-  * [GCC Command line Options](https://gcc.gnu.org/onlinedocs/gcc-2.95.2/gcc_2.html#SEC2)
-  * [ISO C documentation](http://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf#page=19)
+  * [Improving and Fixing C Code](https://web.cs.dal.ca/~jamie/UWO/C/improvecode.html)
 ---
   * [What is the difference between a definition and a declaration?](https://stackoverflow.com/questions/1410563/what-is-the-difference-between-a-definition-and-a-declaration)
   * [Printing all environment variables in C / C++](https://stackoverflow.com/questions/2085302/printing-all-environment-variables-in-c-c)
