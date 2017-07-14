@@ -4,6 +4,7 @@
   * [C Programming](http://www.eskimo.com/~scs/cclass/) (a very good online tutorial for C)
   * [C Programming Reference Guide](http://os.camden.rutgers.edu/c_resources/c_manual/C/)
   * [*The Ten Commandments for C Programmers*](https://web.cs.dal.ca/~jamie/UWO/C/the10fromHenryS.html) (a bit old and perhaps "rusty", like all "Commandments", still useful though.)
+  * [Notes on Programming in C](http://www.lysator.liu.se/c/pikestyle.html)
 ---
   * [GCC Command line Options](https://gcc.gnu.org/onlinedocs/gcc-2.95.2/gcc_2.html#SEC2)
   * [ISO C documentation](http://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf#page=19)
