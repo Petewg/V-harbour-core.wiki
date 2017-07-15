@@ -7,6 +7,7 @@
   * [Notes on Programming in C](http://www.lysator.liu.se/c/pikestyle.html)
 ---
   * [GCC Command line Options](https://gcc.gnu.org/onlinedocs/gcc-2.95.2/gcc_2.html#SEC2)
+  * [15 Most Frequently Used GCC Compiler Command Line Options](http://www.thegeekstuff.com/2012/10/gcc-compiler-options/)
   * [ISO C documentation](http://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf#page=19)
 ---
   * ["Where is some C code I can study and learn from?"(1)](http://www.eskimo.com/~scs/src/)
