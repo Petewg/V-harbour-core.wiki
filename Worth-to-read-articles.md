@@ -21,6 +21,7 @@
   * [reddit](https://www.reddit.com/r/C_Programming/)
 ---
   * C-pointers. The great hassle or... struggling to "ride the bicycle!" :-)
+     * [C Pointers Fundamentals](http://www.thegeekstuff.com/2011/12/c-pointers-fundamentals/)
      * [The C book (chap: Pointers)](http://publications.gbdirect.co.uk/c_book/chapter5/pointers.html)
      * [A Tutorial on Pointers and Arrays in C](http://pweb.netcom.com/~tjensen/ptr/pointers.htm)
      * [What are the barriers to understanding pointers...](https://stackoverflow.com/questions/5727/what-are-the-barriers-to-understanding-pointers-and-what-can-be-done-to-overcome)
