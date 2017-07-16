@@ -76,10 +76,10 @@ removes `<cDir>` directory. **BE CAREFUL!** This function removes recursively wh
 similar to 'hb_Directory()' (refer to it for more..) with the difference that it scans not only `<cPath>` but also all subdirectories below `<cPath>` (recursively).
 
 * **hb_DirSepAdd(`<cDir>`) *➜* cDir**        
-returns `cDir` with a path separator added to the end of it. The inverse of hb_DirSepDel().
+returns `<cDir>` with a path separator added to the end of it. (if `<cDir>` already has an ending path separator, nothing added). see also: hb_DirSepDel().
 
 * **hb_DirSepDel(`<cDir>`) *➜* cDir**        
-returns `cDir` **without** path separator at the end of it (if any). The inverse of *'hb_DirSepAdd()'*.
+returns `cDir` **without** path separator at the end of it (if any). The inverse function of *'hb_DirSepAdd()'*.
 
 * **hb_DirSepToOS(`<cFileName>`) *➜* cFileName**         
 replaces the path separators (if any) into `<cFileName>` with appropriate ones for the O/S used. e.g.: with `/` for *nix, `\` for Win.
