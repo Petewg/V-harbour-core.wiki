@@ -41,7 +41,15 @@ returns a set-get code block for a given memory variable.
 returns true if a mouse is present; otherwise, blame cat..
 
 * **Mod( `<nNumber1>, <nNumber2>` ) → nRemainder**       
-returns the remainder of the division of `<nNumber1>` by `<nNumber2>`. possible values range: `-1 < nRemainder < 1`.
+returns the remainder of the division of `<nNumber1>` by `<nNumber2>`.   
+NOTE: **Mod()** is a *compatibility* function and therefore **not recommended**. It is superseded entirely by the modulus operator `%`.   
+```Harbour
+  // instead of:
+  nRemainder := Mod( 3 / 5) 
+  // prefer to use 
+  nRemainder := (3 % 5)
+```
+
 
 * **Month(`<dDate>`) → nMonth**     
 returns an integer numeric value in the range of zero to 12. A null `<dDate>` returns zero.
