@@ -19,7 +19,7 @@ changes character encoding of given string from one code-page to the other.
 Important note: Before invoking the function, you must have REQUESTed both code page modules needed for conversion.   
 For a complete list of code-pages supported by Harbour see [hb_cdpList() function](https://github.com/Petewg/V-harbour-core/wiki/hb_C#hb_cdpList)   
     - example:   
-   ```Harbour   
+```Harbour   
       REQUEST hb_codepage_elwin, hb_codepage_utf8ex  
       hb_Translate( "τα πάντα ρεί", "ELWIN", "UTF8" ) 
      // converts from codepage `WIN-1253` to `UTF-8`
