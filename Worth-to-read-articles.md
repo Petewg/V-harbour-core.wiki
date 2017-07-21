@@ -15,6 +15,8 @@
   * ["Where is some C code I can study and learn from?"(3)](http://os.camden.rutgers.edu/c_resources/c_manual/C/EXAMPLES/examples.html)
   * ["Where is some C code I can study and learn from?"(4)(zip file)](ftp://ftp.eskimo.com/home/scs/c-faq.com/book/cfaq.zip)
 ---
+  * [Format-string spefifiers (*printf()* etc.)](https://wpollock.com/CPlus/PrintfRef.htm#printfConv)
+---
   C Q&A
   * [Frequently Asked Questions (comp.lang.c)](http://c-faq.com/)
   * [stackoverflow](https://stackoverflow.com/tags/c/info)
