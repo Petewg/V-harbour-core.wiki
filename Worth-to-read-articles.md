@@ -18,6 +18,7 @@
   * [...programming exercises and solutions in C](http://www.codeforwin.in/2015/05/basic-programming-practice-problems.html)
 ---
   * [Format-string spefifiers (*printf()* etc.)](https://wpollock.com/CPlus/PrintfRef.htm#printfConv)
+    * NOTE: Under `MinGW gcc`, in order to utilize new C99 *length modifiers* like f.e. `hh` `ll` `z`, must the Macro _ISOC99_SOURCE been defined. (can do it in command line using: -D_ISOC99_SOURCE. e.g.: `gcc src.c [-options...] -D_ISOC99_SOURCE` )
   * [C Operator Precedence and Associativity Chart](https://wpollock.com/CPlus/C-Op-Chart.htm)
 ---
   C Q&A
