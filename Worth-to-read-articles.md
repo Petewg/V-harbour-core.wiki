@@ -1,4 +1,4 @@
-###### *Draft page*, with **links** of «worth to read» articles/forum-messages/blog-posts/documentation-excerpts etc.. They're mostly C-oriented, and are cited here without any particular order.
+ *Draft page*, with **links** of «worth to read» articles/forum-messages/blog-posts/documentation-excerpts etc.. They're mostly **C-oriented**, and are cited here with no particular order.
 
 ***
   * [C Programming](http://www.eskimo.com/~scs/cclass/) (a very good online tutorial for C)
