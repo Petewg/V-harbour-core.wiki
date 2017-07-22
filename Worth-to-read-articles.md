@@ -1,4 +1,4 @@
-##### *Draft page*, with links of «worth to read» articles/forum-messages/blog-posts/documentation-excerpts etc.. (They're mostly C-oriented, usually «catches» from the vast «starckoveflow ocean» as well as other sources, that are cited here without any particular order.)
+###### *Draft page*, with **links** of «worth to read» articles/forum-messages/blog-posts/documentation-excerpts etc.. They're mostly C-oriented, and are cited here without any particular order.
 
 ***
   * [C Programming](http://www.eskimo.com/~scs/cclass/) (a very good online tutorial for C)
@@ -19,7 +19,7 @@
   * [The Snippets Collection (outdated, yet useful somehow)](http://www8.cs.umu.se/~isak/snippets/)
 ---
   * [Format-string spefifiers (*printf()* etc.)](https://wpollock.com/CPlus/PrintfRef.htm#printfConv)
-    * NOTE: Under `MinGW gcc`, in order to utilize new C99 *length modifiers* like f.e. `hh` `ll` `z`, must the Macro _ISOC99_SOURCE been defined, since it's **not** defined by default! (can do it in command line using: -D_ISOC99_SOURCE. e.g.: `gcc src.c [-options...] -D_ISOC99_SOURCE` )
+    * Rem: Under `MinGW gcc`, in order to utilize new C99 *length modifiers* like f.e. `hh` `ll` `z`, must the Macro _ISOC99_SOURCE been defined, since it's **not** defined by default! (can do it in command line using: -D_ISOC99_SOURCE. e.g.: `gcc src.c [-options...] -D_ISOC99_SOURCE` )
   * [C Operator Precedence and Associativity Chart](https://wpollock.com/CPlus/C-Op-Chart.htm)
 ---
   C Q&A
