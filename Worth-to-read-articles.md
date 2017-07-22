@@ -16,6 +16,7 @@
   * ["Where is some C code I can study and learn from?"(3)](http://os.camden.rutgers.edu/c_resources/c_manual/C/EXAMPLES/examples.html)
   * ["Where is some C code I can study and learn from?"(4)(zip file)](ftp://ftp.eskimo.com/home/scs/c-faq.com/book/cfaq.zip)
   * [...programming exercises and solutions in C](http://www.codeforwin.in/2015/05/basic-programming-practice-problems.html)
+  * [The Snippets Collection](http://www8.cs.umu.se/~isak/snippets/)
 ---
   * [Format-string spefifiers (*printf()* etc.)](https://wpollock.com/CPlus/PrintfRef.htm#printfConv)
     * NOTE: Under `MinGW gcc`, in order to utilize new C99 *length modifiers* like f.e. `hh` `ll` `z`, must the Macro _ISOC99_SOURCE been defined, since it's **not** defined by default! (can do it in command line using: -D_ISOC99_SOURCE. e.g.: `gcc src.c [-options...] -D_ISOC99_SOURCE` )
