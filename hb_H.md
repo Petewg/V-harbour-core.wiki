@@ -4,11 +4,11 @@
 
 * **hb_Hash(`[ <Key1>, <Value1> ], [ <KeyN>, <ValueN> ], ...`) *➜* hsTable**       
 Creates a hash table and, optionally, populates it with elements (pairs of keys and values).     
-To initialize (create) a hash table, it is recommended to use literal `{=>}` instead of hb_Hash(). e.g.: `hHash := {=>}`.
+To initialize (create) a hash table, it is recommended to do it in an inline assignment, using the literal `{=>}` instead of hb_Hash() function. e.g.: `hHash := {=>}` or `hHash := {"key1"=>"value1"}`.
 
 * **hb_HAllocate( `<hHash>, <nElements>`)**      
 Pre-allocates space (memory) for `<nElements>` hash items. It's useful when you intend to add a set of new items because you will save time spent in grabbing each new element separately; preallocating elements may improve speed execution of program.   
-**Note:** this function will not "truncate" or release (delete) items in the hash if the `<nElements>` required are less than the actual item count in the hash.
+**Note:** this function will not "truncate" or release (delete) items, if the `<nElements>` number is less than the actual item count already into the hash table.
 
 * **hb_HAutoAdd(`<hHash>, [<lFlag>]`) *➜* lPreviousFlag**      
 Sets the 'auto add' flag for the hash table.
