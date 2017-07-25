@@ -1,12 +1,14 @@
 :back: [[Home]]    
-
-* **hb_HAllocate( `<hHash>, <nElements>`)**      
-Pre-allocates space (memory) for `<nElements>` hash items. It's useful when you intend to add a set of new items because you will save time spent in grabbing each new element separately; preallocating elements may improve speed execution of program.   
-**Note:** this function will not "truncate" or release (delete) items in the hash if the `<nElements>` required are less than the actual item count in the hash.
+---
+<a name="hashes"></a>*Hash array manipulation functions*
 
 * **hb_Hash(`[ <Key1>, <Value1> ], [ <KeyN>, <ValueN> ], ...`) *➜* hsTable**       
 Creates a hash array and, optionally, populates it with elements (pairs of keys and values).     
 To initialize (create) a hash array, it is recommended to use literal `{=>}` instead of hb_Hash(). e.g.: `hHash := {=>}`.
+
+* **hb_HAllocate( `<hHash>, <nElements>`)**      
+Pre-allocates space (memory) for `<nElements>` hash items. It's useful when you intend to add a set of new items because you will save time spent in grabbing each new element separately; preallocating elements may improve speed execution of program.   
+**Note:** this function will not "truncate" or release (delete) items in the hash if the `<nElements>` required are less than the actual item count in the hash.
 
 * **hb_HAutoAdd(`<hHash>, [<lFlag>]`) *➜* lPreviousFlag**      
 Sets the 'auto add' flag for the hash table.
