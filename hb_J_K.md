@@ -1,7 +1,7 @@
 :back: [[Home]]   
 
 * **hb_jsonDecode(`<cJSON>, <@xValue>, [<cdpID>]` ) *➜* nLengthDecoded**     
-decodes the `<cJSON>` encoded string into the `<xValue>` variable, passed by reference. Returns the number of processed symbols. 
+decodes the `<cJSON>` encoded string and stores decoded values into the `<xValue>` variable (usual a hash array), which must be passed by reference. Returns the number of processed symbols. 
 
 * **hb_jsonEncode(`<xValue>, [<lHuman>], [<cdpID>]` ) *➜* cJSON**          
 encodes `<xValue>` to JSON format. `<lHuman>` if set to .T., makes the output string more human-readable, (default is .F.). Code-blocks are stored as "null", object as arrays (methods are not recorded). 
