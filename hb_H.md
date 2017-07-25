@@ -96,7 +96,7 @@ Returns the value associated to the key at a given position in a hash. Optionall
 * **hb_HValues(`<hHash>`) *➜* aValues**          
 returns an array with all the associated values (not the keys) of a hash.
 
-**Note:** For detailed documentation about Harbour hashes please visit [Juan Gamero's site](https://github.com/zgamero/sandbox/wiki/2.7-Hashes)     
+**Note:** For detailed documentation about Harbour hashes see also: [Juan Gamero's site](https://github.com/zgamero/sandbox/wiki/2.7-Hashes)     
 
 ---
 
