@@ -38,7 +38,7 @@ Deletes a key and it’s associated value from a hash.
 removes an entry from a hash table based on its index position.
 
 * **hb_HEval(`<hHash>, <bBlock>, [<nStart>], [<nCount>]`) *➜* hHash**      
-evaluates a code block across the contents of a hash table.
+evaluates a code block across the contents of a hash table. similar to [AEval()](./A/#aeval) function.
 
 * **hb_HexToNum(`<cHexNumber>`) *➜* nNumber**      
 converts an hexadecimal number into a decimal number.
