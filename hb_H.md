@@ -1,6 +1,6 @@
 :back: [[Home]]    
 ---
-<a name="hashes"></a>*Hash array manipulation functions*
+<a name="hashes"></a>*Hashes [(associative arrays)](https://rosettacode.org/wiki/Associative_array) manipulation functions*
 
 * **hb_Hash(`[ <Key1>, <Value1> ], [ <KeyN>, <ValueN> ], ...`) *➜* hsTable**       
 Creates a hash array and, optionally, populates it with elements (pairs of keys and values).     
@@ -38,7 +38,7 @@ Deletes a key and it’s associated value from a hash.
 removes an entry from a hash table based on its index position.
 
 * **hb_HEval(`<hHash>, <bBlock>, [<nStart>], [<nCount>]`) *➜* hHash**      
-evaluates a code block across the contents of a hash table. similar to [AEval()](./A/#aeval) function.
+evaluates a code block across the contents of a hash. It is similar to [AEval()](./A/#aeval) function but applied on hashes instead of plain arrays.
 
 * **hb_HexToNum(`<cHexNumber>`) *➜* nNumber**      
 converts an hexadecimal number into a decimal number.
