@@ -24,7 +24,7 @@
    - **`Contrib libs`**   
 **[[HBWIN]]**   
 **[[Compress]]** *(hbmzip etc)*   
-   - **`et praeterea lectio...`**   
+   - **`praeterea lectio...`**   
 [[Worth to read articles]] :new:   
 
 
