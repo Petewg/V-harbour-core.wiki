@@ -74,9 +74,6 @@ returns an array with all the keys (not the associated values) of a hash.
 * **hb_HMerge(`<hsDestination>, <hsSource>, <bBlock>|<nMethod>`) *➜* hsDestination**        
 Merges `<hsSource>` hash into `<hsDestination>` hash. With the 3rd parameter can be optionally specified the merge mode. When source elements copied will substitute those with the same key in the destination hash.
 
-* **hb_Hour(`<tTimeStamp>`) *➜* nHour**        
-returns the hour (HH) part or "member" of a tTimeStamp.
-
 * **hb_HPairAt(`<hHash>, <nPosition>`) *➜* aKeyValue**        
  returns a two-dimensional array of the key/value pair entry of the hash table.
 
@@ -102,6 +99,9 @@ returns an array with all the associated values (not the keys) of a hash.
 **Note:** For detailed documentation about Harbour hashes please visit [Juan Gamero's site](https://github.com/zgamero/sandbox/wiki/2.7-Hashes)     
 
 ---
+
+* **hb_Hour(`<tTimeStamp>`) *➜* nHour**        
+returns the hour (HH) part or "member" of a tTimeStamp.
 
 * **hb_hrbDo(`<pHbPCode> [, <...> ]`) *➜* xValue**        
 executes pre-compiled code (p-code) and returns the value resulted by execution (if any). `<pHbPCode>` is a *pointer* to harbour p-code previously loaded using `hb_hrbLoad()`. The optional 2nd parameter `<...>` is a list of parameters that is passed to and used by executable p-code.
