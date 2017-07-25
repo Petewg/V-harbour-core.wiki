@@ -13,6 +13,7 @@
   * [15 Most Frequently Used GCC Compiler Command Line Options](http://www.thegeekstuff.com/2012/10/gcc-compiler-options/)
   * [ISO C documentation](http://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf#page=19)
 ---
+C-source code snipets etc.
   * ["Where is some C code I can study and learn from?"(1)](http://www.eskimo.com/~scs/src/)
   * ["Where is some C code I can study and learn from?"(2)](https://github.com/ronreiter/interactive-tutorials/tree/master/tutorials/learn-c.org/en)
   * ["Where is some C code I can study and learn from?"(3)](http://os.camden.rutgers.edu/c_resources/c_manual/C/EXAMPLES/examples.html)
@@ -20,6 +21,7 @@
   * [...programming exercises and solutions in C](http://www.codeforwin.in/2015/05/basic-programming-practice-problems.html)
   * [The Snippets Collection (outdated, yet useful somehow)](http://www8.cs.umu.se/~isak/snippets/)
   * [Rosetta Code](https://rosettacode.org/wiki/Category:C)
+  * [CCAN](http://ccodearchive.net/) (also in [GitHub](https://github.com/rustyrussell/ccan))
 ---
   * [Format-string spefifiers (*printf()* etc.)](https://wpollock.com/CPlus/PrintfRef.htm#printfConv)
     * Rem: Under `MinGW gcc`, in order to utilize new C99 *length modifiers* like f.e. `hh` `ll` `z`, must the Macro _ISOC99_SOURCE been defined, since it's **not** defined by default! (can do it in command line using: -D_ISOC99_SOURCE. e.g.: `gcc src.c [-options...] -D_ISOC99_SOURCE` )
