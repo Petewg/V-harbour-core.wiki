@@ -9,7 +9,7 @@ On error, NIL is returned and error code sets in the passed SOCKET.
 This error can be accessed using hb_inetErrorCode() function.
 
 * **hb_inetInit() → lResult**    
-Activates Harbour INET support; returns `.T.` or `.F.` whether the internal INET system was successfully initialized or not, mainly used for winsock start up at the moment, but could be used in the future for many other purpose. Put it at the beginning of every program/module that is using INET functions.
+Activates Harbour INET support; returns `.T.` or `.F.` whether the internal INET system was successfully initialized or not; mainly used for winsock start up at the moment, but could be used in the future for many other purpose. Put it at the beginning of every program/module that is using INET functions.
 
 * **hb_inetCleanup() → NIL ?**        
 Terminates Harbour INET support; mainly used for Windows. Put it at the end of any program/module
