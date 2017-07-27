@@ -13,6 +13,10 @@ returns either the `pointer` of thread, from inside which, this function is invo
 * **hb_threadID(`[<pThreadID>]`) → nThreadNo**        
 returns the numeric ID of the the current or `<pThreadID>` thread into the threads' stack. 
 
+* **hb_threadIsMain(`[<pThID>]`) → lMainHvmThread**   
+it returns true if the given `[<pThID>]` thread ID or the current thread (if no ID is given) is main HVM thread.   
+(*note: this is a new function added on 2017-07-27 with [this commit](https://github.com/harbour/core/commit/9eccf9414ace31bffec9b22bea90f129b2b3d14e), therefore not available in earlier builds).*
+
 * **hb_threadJoin(`<pThreadID> [, @<xRetCode>]`) → lOK**    
 suspends execution of the current thread, until the thread pointed by `<pThreadID>` ends executing (exit). If `@<xRetCode>` passed (by reference), obtains the exit (?) code of the joined thread.
 
@@ -62,9 +66,15 @@ unlocks a previously locked mutex. Returns .T. on successful unlocking, .F. othe
 
 * **hb_mutexEval(`<pMutex>, <bCode>|<@sFunc()> [, <params,...>]` ) → xCodeResult**       
 
+* **hb_mutexExists( `<pMutex>` ) → lExists**   
+it returns true if the given `<pMutex>` parameter is pointer item to a fully functional mutex.   
+(*note: this is a new function added on 2017-07-27 with [this commit](https://github.com/harbour/core/commit/9eccf9414ace31bffec9b22bea90f129b2b3d14e), therefore not available in earlier builds).*
+
 * **hb_mutexQueueInfo(`<pMutex>, [ @<nWaitersCount>] [, @<nQueueLength>]`) → .T.**      
 
 * **hb_mtvm() → lMultiThreadVM**  
 checks if the application is multi-thread ready, which, by the way, can be enabled by compiling the application with `-mt` Harbour switch.
+
+
 
 :back: **[[Home]]**
