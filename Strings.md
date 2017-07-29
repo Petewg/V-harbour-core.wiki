@@ -3,7 +3,7 @@
 *String functions could be considered those that receive a string argument, as their main parameter, and do things on that string. (at least that's the way I do understand them, but not necessarily their "official" definition, if any).*
 
 * **<a name="hb_At"></a>hb_At(`<cSearchFor>, <cIntoString>, [<nStart>], [<nEnd>]`) *➜* nPosition**    
-returns a positive numeric value (or zero if nothing found) which is the position into **`<cIntoString>`** where `<cSearchFor>` is found. Search is **case sensitive** and  starts from `<nStart>` (*default=1*) up to `<nEnd>` (*default=Len(cIntoString)*). Note: searching is **case sensitive!**
+returns a positive numeric value (or zero if nothing found) which is the position into **`<cIntoString>`** where `<cSearchFor>` is found. Searching starts from `<nStart>` (*default=1*) up to `<nEnd>` (*default=Len(cIntoString)*). Note: searching is **case sensitive!**
 
 * **hb_AtI(`<cSearchFor>, <cIntoString>, [<nStart>], [<nEnd>]`) *➜* nPos**     
 Same as hb_At() above, but **case-Insensitive**.   
