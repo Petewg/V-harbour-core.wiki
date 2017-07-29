@@ -3,7 +3,7 @@
 This is an **alphabetical**[*] index of Harbour Functions, along with a *brief* syntax description,   
 created for the sole purpose to be used as a **quick reference**. It's a [work][id1] in progress and always... *"under construction".*        
 
-[*](see also [[Functions by Category]] --yet under construction)
+[*](you might also take a look at [[Functions by Category]] --yet under construction)
 
 ---
 * **Harbour specific core functions**
