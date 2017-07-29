@@ -26,7 +26,7 @@ same as 'PadL()' but Unicode oriented.
 same as 'PadR()' but Unicode oriented.
 
 * **hb_UPeek( `<cText>, <n>` ) *➜* nCode**        
-return unicode value of <n>-th character in given string
+return unicode value of `<n>`-th character in given string
 
 * **hb_UPoke( `[@]<cText>, <n>, <nVal>` ) *➜* cText**        
 change `<n>-th` character in given string to unicode `<nVal>` one and return modified text.
