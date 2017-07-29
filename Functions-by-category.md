@@ -5,7 +5,7 @@ This is a **grouped by category** index of Harbour Functions, along with a *brie
 created for the sole purpose to be used as a **quick reference**. 
 
 ### Categories
-  * **[Strings handling]()**    
+  * **[Strings handling](./Home/Strings)**    
   * **[Numbers handling]()**
   * **[Dates handling]()**
   * **[Arrays]()**    
