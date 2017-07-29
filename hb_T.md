@@ -1,6 +1,6 @@
 [**:back:  Home**](./Home)   
 
-(Note: for **hb_Thread\*\*\*** family functions, see the [MultiThreading](https://github.com/Petewg/V-harbour-core/wiki/MultiThreading)  specific page.)
+(Note: for **hb_Thread\*\*\*** family functions look at [MultiThreading](https://github.com/Petewg/V-harbour-core/wiki/MultiThreading) specific page.)
 
 * **hb_TokenCount( `<cString> [, <cDelimiter>, <lSkipStrings>, <lDoubleQuoteOnly> ]` ) *➜* nTokens**       
 returns the number of tokens (i.e. individual words between delimeters or spaces if no delimiters given) in the string.   
@@ -45,14 +45,16 @@ from midnight.
 
 * **hb_TtoS( `<dDate>|<tTimeStamp>` ) *➜* cDateTime**      
 converts a date or timestamp value to string formated as `YYYYMMDDHHMMSSFFF`.   
+
 * **hb_TToHour( `<tTimeStamp>` ) *➜* nHours**   
 * **hb_TToMin ( `<tTimeStamp>` ) *➜* nMinutes**   
 * **hb_TToSec ( `<tTimeStamp>` ) *➜* nSeconds**   
 * **hb_TToMSec( `<tTimeStamp>` ) *➜* nMilliseconds**   
-The above four functions convert the `<tTimeStamp>` timestamp value to *hours,
+The above four functions calculate/convert the `<tTimeStamp>` timestamp value to *hours,
 minutes, seconds* and *milliseconds* respectively.   
-The value returned is a **floating** point number with fractional part representing the
-rest (decimal remainder) of conversion, except of `hb_TToMSec()` function which returns milliseconds as an **integer** value.   
+All but *hb_TToMSec()* functions return a **floating** point number, where the fractional part represents the
+rest (decimal remainder) of the conversion. The `hb_TToMSec()` function returns milliseconds as an **integer** value.   
+
 *NOTE:* **new functions,** available after [2016-12-15 12:51 UTC+0100 commit](https://github.com/harbour/core/commit/a52a2e57a46325c3eddec0dc3e83f6262e89ba66) (they are not available in earlier versions).   
 
 [**:back:  Home**](./Home)   
