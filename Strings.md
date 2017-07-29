@@ -1,7 +1,7 @@
 (under constaruction...)
-
 *String functions could be considered those that receive a string argument, as their main parameter, and do things on that string. (at least that's the way I do understand them, but not necessarily their "official" definition, if any).*
 
+---
 * **<a name="hb_At"></a>hb_At(`<cSearchFor>, <cIntoString>, [<nStart>], [<nEnd>]`) *➜* nPosition**    
 returns a positive numeric value (or zero if nothing found) which is the position into **`<cIntoString>`** where `<cSearchFor>` is found. Searching starts from `<nStart>` (*default=1*) up to `<nEnd>` (*default=Len(cIntoString)*). Note: searching is **case sensitive!**
 
@@ -19,5 +19,5 @@ returns an array filled with all individual tokens of a string, that is, all the
      - 2) The delimiters are removed from tokens.   
 
    - See also: [more tokenization functions](./hb_T/)
-
-:back: [[Home]]
+---
+:back: [[Functions-by-category]]
