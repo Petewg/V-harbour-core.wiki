@@ -1,7 +1,7 @@
 (under constaruction...)   
 
 
-***String functions** could be considered those that receive a string argument, as their **main parameter**, and do things (or some kind of whatever processing) with this string. [This is not necessarily their "official" definition, if any; it's just the way I do understand them, as well as, a (simplistic) criterion for they be included in this group].*
+***String functions** could be considered those that receive a string argument, as their **main parameter**, and do things (or some kind of whatever processing) with this string. [This is not necessarily an "official" definition, if any; it's just the way I do understand them, as well as, a (simplistic) criterion for they be included in this group].*
 
 ---
 * **<a name="hb_At"></a>hb_At(`<cSearchFor>, <cIntoString>, [<nStart>], [<nEnd>]`) *➜* nPosition**    
