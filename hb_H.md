@@ -101,7 +101,7 @@ converts an hexadecimal number into a decimal number.
 converts a string of hexadecimal values into it's corresponding bytes stream. The inverse of 'hb_StrToHex()'.
 
 * **hb_Hour(`<tTimeStamp>`) *➜* nHour**        
-returns the hour (HH) part or "member" of a tTimeStamp.
+returns the hour (HH) part or "member" of a `TimeStamp`.
 
 * **hb_hrbDo(`<pHbPCode> [, <...> ]`) *➜* xValue**        
 executes pre-compiled code (p-code) and returns the value resulted by execution (if any). `<pHbPCode>` is a *pointer* to harbour p-code previously loaded using `hb_hrbLoad()`. The optional 2nd parameter `<...>` is a list of parameters that is passed to and used by executable p-code.
