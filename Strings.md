@@ -1,4 +1,6 @@
-(under constaruction...)
+(under constaruction...)   
+
+
 *String functions could be considered those that receive a string argument, as their main parameter, and do things on that string. (at least that's the way I do understand them, but not necessarily their "official" definition, if any).*
 
 ---
