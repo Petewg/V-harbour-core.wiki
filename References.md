@@ -3,7 +3,7 @@
 #### <u>**_Must visit_**</u> sites with valuable Harbour docs and more...</u>
 
  * [Harbour Reference Guide!](https://harbour.github.io/doc/)   
-    ▸  *though far from being complete, it's finally there, (and open to your contribution...)* 
+    ▸  *though it's far from being complete, finally is there, (and it's open to your contribution...)* 
  * [Harbour for beginners (by Alexander Kresin)](http://www.kresin.ru/en/hrbfaq_3.html)   
     ▸ *well, not for newbies actually, yet an essential "Must-Read!"* 
  * [Juan Luis Gamero's `Sandbox`](https://github.com/zgamero/sandbox/wiki)    
