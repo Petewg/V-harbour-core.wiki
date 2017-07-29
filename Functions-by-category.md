@@ -6,7 +6,13 @@ created for the sole purpose to be used as a **quick reference**.
 
 ### Categories
   * **[Strings handling](./Strings)**    
+
+  * **[Date/time handling](./Date-Time)**
+
   * **[Numbers handling]()**
-  * **[Dates handling]()**
+
   * **[Arrays]()**    
+
   * **[Hashes (associative arrays)]()**
+
+  * **[File system and File I/O handling]()**
