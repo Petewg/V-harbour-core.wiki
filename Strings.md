@@ -4,6 +4,12 @@
 ***String functions** could be considered those that receive a string argument, as their **main parameter**, and do things (or some kind of whatever processing) with this string. [This is not necessarily an "official" definition, if any; it's just the way I do understand them, as well as, a (simplistic) criterion for they be included in this group].*
 
 ---
+* **AllTrim( `<cString>` ) *➜* cTrimString**       
+removes leading and trailing spaces from `<cString>`.
+
+* **At( `<cSearchFor>, <cIntoString>` ) *➜* nPosition**       
+returns the position in `<cIntoString>` where `<cSearchFor>` is found or `0` (zero) when `<cSearchFor>` is not found. NOTE: Search is *case sensitive!*
+
 * **<a name="hb_At"></a>hb_At(`<cSearchFor>, <cIntoString>, [<nStart>], [<nEnd>]`) *➜* nPosition**    
 returns a positive numeric value (or zero if nothing found) which is the position into **`<cIntoString>`** where `<cSearchFor>` is found. Searching starts from `<nStart>` (*default=1*) up to `<nEnd>` (*default=Len(cIntoString)*). Note: searching is **case sensitive!**
 
@@ -21,6 +27,28 @@ returns an array filled with all individual tokens of a string, that is, all the
      - 2) The delimiters are removed from tokens.   
 
    - See also: [more tokenization functions](./hb_T/)
+
+* **hb_BAt(`<cSubString>, <cString>, [<nFrom>], [<nTo>]`) *➜* nPosition**  
+returns the position number into `<cString>` where the `<cSubString>` is found, or zero if it is not found.   
+works like hb_At() but operates on byte/binary strings and is Code-Page independent.
+
+* **hb_BCode(`<cText>`) *➜* nCode**      
+returns the value of the **1-st byte** in a given `<cText>` string. (code-page independent byte/binary operation) 
+      
+* **hb_BPeek(`<cText>, <n>`) *➜* nCode**       
+return value of `n-th` byte in given string.
+
+* **hb_BPoke(`[@]<cText>, <n>, <nVal>`) *➜* cText**       
+change n-th byte in given string to `<nVal>` and return modified text.
+
+* **hb_BRAt(`<cSubString>, <cString>, [<nFrom>], [<nTo>]`) *➜* nPosition**     
+Same as hb_RAt() but for raw/binary strings.
+
+* **hb_BRight(`<cString>, <nCount>`) *➜* cSubstring**      
+
+* **hb_BStuff(`<cString>, <nAt>, <nDel>, <cIns>`) *➜* cResult**       
+
+* **hb_BSubStr(`<cString>, <nStart>, <nCount>`) *➜* cSubstring**       
 
 * **hb_LeftEq(` <cString>, <cSubString> `) *➜* lEqual**    
  returns .T. when all characters (with the given order) of `<cSubString>` matching to leftmost (same length) part of `<cString>`. Basicaly it's equivalent to: `( Left( <cString1>, Len( <cString2> ) ) == <cString2> )`, but faster and shorter. Can be used f.e. to check if `<cString>` *begins with* `<cSubString>`.  **NOTE: Case sensitive!**
