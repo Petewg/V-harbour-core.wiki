@@ -86,9 +86,15 @@ currently the format specifiers that are recognized/processed are: **`%d`, `%f`,
    | `c` | ASCII code (numeric) of single character |
 
    example usage: 
+
    ````Harbour
-   ? hb_StrDecodEscape( hb_StrFormat( "- an integer:\t %d\n- a float:\t %3.5f\n- a hex:\t %x\n- a HEX:\t %X\n- a string:\t %s \n- a character:\t %c", ;
-   12345, 42.421, 65535, 65535, "Hello harbour!", 122 ) ) 
+   ? hb_StrDecodEscape( hb_StrFormat( "- an integer:\t %d\n" + ;
+                                      "- a float:\t %3.5f\n" + ;
+                                      "- a hex:\t %x\n" + ;
+                                      "- a HEX:\t %X\n" +;
+                                      "- a string:\t %s\n" + ;
+                                      "- a character:\t %c", ;   
+                                      12345, 42.421, 65535, 65535, "Hello harbour!", 122 ) ) 
 
    ````
 
