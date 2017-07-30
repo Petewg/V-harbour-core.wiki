@@ -73,3 +73,5 @@ no character is deleted. Likewise if `<cInsert>` is null string `""`, nothing is
 * **SubStr(`<cString>, <nStart>, [<nCount>]`) → cSubstring**      
 returns a sub-string extracted from the string `<cString>`.
 `<nStart>` is the position of `<cString>` from which it'll start. `<nCount>` is the number of characters to be returned and if not given, all characters from `<nStart>` up to the end of `<cString>` will be returned.
+
+Back to [[Home]]    
