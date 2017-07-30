@@ -23,6 +23,7 @@ C-source code snipets etc.
   * [Rosetta Code](https://rosettacode.org/wiki/Category:C)
   * [CCAN](http://ccodearchive.net/) (also in [GitHub](https://github.com/rustyrussell/ccan))
   * [C Tutorials (with some interesting C-samples)](https://www.codingunit.com/category/c-tutorials)
+  * [C Algorithms](https://github.com/fragglet/c-algorithms) (see also the many forks of this repo).
 ---
   * [Format-string spefifiers (*printf()* etc.)](https://wpollock.com/CPlus/PrintfRef.htm#printfConv)
     * Rem: Under `MinGW gcc`, in order to utilize new C99 *length modifiers* like f.e. `hh` `ll` `z`, must the Macro _ISOC99_SOURCE been defined, since it's **not** defined by default! (can do it in command line using: -D_ISOC99_SOURCE. e.g.: `gcc src.c [-options...] -D_ISOC99_SOURCE` )
