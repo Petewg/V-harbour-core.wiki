@@ -15,5 +15,6 @@ returns system time.
 * **Transform(`<xExpression>, <cSayPicture>`) → cFormattedString** 
 
 * **Trim(`<cString>`) → cTrimString**       
+returns a copy of `<cString>` with the trailing spaces removed.  If `<cString>` is a null string (`""`) or all spaces, TRIM() returns a null string (""). This function is identical to RTrim().
 
 * **Type(`<cExp>) → cType**    
