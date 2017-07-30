@@ -50,6 +50,7 @@ Same as hb_RAt() but for raw/binary strings.
 
 * **hb_BSubStr(`<cString>, <nStart>, <nCount>`) *➜* cSubstring**       
 
+
 * **hb_LeftEq(` <cString>, <cSubString> `) *➜* lEqual**    
  returns .T. when all characters (with the given order) of `<cSubString>` matching to leftmost (same length) part of `<cString>`. Basicaly it's equivalent to: `( Left( <cString1>, Len( <cString2> ) ) == <cString2> )`, but faster and shorter. Can be used f.e. to check if `<cString>` *begins with* `<cSubString>`.  **NOTE: Case sensitive!**
 
@@ -215,13 +216,83 @@ it performs "translation" from UTF-8 to `<cCPID>` Harbour codepage id, f.e.: "EN
 `<cUTF8Str>` supposed to be a UTF-8 encoded string.   
 When `<cCPID>` is not given then the default HVM codepage (i.e. that set by hb_cdpSelect()) is used.
 
-
 * **hb_WildMatch( `<cPattern>, <cValue> [, <lExact>]` ) → lMatch**     
 compares `<cValue>` with `<cPattern>` which may contain wildcard characters (`?*`).    
 When optional parameter `<lExact>` is TRUE, then it will check if whole `<cValue>` is covered by `<cPattern>` else it will check if `<cPattern>` is a prefix of `<cValue>`. If the `cPattern` is an empty string, function returns `.T.`
 
-* **hb_WildMatchI(`<cPattern>, <cValue>`) → lMatch**       
+* **hb_WildMatchI(`<cPattern>, <cValue>`) *➜* lMatch**       
 similar to above *'hb_WildMatch()'* but case insensitive.
+
+* **Left( `<cString>, <nCount>` ) *➜* cSubString**    
+extracts the first `<nCount>` characters from the left side of `<cString>`. If `<nCount>` is larger than the length of `<cString>`, entire `<cString>` is returned.
+
+* **Len( `<cString>|<aArray>|<hHash>` ) *➜* nLength**        
+returns the number of items contained in a string, array or hash.
+
+* **Lower(`<cString>`) *➜* cLowerString**       
+returns a replica of <cString> but with all alphabetic characters converted to lowercase. All other characters remain the same as in the original string.
+
+* **LTrim(`<cString>`) *➜* cTrimString**       
+removes all leading spaces of `<cString>`. If the string contains spaces only, a null string (`""`) is returned.
+
+* **MemoEdit(`<cString>, [<nTop>], [<nLeft>], [<nBottom>], [<nRight>], [<lEditMode>], [<cUserFunction>], [<nLineLength>], [<nTabSize>], [<TextBufferRow>], [<nTextBufferColumn>], [<nWindowRow>], [<nWindowColumn>]`) → cTextBuffer**        
+
+* **MemoLine(`<cString>, [<nLineLength>], [<nLineNumber>], [<nTabSize>], [<lWrap>]`) *➜* cLine**      
+
+* **MemoRead( `<cFileName>` ) *➜* cString**       
+Returns the contents of `<cFileName>` (file of any size limited only by system memory rersouces) as a character string or empty string if `<cFileName>` not found. If `<cFileName>` does not contain a path, **only** the current directory is searched, (SET DEFAULT or SET PATH are ignored).
+
+* **MemoTran(`<cString>, [<cReplaceHardCR>], [<cReplaceSoftCR>]`) *➜* cNewString**     
+returns a copy of `<cString>` where all `CR/LF` (carriage return / line feed) pairs are replaced. If `<cReplaceHardCR>` not specified defaults to semicolon. If `<cReplaceSoftCR>` not specified, defaults to single space.
+
+* **MemoWrit( `<cFileName>, <cString>` ) *➜* lSuccess**      
+writes (or save) a memo field or character string to a text file on disk. If not specified a path, `<cFileName>` is  written to the current directory (ignores SET DEFAULT). If `<cFileName>` already exists, it is overwritten. *NOTE: this function* **always** *adds an EOF `Chr( 26 )` character at the end of the created file.*
+
+* **MLCount(`<cString>, [<nLineLength>], [<nTabSize>], [<lWrap>]`) *➜* nLines**    
+
+* **MLCToPos(`<cText>, <nWidth>, <nLine>, <nCol>, [<nTabSize>], [<lWrap>]`) → nPosition**      
+
+* **MLPos(`<cString>, <nLineLenght>, <nLine>, [<nTabSize>], [<lWrap>]`) *➜* nPosition**        
+
+* **MPosToLC(`<cText>, <nWidth>, <nPos>, [<nTabSize>], [<lWrap>]`) *➜* aLineColumn**   
+returns an array containing the line and the column values for the specified `<nPos>` byte position.
+
+* **RAt(`<cSearch>, <cTarget>`) *➜* nPosition**     
+searches the string `<cString>` from right to left for the character string `<cSearch>` - NOTE: it is *case-sensitive*.
+
+* **Replicate( `<cString>, <nCount>` ) *➜* cRepeatedString**       
+returns a character string made up of `<nCount>` times the `<String>`.
+
+* **Right(`<cString>, <nCount>`) *➜* cSubString**      
+the right-to-left counterpart of Left() function (refer..).
+
+* **RTrim(`<cString>`) *➜* cTrimedString**        
+removes all trailing spaces from a string.
+
+* **SoundEx(`<cString>`) *➜* cSoundExString**        
+converts `<cString>` to a four-character code used to find similar-sounding words or names. The first character of the code is the first character of `<cString>` and the rest three are coded numbers. Vowels are ignored unless they are the first letter of the string.
+It's possibly useful function to search for sound-alike [**english words**](https://en.wikipedia.org/wiki/Soundex).  Does NOT support characters with codes above 127 in ASCII table.
+
+* **Space( `<nNumber>` ) *➜* cSpaceChars**         
+returns a string that contains `nNumber` space character(s) (ASCII character 32). 
+
+* **StrTran(`<cString>, <cFindString>, [<cReplaceWith>], [<nStart>], [<nOccurences>]`) *➜* cNewString**        
+it searches into `<cString>` for any occurrence of `<cFindString>`, and replaces it with `<cReplaceWith>`. If `<cRepLaceWith>` is not specified, a NULL byte will replace the `<cFindString>` or in other words the `<cFindString>` will be **removed.**
+`<nStart>` is the starting occurrence to be replaced (default is **1st** occurence). `<nOccurrences>` is the number of occurrences to be replaced (default is **all** occurences).
+
+* **Stuff(`<cString>, <nStart>, <nDelete>, <cInsert>`) *➜* cNewString**       
+inserts and/or deletes characters in a string. Basically, inserts `<cInsert>` character(s) at position `<nPos>` and concurrently deletes `<nDelete>` character(s) starting from `<nStart>` and beyond. Evidently, if `<nDelete` is `0` 
+no character is deleted. Likewise if `<cInsert>` is null string `""`, nothing is inserted.
+
+* **SubStr(`<cString>, <nStart>, [<nCount>]`) *➜* cSubstring**      
+returns a sub-string extracted from the string `<cString>`.
+`<nStart>` is the position of `<cString>` from which it'll start. `<nCount>` is the number of characters to be returned and if not given, all characters from `<nStart>` up to the end of `<cString>` will be returned.
+
+* **Trim(`<cString>`) *➜* cTrimedString**        
+removes all trailing spaces from a string. Identical to RTrim().
+
+* **Upper(`<cString>`) *➜* cUpperString**        
+converts all characters of `<cString>` to uppercase. 
 
 ---
 :back: [[Functions-by-category]]
