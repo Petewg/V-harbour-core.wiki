@@ -174,9 +174,6 @@ Unicode counterpart of 'Staff()'.
 * **hb_USubStr( `<cString>, <nStart>, <nCount>` ) *➜* cSubstring**      
 Unicode counterpart of 'SubStr()'.
 
-* **hb_UTCOffset( `[<tLocalTime>]` ) *➜* nSeconds**         
-returns the UTC offset as a signed number of seconds.
-
 * **hb_utf8Asc(  `<cExp>` ) *➜* nUTF8CharCode**      
 same as 'Asc()' but applicable to UTF8 encoded text. Similar to 'hb_UCode()'.
 
