@@ -16,7 +16,7 @@ returns the date as a string in `Month DD, YY` or `Month DD, YYYY`. If `<dDate>`
 
 * **MemoLine(`<cString>, [<nLineLength>], [<nLineNumber>], [<nTabSize>], [<lWrap>]`) → cLine**      
 
-* **MemoRead( <cFileName> ) → cString**       
+* **MemoRead( `<cFileName>` ) → cString**       
 Returns the contents of `<cFileName>` (file of any size limited only by system memory rersouces) as a character string or empty string if `<cFileName>` not found. If `<cFileName>` does not contain a path, **only** the current directory is searched, (SET DEFAULT or SET PATH are ignored).
 
 * **Memory( `<nType>` ) → nKBytes**     
