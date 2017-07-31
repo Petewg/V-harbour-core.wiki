@@ -61,7 +61,7 @@ Same as hb_At(), but **case-Insensitive**.
 
 * **<a name="atoken"></a>hb_ATokens(`<cString>, [<cDelimiter>|lEOL], [<lSkipStrings>], [<lDoubleQuoteOnly>]`) *➜* aTokens**      
 returns an array filled with all individual [tokens of a string](https://en.wikipedia.org/wiki/Lexical_analysis#Tokenization), that is, all the separate sub-strings that are delimited by either `<cDelimiter>` or by `EOL` (end of line) if (instead of `<cDelimiter>`) `<lEOL>` has been passed and evaluates to `.T.`   
-   - If neither `<cDelimiter>` nor `<lEOL>` specified then as delimiter is used  by default an empty space (ASCII char 32).   
+   - If neither `<cDelimiter>` nor `<lEOL>` specified, then as delimiter is used, by default, an empty space (ASCII char 32).   
    - If `<lSkipStrings>` is .T. (default=.F.), the quoted sub-strings (if any, inside cString) are not tokenized (i.e. are not searched for `<cDelimiter>`).   
    - If `<lDoubleQuoteOnly>` is .T. only the double quote `"` is considered as a quote sign. This argument is meaningful only when `<lSkipStrings>=.T.`      
 
