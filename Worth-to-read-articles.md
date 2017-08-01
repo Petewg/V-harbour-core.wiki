@@ -24,9 +24,12 @@ C-source code snipets etc.
   * [CCAN](http://ccodearchive.net/) (also in [GitHub](https://github.com/rustyrussell/ccan))
   * [C Tutorials (with some interesting C-samples)](https://www.codingunit.com/category/c-tutorials)
   * [C Algorithms](https://github.com/fragglet/c-algorithms) (see also the many forks of this repo).
+
+  * [GitHub Gist <img src="https://gist.github.com/fluidicon.png" width="24" height="24"> ](https://gist.github.com/search?p=24&q=language%3Ac+anon%3Atrue+size%3A%3E1000&utf8=%E2%9C%93)
+
 ---
   * [Format-string spefifiers (*printf()* etc.)](https://wpollock.com/CPlus/PrintfRef.htm#printfConv)
-    * Rem: Under `MinGW gcc`, in order to utilize new C99 *length modifiers* like f.e. `hh` `ll` `z`, must the Macro _ISOC99_SOURCE been defined, since it's **not** defined by default! (can do it in command line using: -D_ISOC99_SOURCE. e.g.: `gcc src.c [-options...] -D_ISOC99_SOURCE` )
+    * Remark: Under `MinGW gcc`, in order to utilize new C99 *length modifiers* like f.e. `hh` `ll` `z`, must the macro `_ISOC99_SOURCE` been defined, since it's **not** defined by default! (can do it in command line using: -D_ISOC99_SOURCE. e.g.: *gcc src.c [-options...] -D_ISOC99_SOURCE* )
   * [C Operator Precedence and Associativity Chart](https://wpollock.com/CPlus/C-Op-Chart.htm)
 ---
   C Q&A
