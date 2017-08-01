@@ -59,6 +59,11 @@ C-source code snipets etc.
 
       1. Under some circumstances, they're handling **ERRORLEVEL** in a **different** way.
       2. A **\*.bat** file takes execution **precedence**, when inside the executing folder there exist both a **.bat** and a **.cmd**, with identical filenames. (e.g.: when **xxx.bat** coexists with a **xxx.cmd** then typing just **xxx** it is the **xxx.bat** the will be run. In order to run **xxx.cmd** you have to explicitly type it along with its extension: **xxx.cmd**.
+
+---
+
+[Let's Encrypt](https://letsencrypt.org/about/) (when looking for a free digital certificate)
+
 ---
 (more to come..)   
 
