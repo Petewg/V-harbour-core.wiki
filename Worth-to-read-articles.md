@@ -62,7 +62,7 @@ C-source code snipets etc.
 
 ---
 
-[<img src="https://letsencrypt.org/images/letsencrypt-logo-horizontal.svg" width="100">](https://letsencrypt.org/about/) (when looking for a free digital certificate)
+[<img src="https://letsencrypt.org/images/letsencrypt-logo-horizontal.svg" width="140" height="18"> (when looking for a free digital certificate)](https://letsencrypt.org/about/) 
 
 ---
 (more to come..)   
