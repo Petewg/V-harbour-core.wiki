@@ -65,8 +65,8 @@ C-source code snipets etc.
       2. A **\*.bat** file takes execution **precedence**, when inside the executing folder there exist both a **.bat** and a **.cmd**, with identical filenames. (e.g.: when **xxx.bat** coexists with a **xxx.cmd** then typing just **xxx** it is the **xxx.bat** the will be run. In order to run **xxx.cmd** you have to explicitly type it along with its extension: **xxx.cmd**.
 
 ---
-
-[ ..looking for a free digital certificate? <img src="https://letsencrypt.org/images/letsencrypt-logo-horizontal.svg" width="140" height="18">](https://letsencrypt.org/about/) 
+* [The Jargon File](http://www.catb.org/jargon/html/index.html)   
+* [ ..looking for a free digital certificate? <img src="https://letsencrypt.org/images/letsencrypt-logo-horizontal.svg" width="140" height="18">](https://letsencrypt.org/about/) 
 
 ---
 [(more to come..)](http://www.catb.org/jargon/html/graphics/76-05-01.png)   
