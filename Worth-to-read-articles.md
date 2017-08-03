@@ -35,6 +35,7 @@ C-source code snipets etc.
 ---
   C Q&A
   * [Frequently Asked Questions (comp.lang.c)](http://c-faq.com/)
+  * [Infrequently Asked Questions (...)](http://www.seebs.net/faqs/c-iaq.html)
   * [stackoverflow](https://stackoverflow.com/tags/c/info)
   * [reddit](https://www.reddit.com/r/C_Programming/)
 ---
