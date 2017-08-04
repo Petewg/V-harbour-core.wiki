@@ -67,6 +67,7 @@ C-source code snipets etc.
 
 ---
 * [The Jargon File](http://www.catb.org/jargon/html/index.html)   
+* [How To Ask Questions The Smart Way](http://www.catb.org/~esr/faqs/smart-questions.html)
 * [ ..looking for a free digital certificate? <img src="https://letsencrypt.org/images/letsencrypt-logo-horizontal.svg" width="140" height="18">](https://letsencrypt.org/about/) 
 
 ---
