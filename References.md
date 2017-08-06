@@ -36,6 +36,6 @@ as well as, **every `.txt`** found into `Harbour/doc/*` and into `Harbour/contri
 [(browse the /doc/* sub-folder at GitHub)](https://github.com/harbour/core/tree/master/doc)
 ***
 #### <u>**_Additional reading_**</u>
-  * Random collection of [[Worth to read programming articles]]
+  * Random collection of [Worth to read programming articles](https://github.com/Petewg/V-harbour-core/wiki/Worth-to-read-articles)
 
 :back: [[Home]]
