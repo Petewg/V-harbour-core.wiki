@@ -1,6 +1,8 @@
 :back: **[[Home]]**
 
 * **hb_comClose(`<nPort>`)  *➜* lSuccess**     
+closes (the handle of) `<nPort>` invalidating any pending communication process.
+should be invoked upon finishing working with that com port.
 
 * **hb_comDiscardChar(`nPort, nChar|cChar`) *➜* lSuccess**     
 
@@ -27,7 +29,7 @@
 * **hb_comInit(`nPort, nBaud, cParity, nSize, nStop`) *➜* lSuccess**         
 
 * **hb_comInputCount(`<nPort>`) *➜* nCount**       
-returns the number of bytes in input buffer (but not yet read) of `<nPort>` or `-1` on error. 
+returns the number of bytes currently (but not yet read) in input buffer of `<nPort>` or `-1` on error. 
 
 * **hb_comInputState(`nPort`) *➜* nState**         
 
@@ -41,7 +43,8 @@ returns the number of bytes in input buffer (but not yet read) of `<nPort>` or `
 
 * **hb_comOpen(`nPort`) *➜* lSuccess**            
 
-* **hb_comOutputCount(`nPort`) *➜* nCount**            
+* **hb_comOutputCount(`<nPort>`) *➜* nCount**    
+returns the number of bytes currently (remaining to be transmitted) in output buffer of `<nPort>` or `-1` on error. 
 
 * **hb_comOutputState(`nPort`) *➜* nState**           
 
