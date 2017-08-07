@@ -42,6 +42,7 @@ returns the number of bytes currently (but not yet read) in input buffer of `<nP
 * **hb_comMSR(`nPort, @nValue`) *➜* lSuccess**         
 
 * **hb_comOpen(`nPort`) *➜* lSuccess**            
+opens com port specified by `<nPort>` and returns `.T.` on success or `.F.` on failure.             
 
 * **hb_comOutputCount(`<nPort>`) *➜* nCount**    
 returns the number of bytes currently (remaining to be transmitted) in output buffer of `<nPort>` or `-1` on error. 
