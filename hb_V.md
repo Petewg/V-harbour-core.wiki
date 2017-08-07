@@ -50,6 +50,8 @@ attempts to remove `<cDirName>`. It returns `0` on success otherwise `-1`. If `<
 * **hb_vfDirSpace( `<cDirName>, [<nInfoType>]` ) *➜* nFreeSpace**       
 
 * **hb_vfEof( `<pHandle>` ) *➜* lEOF**        
+returns `.T.` if the file handle is at end-of-file, otherwise `.F.`   
+`<pHandle>` (required argument) is the handle of an opened file and if is missing (i.e. not passed) or is not numeric, then (*unlike hb_FEof()*) an `RTE` occurs.
 
 * **hb_vfErase( `<cFileName>` ) *➜* nResult**      
 returns 0 (zero) on success, -1 on failure.
