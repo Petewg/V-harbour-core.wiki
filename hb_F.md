@@ -13,7 +13,11 @@ attempts to create `cFile`. returns handle to created file on success or nFError
 File opening flags can be defined with `<nOpenFlags>`.
 
 * **hb_FEof(`<nHandle>`) *➜* lEof**            
-returns .T. if the end of file `(EOF)` has been reached, otherwise .F.
+returns `.T.` if the file handle is at end-of-file, otherwise `.F.`   
+`<nHandle>` is the handle of an opened file (*see FOpen()*).   
+If the file handle is missing, not numeric, or not open, then function returns `.T.` 
+and sets the value returned by *FERROR()* to `-1` or a C-compiler dependent errno value (EBADF or EINVAL). (On a MinGW/Windows build/platform errorcode returned is `6` meaning `Invalid Handle`.)
+
 
 * **hb_FGetAttr(`<cFileName>, @<nAttr>`) *➜* lSuccess**      
 retrieves attributes of a file.
