@@ -13,9 +13,9 @@
 Harbour supports extended strings with C-like escaped values as `e"..."`           
 
    > example:   
-   > ? e"Helow nWorld\x21\n\Harbour extended string\x2e\nLorem ipsum\x2e\x2e\x2e"    
+   > ? e"Hello World\x21\n\Harbour extended string\x2e\nLorem ipsum\x2e\x2e\x2e"    
    > prints (3 lines):   
-   > Helow nWorld!   
+   > Hello World!   
    > Harbour extended string.   
    > Lorem ipsum...
 
