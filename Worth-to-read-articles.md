@@ -39,14 +39,15 @@ C-source code snipets etc.
   * [stackoverflow](https://stackoverflow.com/tags/c/info)
   * [reddit](https://www.reddit.com/r/C_Programming/)
 ---
-  * **C-pointers.** The great hassle or... struggling to "*ride the bicycle!*" :-)
-     * [C Pointers Fundamentals](http://www.thegeekstuff.com/2011/12/c-pointers-fundamentals/)
-     * [The C book (chap: Pointers)](http://publications.gbdirect.co.uk/c_book/chapter5/pointers.html)
-     * [A Tutorial on Pointers and Arrays in C](http://pweb.netcom.com/~tjensen/ptr/pointers.htm)
-     * [What are the barriers to understanding pointers...](https://stackoverflow.com/questions/5727/what-are-the-barriers-to-understanding-pointers-and-what-can-be-done-to-overcome)
-     * [Pointer declaration](http://en.cppreference.com/w/c/language/pointer)
-     * [Pointers and const Type Qualifier](https://randu.org/tutorials/c/pointers.php)
-     * [**Function Pointers!**](http://www.zentut.com/c-tutorial/c-function-pointer/) *(see also and [here](http://beginnersbook.com/2014/01/c-function-pointers/))*
+
+  **C-pointers.** The great hassle (...trying to "*ride the bicycle!*") 😈  
+  * [C Pointers Fundamentals](http://www.thegeekstuff.com/2011/12/c-pointers-fundamentals/)
+  * [The C book (chap: Pointers)](http://publications.gbdirect.co.uk/c_book/chapter5/pointers.html)
+  * [A Tutorial on Pointers and Arrays in C](http://pweb.netcom.com/~tjensen/ptr/pointers.htm)
+  * [What are the barriers to understanding pointers...](https://stackoverflow.com/questions/5727/what-are-the-barriers-to-understanding-pointers-and-what-can-be-done-to-overcome)
+  * [Pointer declaration](http://en.cppreference.com/w/c/language/pointer)
+  * [Pointers and const Type Qualifier](https://randu.org/tutorials/c/pointers.php)
+  * [**Function Pointers!**](http://www.zentut.com/c-tutorial/c-function-pointer/) *(see also and [here](http://beginnersbook.com/2014/01/c-function-pointers/))*
 ---
   * [Improving and Fixing C Code](https://web.cs.dal.ca/~jamie/UWO/C/improvecode.html)
 ---
