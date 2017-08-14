@@ -83,18 +83,21 @@ It converts to seconds the difference between two calls to [*WAPI_QueryPerforman
 that can be used to measure time of code execution (time-interval measurements).   
 for example:
 ```Harbour
+   // grab/store starting point into `nCounterStart`
    WAPI_QueryPerformanceCounter( @nCounterStart )
    [...] // lines of code, for which
    [...] // we want to measure execution time-interval.
+   // grab/store ending point into `nCounterEnd`
    WAPI_QueryPerformanceCounter( @nCounterEnd )
    ? "total execution time in secs: " 
+   // convert the difference into seconds
    ?? WIN_QPCOUNTER2SEC( nCounterEnd - nCounterStart ), " sec."
 ```
 
 * **win_ShellNotifyIcon(`[<hWnd>], [<nUID>], [<nMessage>], [<hIcon>], [<cTooltip>], [<lAddDel>]`) *➜* lOK**    
 
 * **win_SysRefresh(`<nMilisecs>`) *➜* 0**     
-Forces system events processing which may means that it "dispatches incoming sent messages, checks the thread message queue for a posted message, and retrieves the message (if any exist)" (MS). Can (must?) be used/invoked inside heavy processing loops to avoid the application stops responding. (That's the best I did conclude from its sources :-) any better documentation is welcome)
+Forces system events processing which may means that it "dispatches incoming sent messages, checks the thread message queue for a posted message, and retrieves the message (if any exist)" (MS). Can (must?) be used/invoked inside heavy processing loops to avoid the application stops responding. (That's my best I figured out, after investigating function's core-source code :-) --any better documentation is welcome).
 
 * **win_Unicode() *➜* .T.|.F.**   
 checks if UNICODE encoding is in use or not.
