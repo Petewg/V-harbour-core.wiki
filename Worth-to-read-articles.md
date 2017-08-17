@@ -32,6 +32,7 @@ C-source code snipets etc.
   * [Format-string spefifiers (*printf()* etc.)](https://wpollock.com/CPlus/PrintfRef.htm#printfConv)
     * Remark: Under `MinGW gcc`, in order to utilize new C99 *length modifiers* like f.e. `hh` `ll` `z`, must the macro `_ISOC99_SOURCE` been defined, since it's **not** defined by default! (can do it in command line using: -D_ISOC99_SOURCE. e.g.: *gcc src.c [-options...] -D_ISOC99_SOURCE* )
   * [C Operator Precedence and Associativity Chart](https://wpollock.com/CPlus/C-Op-Chart.htm)
+
   * [ASCII control codes](https://en.wikipedia.org/wiki/C0_and_C1_control_codes#C0_.28ASCII_and_derivatives.29)
 ---
   C Q&A
