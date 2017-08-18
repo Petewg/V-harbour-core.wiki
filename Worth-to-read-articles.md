@@ -7,6 +7,7 @@
   * [Notes on Programming in C](http://www.lysator.liu.se/c/pikestyle.html)
   * [Modern C (pdf)](http://icube-icps.unistra.fr/img_auth.php/d/db/ModernC.pdf)
   * [C libraries indexed](http://www.codecogs.com/library/computing/c/index.php)
+  * [C Programming tutorial](http://gd.tuwien.ac.at/languages/c/programming-bbrown/cstart.htm)
 
 ---
   * [GCC Command line Options](https://gcc.gnu.org/onlinedocs/gcc-2.95.2/gcc_2.html#SEC2)
@@ -80,3 +81,7 @@ C-source code snipets etc.
 [(more to come..)](http://www.catb.org/jargon/html/graphics/76-05-01.png)   
 
 :back: [[References]]
+
+----------------
+<sub>[*«...and then I did realize that C is for the programming languages 
+what the ancient Greek is for human (western) languages.»* (p.d. ~08/2017)]</sub>
