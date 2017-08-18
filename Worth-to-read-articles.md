@@ -28,6 +28,8 @@ C-source code snipets etc.
   * [GitHub Gist 1 <img src="https://gist.github.com/fluidicon.png" width="24" height="24"> ](https://gist.github.com/search?p=24&q=language%3Ac+size%3A%3E1000&utf8=%E2%9C%93) and [2 <img src="https://gist.github.com/fluidicon.png" width="24" height="24"> ](https://gist.github.com/search?p=24&q=language%3Ac+anon%3Atrue+size%3A%3E1000&utf8=%E2%9C%93)
 
   * [C Programming Examples and Tutorials](http://www.dailyfreecode.com/Tutorial/Easy-C_Programming-15.aspx)
+
+  * [C Programming Examples](https://www.programiz.com/c-programming/examples)
 ---
   * [Format-string spefifiers (*printf()* etc.)](https://wpollock.com/CPlus/PrintfRef.htm#printfConv)
     * Remark: Under `MinGW gcc`, in order to utilize new C99 *length modifiers* like f.e. `hh` `ll` `z`, must the macro `_ISOC99_SOURCE` been defined, since it's **not** defined by default! (can do it in command line using: -D_ISOC99_SOURCE. e.g.: *gcc src.c [-options...] -D_ISOC99_SOURCE* )
