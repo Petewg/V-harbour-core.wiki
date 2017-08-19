@@ -67,10 +67,9 @@ C-source code snipets etc.
 ---
 
   * [(Do you ever wondered) what's the difference between <u>**.cmd** & **.bat**</u> files?](https://stackoverflow.com/questions/148968/windows-batch-files-bat-vs-cmd)   
-      (sort answers below:)   
-
-      1. Under some circumstances, they're handling **ERRORLEVEL** in a **different** way.
-      2. A **\*.bat** file takes execution **precedence**, when inside the executing folder there exist both a **.bat** and a **.cmd**, with identical filenames. (e.g.: when **xxx.bat** coexists with a **xxx.cmd** then typing just **xxx** it is the **xxx.bat** the will be run. In order to run **xxx.cmd** you have to explicitly type it along with its extension: **xxx.cmd**.
+   <sup>(sort answers below:)</sup>   
+     - Under some circumstances, they're handling **ERRORLEVEL** in a **different** way.
+     - Furthermore, an **\*.bat** file takes execution **precedence**, when inside the hosting folder there exist both a **.bat** and a **.cmd**, with identical filenames. (e.g.: when into the working folder an **xyz.bat** coexists with an **xyz.cmd** then typing just **xyz** it is the **xyz.bat** that will be run. In order to run **xyz.cmd**, requires to type its name along with its extension: **xyz.cmd**.
 
 ---
 * [The Jargon File](http://www.catb.org/jargon/html/index.html)   
@@ -79,7 +78,8 @@ C-source code snipets etc.
 
 ---
 
-[Read the Docs](https://www.italki.com/teacher/application) Create, host, and browse documentation.
+* [Read the Docs](https://www.italki.com/teacher/application)   
+<sup>Create, host, and browse documentation.</sup>
 
 
 ---
