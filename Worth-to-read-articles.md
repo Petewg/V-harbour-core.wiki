@@ -78,6 +78,11 @@ C-source code snipets etc.
 * [ ..looking for a free digital certificate? <img src="https://letsencrypt.org/images/letsencrypt-logo-horizontal.svg" width="140" height="18">](https://letsencrypt.org/about/) 
 
 ---
+
+[Read the Docs](https://www.italki.com/teacher/application) Create, host, and browse documentation.
+
+
+---
 [(more to come..)](http://www.catb.org/jargon/html/graphics/76-05-01.png)   
 
 :back: [[References]]
