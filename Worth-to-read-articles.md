@@ -78,7 +78,7 @@ C-source code snipets etc.
 
 ---
 
-* [Read the Docs](https://www.italki.com/teacher/application)   
+* [Read the Docs](https://readthedocs.org/)   
 <sup>Create, host, and browse documentation.</sup>    
 
 
