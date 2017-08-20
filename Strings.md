@@ -18,7 +18,7 @@ returns a positive numeric value (or zero if nothing found) which is the positio
 Same as hb_At() above, but **case-Insensitive**.   
 
 * **<a name="atoken"></a>hb_ATokens(`<cString>, [<cDelimiter>|lEOL], [<lSkipStrings>], [<lDoubleQuoteOnly>]`) *➜* aTokens**      
-returns an array filled with all individual tokens of a string, that is, all the separate sub-strings that are delimited by either `<cDelimiter>` or by `EOL` (end of line) if `<lEOL>` has been passed (instead of `<cDelimiter>`) and evaluates to `.T.`   
+returns an array filled with all individual [**tokens**](https://en.wikipedia.org/wiki/Lexical_analysis#Token) of a string, that is, all the separate sub-strings that are delimited by either `<cDelimiter>` or by `EOL` (end of line) if `<lEOL>` has been passed (instead of `<cDelimiter>`) and evaluates to `.T.`   
    - If neither `<cDelimiter>` nor `<lEOL>` specified then as delimiter is used an empty space (default).   
    - If `<lSkipStrings>` is .T. (default=.F.), the quoted sub-strings (if any, inside cString) are not tokenized (i.e. are not searched for `<cDelimiter>`).   
    - If `<lDoubleQuoteOnly>` is .T. only the double quote `"` is considered as a quote sign. This argument is meaningful only when `<lSkipStrings>=.T.`      
