@@ -87,6 +87,7 @@ C-source code snipets etc.
 
 :back: [[References]]
 
+
+
 ----------------
-<sub><sub>[*«... it is just an intuition but `C` might be regarded being for the programming languages, what the ancient Greek is for human (western) languages: vigorously concise, rigorously severe, inviolably perfect. 
-A constant, diachronic, almost atavistic point of reference, in their own area.»* (p.d. ~08/2017)]</sub></sub>
+<sub><sub>[*«... intuitively speaking, **`C`** might be regarded as being for the programming languages, what the **`ancient Greek`** is for most human (western) languages: vigorously concise, rigorously severe, inviolably perfect; indeed a constant, diachronic, almost atavistic point of retroactive reference, each in their own area.»* (~08/2017)]</sub></sub>
