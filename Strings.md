@@ -5,7 +5,7 @@
 
 ---
 * **AllTrim( `<cString>` ) *➜* cTrimString**       
-removes leading and trailing spaces from `<cString>`; note that the term *'spaces'* includes not only `space character` Chr(32) but also `carriage return` Chr(13), `line feed` Chr(10), and `tab` Chr(9), meaning that, if present, they are removed as well.
+removes leading and trailing spaces from `<cString>`; note that the term *'spaces'* includes not only `space character` Chr(32) but also `carriage return` Chr(13), `line feed` Chr(10), and `tab character` Chr(9), meaning that, if present, they are removed as well.
 
 
 * **At( `<cSearchFor>, <cIntoString>` ) *➜* nPosition**       
