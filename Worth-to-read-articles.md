@@ -90,5 +90,5 @@ C-source code snipets etc.
 
 
 ----------------
-<sub><sub>[*«... intuitively speaking, **`C`** might be regarded as being for the programming languages, what the **`ancient Greek`** is for most human (western) languages: vigorously concise,</sub></sub>  
-<sup><sup>rigorously severe, inviolably perfect; indeed a constant, diachronic, almost atavistic point of retroactive reference, each in their own area.»* (~08/2017)]</sup></sup>
+     <sub><sub>[*«... intuitively speaking, **`C`** might be regarded as being for the programming languages, what the **`ancient Greek`** is for most human (western) languages: vigorously concise,</sub></sub>  
+         <sup><sup>rigorously severe, inviolably perfect; indeed a constant, diachronic, almost atavistic point of retroactive reference, each in their own area.»* (~08/2017)]</sup></sup>
