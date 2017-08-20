@@ -79,14 +79,14 @@ C-source code snipets etc.
 ---
 
 * [Read the Docs](https://www.italki.com/teacher/application)   
-<sup>Create, host, and browse documentation.</sup>
+<sup>Create, host, and browse documentation.</sup>    
 
 
----
+             
 [(more to come..)](http://www.catb.org/jargon/html/graphics/76-05-01.png)   
 
 :back: [[References]]
 
 ----------------
-<sub>[*«...and then I did realize that C is for the programming languages 
-what the ancient Greek is for human (western) languages.»* (p.d. ~08/2017)]</sub>
+<sub><sub>[*«... it is just an intuition but `C` might be regarded being for the programming languages, what the ancient Greek is for human (western) languages: vigorously concise, rigorously severe, inviolably perfect. 
+A constant, diachronic, almost atavistic point of reference, in their own area.»* (p.d. ~08/2017)]</sub></sub>
