@@ -1,6 +1,7 @@
  *Draft page*, with **links** of «worth to read» articles/forum-messages/blog-posts/documentation-excerpts etc.. They're mostly **C-oriented**, and are cited here with no particular order.
 
 ***
+  * [C Programming wikiBook](https://en.wikibooks.org/wiki/C_Programming)
   * [C Programming](http://www.eskimo.com/~scs/cclass/) 
   * [C Programming Reference Guide](http://os.camden.rutgers.edu/c_resources/c_manual/C/)
   * [*The Ten Commandments for C Programmers*](https://web.cs.dal.ca/~jamie/UWO/C/the10fromHenryS.html) (old and <s>perhaps</s> "rusty", like all "Commandments", still useful though.)
