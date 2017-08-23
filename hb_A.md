@@ -54,7 +54,7 @@ converts array into list of items which can be used as function parameters, arra
 Scans (left to right) for `<uValue>` into `<aArray>` and returns `nPosition` of found or `zero` if nothing found. If `<lExact>` is given, overrides the `_SET_EXACT` setting.
 
 * **<a name="hb_At"></a>hb_At(`<cSearchFor>, <cIntoString>, [<nStart>], [<nEnd>]`) *➜* nPosition | 0**  
- returns the position in the string `<cIntoString>` where the character `<cSearchFor>` first occurs, or zero if it does not. Search is **case sensitive** and  starts from `<nStart>` (*default=1*) up to `<nEnd>` (*default=Len(cIntoString)*).
+ returns the position in the string `<cIntoString>` where the entire (and exact) string `<cSearchFor>` first occurs, or zero if it does not. Search is **case sensitive** and  starts from `<nStart>` (*default=1*) up to `<nEnd>` (*default=Len(cIntoString)*).
 
 * **hb_AtI(`<cSearch>, <cString>, [<nStart>], [<nEnd>]`) *➜* nPos**     
 Same as hb_At(), but **case-Insensitive**.   
