@@ -10,7 +10,7 @@
   * [C libraries indexed](http://www.codecogs.com/library/computing/c/index.php)
   * [C Programming tutorial](http://gd.tuwien.ac.at/languages/c/programming-bbrown/cstart.htm)   
     
-  * [The Development of the C Language](http://csapp.cs.cmu.edu/3e/docs/chistory.html)
+  * [The Development of the C Language](http://csapp.cs.cmu.edu/3e/docs/chistory.html) (by [Dennis M. Ritchie](https://en.wikipedia.org/wiki/Dennis_Ritchie))
 
 ---
   * [GCC Command line Options](https://gcc.gnu.org/onlinedocs/gcc-2.95.2/gcc_2.html#SEC2)
