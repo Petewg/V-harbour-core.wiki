@@ -8,7 +8,9 @@
   * [Notes on Programming in C](http://www.lysator.liu.se/c/pikestyle.html)
   * [Modern C (pdf)](http://icube-icps.unistra.fr/img_auth.php/d/db/ModernC.pdf)
   * [C libraries indexed](http://www.codecogs.com/library/computing/c/index.php)
-  * [C Programming tutorial](http://gd.tuwien.ac.at/languages/c/programming-bbrown/cstart.htm)
+  * [C Programming tutorial](http://gd.tuwien.ac.at/languages/c/programming-bbrown/cstart.htm)   
+    
+  * [The Development of the C Language](http://csapp.cs.cmu.edu/3e/docs/chistory.html)
 
 ---
   * [GCC Command line Options](https://gcc.gnu.org/onlinedocs/gcc-2.95.2/gcc_2.html#SEC2)
