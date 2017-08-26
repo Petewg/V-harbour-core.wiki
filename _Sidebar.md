@@ -25,7 +25,7 @@
 **[[HBWIN]]**   
 **[[Compress]]** *(hbmzip etc)*   
    - **`praeterea lectio...`**   
-[[Worth to read articles]] :new:   
+[[Learn C]]   
 
 
 
