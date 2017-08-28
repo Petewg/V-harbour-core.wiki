@@ -46,7 +46,7 @@ returns an array of files matching the `<cDirspec>` and `[<cAttributes>]` (if an
 * **hb_vfDirExists( `<cDirName>` ) *➜* lExists**     
 checks if a directory specified by `<cDirName>` exists.    
 
-* **hb_vfDirMake( `<cDirName>` ) *➜* nSuccess** 
+* **hb_vfDirMake( `<cDirName>` ) *➜* nSuccess**     
 attempts to create a directory with name `<cDirName>`.   
 returns `0` on success, `-1` on failure; invoke FError() to determine exact reason of failure.     
 
