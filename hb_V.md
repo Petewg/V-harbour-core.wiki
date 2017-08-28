@@ -25,9 +25,12 @@ attempts to set the `<nAttr>` flag(s) for file `<cFileName>`. returns TRUE on su
              see the section **`/* File attributes flags */`** into [fileio.ch](https://github.com/harbour/core/blob/master/include/fileio.ch)   
 
 
-* **hb_vfClose( `<pHandle>` ) *➜* lOk**      
+* **hb_vfClose( `<pHandle>` ) *➜* lOk**
+closes a previously opened file, denoted by its `<pHandle>`.
+returns `.T.` on success, `.F.` on failure.       
 
 * **hb_vfCommit( `<pHandle>` ) *➜* NIL**          
+permanently writes any pending data (memory buffers) of `<pHandle>` file to disk.
 
 * **hb_vfConfig( `<pHandle>, <nSet>, [ <nParam> ]` ) *➜* <nResult>**     
 
@@ -40,12 +43,15 @@ in which case hb_vfCopyFile() will fail with -1.  (see also: `hb_FCopy()`)
 * **hb_vfDirectory( `[<cDirSpec>], [<cAttr>]` ) *➜* aDirectory**      
 returns an array of files matching the `<cDirspec>` and `[<cAttributes>]` (if any) filters. The structure of array is  identical to that of Directory() except of the `F_DATE` element, which is a `timestamp` value type (T) whereas in Directory() it is a `date` (D).
 
-* **hb_vfDirExists( `<cDirName>` ) *➜* lExists**       
+* **hb_vfDirExists( `<cDirName>` ) *➜* lExists**     
+checks if a directory specified by `<cDirName>` exists.    
 
-* **hb_vfDirMake( `<cDirName>` ) *➜* nSuccess**      
+* **hb_vfDirMake( `<cDirName>` ) *➜* nSuccess** 
+attempts to create a directory with name `<cDirName>`.   
+returns `0` on success, `-1` on failure; invoke FError() to determine exact reason of failure.     
 
 * **hb_vfDirRemove( `<cDirName>` ) *➜* nSuccess**        
-attempts to remove `<cDirName>`. It returns `0` on success otherwise `-1`. If `<cDirName>` is in use by other application or it is not empty hb_vfDirRemove() will fail with `-1`.
+attempts to remove `<cDirName>`. It returns `0` on success otherwise `-1` value is returned and FError() will return exact OS error code. (e.g. If `<cDirName>` is not empty hb_vfDirRemove() will fail with `-1` and FError() shall  return `145`.)
 
 * **hb_vfDirSpace( `<cDirName>, [<nInfoType>]` ) *➜* nFreeSpace**       
 
@@ -95,7 +101,9 @@ Creates a <a href="https://en.wikipedia.org/wiki/Symbolic_link" target="_blank" 
     **Return value:** `0` on success, `-1` on failure. (Use FError() to determine the reason of failure)   
     <u>**NOTE:**</u> this is a new function, that's been added with [`2017-03-15 09:50 UTC+0100` commit](https://github.com/harbour/core/commit/06c1134d2c992b44101c05d6037bb1675baafa98) (it's **not** available on earlier versions).
 
-* **hb_vfOpen( `[@]<cFileName>, [ <nModeAttr> ]` ) *➜* pHandle | NIL**    
+* **hb_vfOpen( `[@]<cFileName>, [ <nModeAttr> ]` ) *➜* pHandle | NIL**
+opens `<cFileName>` for I/O operation(s) specified by `<nModeAttr>`.       
+on success returns a handle (pointer) to newly opened file; if file couldn't be opened `NIL` is returned.  
 
 * **hb_vfRead( `<pHandle>, @<cBuff>, [ <nToRead> ], [ <nTimeOut> ]` ) *➜* nRead**        
 
