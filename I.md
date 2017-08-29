@@ -1,5 +1,8 @@
-Back to [[Home]]    
-* **I2Bin(`<nInteger>`) → cBinaryInteger** 
+Back to [[Home]] 
+   
+* **I2Bin(`<nInteger>`) → cBinaryInteger**    
+Converts a numeric value to a 16bit binary integer. returns a two-byte character string.   
+`<nInteger>` is an integer numeric value to be converted. Note: Decimal digits are truncated.
 
 * **IIf(`<lCondition>, <expTrue>, <expFalse>`) → Value**     
 returns `<expTrue>` if `<lCondition>` is TRUE otherwise returns `<expFalse>`.        
