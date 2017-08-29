@@ -22,7 +22,8 @@ returns `nOption` selected, or `0` if `Esc` pressed, or `1` if nDelay seconds ha
 returns an array with the parameters passed to a function. `<nLevel>` lets you obtain the parameter list of the caller functions up in the call tree. *NOTE: returns current value of parameters which might have been changed by user code, so they potentially be different than original parameters passed to given function.*
 
 * **hb_argc() *➜* nArgs**     
-returns the number of command line arguments passed to the application, this also includes the internal arguments.
+returns the number of command line arguments passed to the application, including the internal arguments;   
+Note: the number returned doesn't include the hb_argv(0) (i.e. the name of executable).
 
 * **hb_argCheck(`<cArg>`) *➜* lSet**      
 Check if an **internal** switch has been set when the program started. Internal switch is a command line argument prefixed with a double slash `//`.   
@@ -45,7 +46,7 @@ returns the value assigned to `<cArg>` **internal** switch. If the `<cArg>` is n
 
 
 * **hb_argv(`[<nArg>]`) *➜* cArg**     
-returns a command line argument passed to the application. Calling it with the parameter `zero` or no parameter, it will return the name of the executable, as written in the command line.
+returns the `<nArg>`-th command line argument passed to the application. Calling it with the parameter `zero` (or no parameter at all) it will return the name of the executable, as written in the command line (including full path).   
 
 * **hb_ArrayToParams(`<aValue>`) *➜* aValue[ 1 ] [, aValue>[ N ] ]**    
 converts array into list of items which can be used as function parameters, array-values or array-indexes in the same way as `...` operator.
