@@ -18,7 +18,7 @@ returns the number of items contained in a string, array or hash.
 * **LenNum( `<nNumber>` ) → nLength**       
 returns the number of digits plus the decimal point, the decimal digits and the minus sign (if any) of a number, i.e. the number of characters needed to display/print the number.
 
-* **Log( `<nExp>` ) → nNaturalLog**       
+* **Log( `<nExp>` ) *➜* nNaturalLog**       
 returns the natural logarithm of a number.
 
 * **Lower(`<cString>`) → cLowerString**       
