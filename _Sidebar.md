@@ -25,7 +25,7 @@
 **[[HBWIN]]**   
 **[[Compress]]** *(hbmzip etc)*   
    - **`praeterea lectio...`**   
-      - **[[Learn C]]**   
+     **[[Learn C]]**   
 
 
 
