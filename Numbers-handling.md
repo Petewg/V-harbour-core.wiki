@@ -80,11 +80,6 @@ converts a numeric expression `<nNumber>` to a character string, padded with *le
 `<nLength>` is the length of the character string to return, including decimal digits, decimal point, and sign.
 `<nDecimals>` is the number of decimal places to return.
 
-* **U2Bin( `<nNumber>` ) → cBuffer**     
-returns four bytes character string that contain `32-bit` encoded unsigned long integer (least significant byte first).
-
-* **W2Bin( `<nNumber>` ) → cBuffer**      
-returns two bytes character string that contain `16-bit` encoded unsigned short integer (least significant byte first).
 
 ---
 
