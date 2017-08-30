@@ -52,7 +52,7 @@ C-source code snipets etc.
   * [reddit](https://www.reddit.com/r/C_Programming/)
 ---
 
-  **C-pointers.** The great hassle (...trying to "*ride the bicycle!*") 😈  
+  **C-pointers.** The great hassle (...while trying to ["*ride the bicycle!*"](http://publications.gbdirect.co.uk/c_book/chapter5/pointers.html)) 😈  
   * [C Pointers Fundamentals](http://www.thegeekstuff.com/2011/12/c-pointers-fundamentals/)
   * [The C book (chap: Pointers)](http://publications.gbdirect.co.uk/c_book/chapter5/pointers.html)
   * [A Tutorial on Pointers and Arrays in C](http://pweb.netcom.com/~tjensen/ptr/pointers.htm)
