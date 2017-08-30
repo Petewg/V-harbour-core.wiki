@@ -18,12 +18,13 @@ returns the first token found in a string. First, it will search for a token sep
 * **<a name="translate"></a>hb_Translate( `<cString>, <FromCodePageID>, <ToCodePageID>` ) *➜* cConvertedString**        
 changes character encoding of given string from one code-page to the other.   
 Important note: Before invoking the function, you must have REQUESTed both code page modules needed for conversion.   
-For a complete list of code-pages supported by Harbour see [hb_cdpList() function](https://github.com/Petewg/V-harbour-core/wiki/hb_C#hb_cdpList)   
-    - example:   
+For a complete list of code-pages supported by Harbour see [hb_cdpList()](https://github.com/Petewg/V-harbour-core/wiki/hb_C#hb_cdpList) function.   
+     
+    hb_Translate() example usage:
 ```Harbour   
       REQUEST hb_codepage_elwin, hb_codepage_utf8ex  
-      hb_Translate( "τα πάντα ρεί", "ELWIN", "UTF8" ) 
-     // converts from codepage `WIN-1253` to `UTF-8`
+      cUTF8String := hb_Translate( "τα πάντα ρεί", "ELWIN", "UTF8" ) 
+     // converts given string from codepage `WIN-1253` to `UTF-8`
 ```
 
 * **hb_TSToStr( `<tTimeStamp> [, <lPacked>]` ) *➜* cTimeStamp**          
@@ -50,11 +51,10 @@ converts a date or timestamp value to string formated as `YYYYMMDDHHMMSSFFF`.
 * **hb_TToMin ( `<tTimeStamp>` ) *➜* nMinutes**   
 * **hb_TToSec ( `<tTimeStamp>` ) *➜* nSeconds**   
 * **hb_TToMSec( `<tTimeStamp>` ) *➜* nMilliseconds**   
-The above four functions calculate/convert the `<tTimeStamp>` timestamp value to *hours,
+The above four functions calculate/convert the `<tTimeStamp>` **timestamp value** to *hours,
 minutes, seconds* and *milliseconds* respectively.   
 All but *hb_TToMSec()* functions return a **floating** point number, where the fractional part represents the
-rest (decimal remainder) of the conversion. The `hb_TToMSec()` function returns milliseconds as an **integer** value.   
-
-*NOTE:* **new functions,** available after [2016-12-15 12:51 UTC+0100 commit](https://github.com/harbour/core/commit/a52a2e57a46325c3eddec0dc3e83f6262e89ba66) (they are not available in earlier versions).   
+rest (decimal remainder) of the conversion. The `hb_TToMSec()` function returns *milliseconds* as an **integer** value.   
+   *NOTE:* they are **new functions,** available for use after [2016-12-15 12:51 UTC+0100 commit](https://github.com/harbour/core/commit/a52a2e57a46325c3eddec0dc3e83f6262e89ba66) (they are not available in earlier Harbour versions).   
 
 [**:back:  Home**](./Home)   
