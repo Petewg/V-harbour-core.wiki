@@ -10,7 +10,7 @@
   * [C Programming Reference Guide](http://os.camden.rutgers.edu/c_resources/c_manual/C/)
   * [*The Ten Commandments for C Programmers*](https://web.cs.dal.ca/~jamie/UWO/C/the10fromHenryS.html) (old and <s>perhaps</s> "rusty", like all "Commandments", still useful though.)
   * [Notes on Programming in C](http://www.lysator.liu.se/c/pikestyle.html)
-  * [Modern C (pdf)](http://icube-icps.unistra.fr/img_auth.php/d/db/ModernC.pdf) (recommended, particularly for local off-line use)
+  * [Modern C (pdf)](http://icube-icps.unistra.fr/img_auth.php/d/db/ModernC.pdf) (*recommended*, <small>particularly for local off-line use</small>)
   * [C libraries indexed](http://www.codecogs.com/library/computing/c/index.php)
   * [C Programming tutorial](http://gd.tuwien.ac.at/languages/c/programming-bbrown/cstart.htm)   
     
@@ -40,7 +40,7 @@ C-source code snipets etc.
   * [C Programming Examples](https://www.programiz.com/c-programming/examples)
 ---
   * [Format-string spefifiers (*printf()* etc.)](https://wpollock.com/CPlus/PrintfRef.htm#printfConv)
-    * Remark: Under `MinGW gcc`, in order to utilize new C99 *length modifiers* like f.e. `hh` `ll` `z`, must the macro `_ISOC99_SOURCE` been defined, since it's **not** defined by default; this can be done either by adding a line `#define _ISOC99_SOURCE` on top of source code (preferably before any #include \<headerfile\>) or by using `-D_ISOC99_SOURCE` command line switch. e.g.: *gcc src.c [-options...] -D_ISOC99_SOURCE*   
+    * Remark: Under `MinGW gcc`, in order to enable/utilize "new" C99 *length modifiers* like f.e. `hh` `ll` `z`, must the `_ISOC99_SOURCE` [feature test macro](http://www.gnu.org/software/libc/manual/html_node/Feature-Test-Macros.html) been defined, since it's **not** defined by default; this can be done either by adding a line `#define _ISOC99_SOURCE` on top of source code (preferably before any #include \<headerfile\>) or by using `-D_ISOC99_SOURCE` command line switch. e.g.: *gcc src.c [-options...] -D_ISOC99_SOURCE*   
   * [C Operator Precedence and Associativity Chart](https://wpollock.com/CPlus/C-Op-Chart.htm)
 
   * [ASCII control codes](https://en.wikipedia.org/wiki/C0_and_C1_control_codes#C0_.28ASCII_and_derivatives.29)
