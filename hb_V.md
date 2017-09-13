@@ -49,6 +49,7 @@ checks if a directory specified by `<cDirName>` exists.
 * **hb_vfDirMake( `<cDirName>` ) *➜* nSuccess**     
 attempts to create a directory with name `<cDirName>`.   
 returns `0` on success, `-1` on failure; invoke FError() to determine exact reason of failure.     
+See also: [hb_DirCreate()](./hb_D/#dircreate)   
 
 * **hb_vfDirRemove( `<cDirName>` ) *➜* nSuccess**        
 attempts to remove `<cDirName>`. It returns `0` on success otherwise `-1` value is returned and FError() will return exact OS error code. (e.g. If `<cDirName>` is not empty hb_vfDirRemove() will fail with `-1` and FError() shall  return `145`.)
@@ -59,11 +60,14 @@ attempts to remove `<cDirName>`. It returns `0` on success otherwise `-1` value 
 returns `.T.` if the seeking pointer has reached the end of file (`EOF`), otherwise `.F.`   
 `<pHandle>` (required argument) is the handle of an opened file and if is missing (i.e. not passed) or is not numeric, then (*unlike hb_FEof()*) an `RTE` occurs.
 
-* **hb_vfErase( `<cFileName>` ) *➜* nResult**      
-returns 0 (zero) on success, -1 on failure.
+* <a name="vfErase"></a>**hb_vfErase( `<cFileName>` ) *➜* nResult**      
+attempts to remove (delete) file `<cFileName>` from disk.   
+returns zero `0` on success, `-1` on failure. See also: [hb_FileDelete()](./hb_F/#filedelete)
 
-* **hb_vfExists( `<cFileName> [, @<cDestFileName>]` ) *➜* lExists**       
-checks if `<cFileName>` exists. Wildcards are NOT supported, recognizes hidden and/or system files. If `<cFileName>` does not include a path, then it searches (with this order): the current directory, the directory set by SET DEFAULT, the directories listed in the SET PATH setting.
+* <a name="vfExist"></a>**hb_vfExists( `<cFileName> [, @<cDestFileName>]` ) *➜* lExists**       
+checks if `<cFileName>` exists. Wildcards are NOT supported, recognizes hidden and/or system files. If `<cFileName>` does not include a path, then it searches (with this order):    
+**1st)** into current directory, **2nd)** into directory set by `SET DEFAULT` setting, **3rd)** into directories listed in the `SET PATH` *Harbour* setting (not to be confused with `PATH` envar).   
+See also: [hb_FileExists()](./hb_F/#fileexist)
 
 * **hb_vfFlush( `<pHandle>, [<lDirtyOnly>]` ) *➜* NIL**       
 

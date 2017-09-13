@@ -1,5 +1,5 @@
 Back to [[Home]]    
-* **L2Bin(`<nExp>` ) → cBinaryInteger**     
+* **L2Bin(`<nExp>` ) *➜* cBinaryInteger**     
 returns a four-byte character string formatted as a 32-bit binary integer.
 
 * **LastKey(`[<nInputMask>]`) → nInkeyCode**          

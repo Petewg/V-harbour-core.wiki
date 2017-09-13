@@ -34,11 +34,13 @@ returns the length of `<cFieldName>` or 0 for non-existent/empty `<cFieldName>`.
 * **hb_FieldType(`<cFieldName>|<nFieldPos>`) *➜* cType**       
 returns a single character indicating the data type of the specified field, or a null string `""` for non-existent/empty `<cFieldName>`.
 
-* **hb_FileDelete(`<cFileMask> [,<cAttr>]`) *➜* lResult**        
+* **<a name="filedelete"></a>hb_FileDelete(`<cFileMask> [,<cAttr>]`) *➜* lResult**        
 removes files which match given `<cFileMask>` (it may contain path) and returns `.T.` if at least one file was deleted. Optional `<cAttr>` parameter can be used to include system `"S"` and hidden `"H"` files. If `<cAttr>` contains `"R"` letter then before deleting READONLY attribute is removed.
+See also: [hb_vfErase()](./hb_V/#vfErase)
 
-* **hb_FileExists(`<cFileName>`) *➜* lExists**        
-Checks if `cFileName` exists. Wild-cards NOT supported. DOES recognize hidden and/or system files. If `<cFileName>` does not include a path, then it searches ONLY into current working directory (i.e. ignores any `SET DEFAULT` and `SET PATH` setting).
+* <a name="fileexist"></a>**hb_FileExists(`<cFileName>`) *➜* lExists**        
+Checks if `cFileName` exists. Wildcards NOT supported. It does recognize (i.e.: finds) hidden and/or system files. If `<cFileName>` does not include a path, then it searches ONLY into current working directory (i.e.: ignores any `SET DEFAULT` and `SET PATH` setting).   
+See also: [hb_vfExists()](./hb_V/#vfExist)
 
 * **hb_FileMatch(`<cFileName>, <cPattern>`) *➜* lMatch**    
 returns `.T.` if `<cPattern>` matches to `<cFileName>`, otherwise returns `.F.`     
@@ -90,15 +92,22 @@ After execution and provided that relevant parameters have been passed by refere
    NOTE: The validity of `<cFileName>` is not checked, which means incorrectly formed or invalid filenames will give   invalid results (effect mainly seen in cFullPathWithDrive content).
 
 * **hb_ForNext(`[<nStart>], <nEnd>|<bEnd>, <bCode> [, nStep ]`) *➜* NIL|nEnd**        
-It's similar to `for(init; condition; increment)` loop statement of `C language`. Executes (evaluates) iteratively `<bCode>` code-block until iteration counter reach `<nEnd>`, starting from `<nStart>`. `<bCode>` receives the `nCounter` of the For...Next loop as a parameter. If, instead of `nEnd`, `bEnd` code-block passed as 2nd parameter, it is evaluated first and the value returned by evaluation is used as `<nEnd>`. This means that `bEnd` should return numeric value, otherwise the function will exit immediately, without neither warning or error. When needed, the value returned by hb_ForNext() can be examined to identify the result of `bEnd`.             
+This function is similar to `for(initStatement; testExpression; updateStatement)` loop in **C-language**.    
+Executes (evaluates) iteratively the `<bCode>` code-block until the iteration counter reaches the `<nEnd>` value, starting from `<nStart>`. The `<bCode>` code-block receives iteratively the successive value of the internal iteration counter as a parameter. If a `bEnd` code-block (instead of `nEnd`) is passed as 2nd parameter, it is evaluated first and the value returned by evaluation is used as `<nEnd>`. This means that `<bEnd>` should return numeric value, otherwise the function will break-exit immediately, without neither warning or error. When needed, the value returned by `hb_ForNext()` can be examined to identify the result of `<bEnd>`.   
 NOTES:        
-(1) when 2nd parameter is not code-block hb_ForNext() returns NIL.       
-(2) If `<nStart>` is NIL or non-numeric, defaults to 0 (zero).         
-Example usage:        
-```Harbour 
-      ? hb_ForNext( 1, 10, { | i | Qout( Sqrt( i ) ) }, 1 )
-      ? hb_ForNext( 1, { || Iif( .T., 15, 0 ) }, { | i | Qout( i^i ) }, 2 )       
-```
+    1. when the 2nd parameter is numeric (and not a code-block) the hb_ForNext() returns NIL.       
+    2. If `<nStart>` is NIL or non-numeric, defaults to 0 (zero).
+   
+   Example usage: 
+````Harbour 
+// print the squares of numbers 1...10 , using the value returned 
+// by <bEnd> code-block as ending value.
+? hb_ForNext( 1, { || Iif( .T., 10, 0 ) }, { | i | Qout( i^2 ) }, 1 ) 
+// print all extended ASCII characters (codes 0...255)
+// note the absence of the <nStart> -- it becomes zero by default
+? hb_ForNext( , 255, { | i | QQout( Chr( i ) ) } ) 
+````
+
 * **hb_FReadLen(`<nFHandle>, <nBytesToRead>`) *➜* cBytesRead**          
 returns a string with length equal or less than `<nBytesToRead>` or null string if invalid parameters have been passed.
 
@@ -116,7 +125,10 @@ If optional `<lUseDirEntry>` parameter is `.F.`, then the file size is determine
 Creates and opens a temporary file. The file name of the newly created file is unique with a default `.tmp` extension. To obtain the file name of the temporary file, parameter `<cFileName>` must be passed by reference and it can be used to remove the temporary file from disk when it is no longer needed.
 
 * **hb_FTempCreateEx(`[@<cFileName>], [<cTempDir>], [<cPrefix>], [<cExtension>], [<nFileAttr>]`) *➜* nFileHandle**    
-similar to 'hb_FTempCreate()'. Main differences are: added the `<cExtension>` parameter, so no default `.tmp` extension, and convenient alteration of position of arguments. NOTE: extension separator (i.e.: `.` (dot)) is not added by default, so it must be included in the beginning of `<cExtension>` when passed, e.g.: `".temp"`, otherwise it will be concatenated with filename.
+similar to 'hb_FTempCreate()'. Main differences are:    
+   - convenient recomposition of arguments.   
+   - added the `<cExtension>` parameter, so no default `.tmp` extension  
+     - NOTE: when `<cExtension>` it's passed, in order to make sense, it must include a leading extension separator (f.e.: a dot character `.`)  otherwise `<cExtension>` will be shown concatenated with filename. (a meaningful extension could be: `".temp"` while a 'fuzzy' one just "temp")
 
 * **hb_FUnlock(`<nHandle>, <nOffset>, <nBytes>`) *➜* lSuccess**     
 Unlocks part or all of a file with `<nHandle>` handler.   
