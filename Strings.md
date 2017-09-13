@@ -223,7 +223,7 @@ it performs "translation" from UTF-8 to `<cCPID>` Harbour codepage id, f.e.: "EN
 `<cUTF8Str>` supposed to be a UTF-8 encoded string.   
 When `<cCPID>` is not given then the default HVM codepage (i.e. that set by hb_cdpSelect()) is used.
 
-* **hb_WildMatch( `<cPattern>, <cValue> [, <lExact>]` ) → lMatch**     
+* **hb_WildMatch( `<cPattern>, <cValue> [, <lExact>]` ) *➜* lMatch**     
 compares `<cValue>` with `<cPattern>` which may contain wildcard characters (`?*`).    
 When optional parameter `<lExact>` is TRUE, then it will check if whole `<cValue>` is covered by `<cPattern>` else it will check if `<cPattern>` is a prefix of `<cValue>`. If the `cPattern` is an empty string, function returns `.T.`
 
@@ -242,7 +242,7 @@ returns a replica of <cString> but with all alphabetic characters converted to l
 * **LTrim(`<cString>`) *➜* cTrimString**       
 removes all leading spaces of `<cString>`. If the string contains spaces only, a null string (`""`) is returned.
 
-* **MemoEdit(`<cString>, [<nTop>], [<nLeft>], [<nBottom>], [<nRight>], [<lEditMode>], [<cUserFunction>], [<nLineLength>], [<nTabSize>], [<TextBufferRow>], [<nTextBufferColumn>], [<nWindowRow>], [<nWindowColumn>]`) → cTextBuffer**        
+* **MemoEdit(`<cString>, [<nTop>], [<nLeft>], [<nBottom>], [<nRight>], [<lEditMode>], [<cUserFunction>], [<nLineLength>], [<nTabSize>], [<TextBufferRow>], [<nTextBufferColumn>], [<nWindowRow>], [<nWindowColumn>]`) *➜* cTextBuffer**        
 
 * **MemoLine(`<cString>, [<nLineLength>], [<nLineNumber>], [<nTabSize>], [<lWrap>]`) *➜* cLine**      
 
@@ -257,7 +257,7 @@ writes (or save) a memo field or character string to a text file on disk. If not
 
 * **MLCount(`<cString>, [<nLineLength>], [<nTabSize>], [<lWrap>]`) *➜* nLines**    
 
-* **MLCToPos(`<cText>, <nWidth>, <nLine>, <nCol>, [<nTabSize>], [<lWrap>]`) → nPosition**      
+* **MLCToPos(`<cText>, <nWidth>, <nLine>, <nCol>, [<nTabSize>], [<lWrap>]`) *➜* nPosition**      
 
 * **MLPos(`<cString>, <nLineLenght>, <nLine>, [<nTabSize>], [<lWrap>]`) *➜* nPosition**        
 

@@ -66,15 +66,15 @@ returns the natural logarithm of a number.
 * **Max(`<xExp1>, <xExp2>`) *➜* xLarger**      
 returns the larger **numeric**, date, datetime or logic value. On logic value larger is .T.
 
-* **Sqrt( `<nNumber>` ) → nSquareRoot**      
+* **Sqrt( `<nNumber>` ) *➜* nSquareRoot**      
 returns the square root of `<nNumber>`. The precision of this evaluation is based solely on the settings of the SET DECIMAL TO command. Any negative number passed as `<nNumber>` will always return a `0`.
 
-* **Str(`<nNumber>, [<nLength>], [<nDecimals>]`) → cNumber**        
+* **Str(`<nNumber>, [<nLength>], [<nDecimals>]`) *➜* cNumber**        
 converts a numeric expression `<nNumber>` to a character string.    
 `<nLength>` is the length of the character string to return, including decimal digits, decimal point, and sign.
 `<nDecimals>` is the number of decimal places to return.
 
-* **StrZero( `<nNumber>, [<nLength>], [<nDecimals>]` ) → cNumber**    
+* **StrZero( `<nNumber>, [<nLength>], [<nDecimals>]` ) *➜* cNumber**    
 converts a numeric expression `<nNumber>` to a character string, padded with *leading* zero(s).    
 `<nNumber>` is the numeric expression to be converted to a character string.
 `<nLength>` is the length of the character string to return, including decimal digits, decimal point, and sign.
