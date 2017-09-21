@@ -38,7 +38,8 @@ C-source code snipets etc.
   * [C Programming Examples and Tutorials](http://www.dailyfreecode.com/Tutorial/Easy-C_Programming-15.aspx)
 
   * [C Programming Examples](https://www.programiz.com/c-programming/examples)
-  * [lemoda.net](https://www.lemoda.net/c/index.html)(a lot of samples and other C-stuff)
+---
+  * [**lemoda.net**](https://www.lemoda.net/c/index.html) (a lot of samples and other *worth-to-read* **C** stuff.)
 ---
   * [Format-string spefifiers (*printf()* etc.)](https://wpollock.com/CPlus/PrintfRef.htm#printfConv)
     * Remark: Under `MinGW gcc`, in order to enable/utilize "new" C99 *length modifiers* like f.e. `hh` `ll` `z`, must the `_ISOC99_SOURCE` [feature test macro](http://www.gnu.org/software/libc/manual/html_node/Feature-Test-Macros.html) been defined, since it's **not** defined by default; this can be done either by adding a line `#define _ISOC99_SOURCE` on top of source code (preferably before any #include \<headerfile\>) or by using `-D_ISOC99_SOURCE` command line switch. e.g.: *gcc src.c [-options...] -D_ISOC99_SOURCE*   
