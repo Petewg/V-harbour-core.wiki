@@ -1,6 +1,6 @@
- A draft page, with **links** of «worth to read» articles/forum-messages/blog-posts/documentation-excerpts etc.   They're mostly **C-oriented**, and are cited here with no particular order.   
+ A draft page, with **links** to articles/forum-messages/blog-posts/documentation-excerpts etc.   They're mostly **C-oriented**, and are cited here with no particular order.   
 
-<sub>*[being a Harbour programmer, the next stop and a great favour you'd might want do to yourself is to learn **C language** (if not already have done that). In fact, there are good reasons <u>[why](https://en.wikibooks.org/wiki/C_Programming/Why_learn_C%3F)</u> you have to do it.]* [\[*\]][id1]</sub>
+<sub>*[being a Harbour programmer, the next stop (and a great favour you might want do to yourself) is to learn **C language**, if not already have done that. In fact, there are good reasons <u>[why](https://en.wikibooks.org/wiki/C_Programming/Why_learn_C%3F)</u> you have to do it.]* [\[*\]][id1]</sub>
 
  
 
@@ -38,14 +38,8 @@ C-source code snipets etc.
   * [C Programming Examples and Tutorials](http://www.dailyfreecode.com/Tutorial/Easy-C_Programming-15.aspx)
 
   * [C Programming Examples](https://www.programiz.com/c-programming/examples)
----
-  * [**lemoda.net**](https://www.lemoda.net/c/index.html) (a lot of samples and other *worth-to-read* **C** stuff.)
----
-  * [Format-string spefifiers (*printf()* etc.)](https://wpollock.com/CPlus/PrintfRef.htm#printfConv)
-    * Remark: Under `MinGW gcc`, in order to enable/utilize "new" C99 *length modifiers* like f.e. `hh` `ll` `z`, must the `_ISOC99_SOURCE` [feature test macro](http://www.gnu.org/software/libc/manual/html_node/Feature-Test-Macros.html) been defined, since it's **not** defined by default; this can be done either by adding a line `#define _ISOC99_SOURCE` on top of source code (preferably before any #include \<headerfile\>) or by using `-D_ISOC99_SOURCE` command line switch. e.g.: *gcc src.c [-options...] -D_ISOC99_SOURCE*   
-  * [C Operator Precedence and Associativity Chart](https://wpollock.com/CPlus/C-Op-Chart.htm)
 
-  * [ASCII control codes](https://en.wikipedia.org/wiki/C0_and_C1_control_codes#C0_.28ASCII_and_derivatives.29)
+  * [**lemoda.net**](https://www.lemoda.net/c/index.html) (a lot of samples and other *«worth-to-read»* **C-stuff**.)
 ---
   C Q&A
   * [Frequently Asked Questions (comp.lang.c)](http://c-faq.com/)
@@ -65,6 +59,11 @@ C-source code snipets etc.
 ---
   * [Improving and Fixing C Code](https://web.cs.dal.ca/~jamie/UWO/C/improvecode.html)
 ---
+  * [Format-string spefifiers (*printf()* etc.)](https://wpollock.com/CPlus/PrintfRef.htm#printfConv)
+    * Remark: Under `MinGW gcc`, in order to enable/utilize "new" C99 *length modifiers* like f.e. `hh` `ll` `z`, must the `_ISOC99_SOURCE` [feature test macro](http://www.gnu.org/software/libc/manual/html_node/Feature-Test-Macros.html) been defined, since it's **not** defined by default; this can be done either by adding a line `#define _ISOC99_SOURCE` on top of source code (preferably before any #include \<headerfile\>) or by using `-D_ISOC99_SOURCE` command line switch. e.g.: *gcc src.c [-options...] -D_ISOC99_SOURCE*   
+  * [C Operator Precedence and Associativity Chart](https://wpollock.com/CPlus/C-Op-Chart.htm)
+
+  * [ASCII control codes](https://en.wikipedia.org/wiki/C0_and_C1_control_codes#C0_.28ASCII_and_derivatives.29)
   * [What is the difference between a definition and a declaration?](https://stackoverflow.com/questions/1410563/what-is-the-difference-between-a-definition-and-a-declaration)
   * [Printing all environment variables in C / C++](https://stackoverflow.com/questions/2085302/printing-all-environment-variables-in-c-c)
   * [What is the difference between #include \<filename\> and #include “filename”?](https://stackoverflow.com/questions/21593/what-is-the-difference-between-include-filename-and-include-filename)
