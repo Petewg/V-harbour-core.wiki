@@ -3,6 +3,12 @@
 * **hb_Rand32() *➜* nRandomInt**      
 returns a randomly grabbed integer between `0` and `0xFFFFFFFF` inclusive. - (0xFFFFFFFF = 4.294.967.295)
 
+* **hb_randInt() *➜* nRandomInt**     
+
+* **hb_randNum(`[<x> [, <y>]]`) *➜* nRandom**     
+returns a random number (double) which, if no param passed, is between `0` and `1`, 
+or between `0` and `<x>` or betrween `<x>` and `<y>`.
+
 * **hb_Random( `[<x> [, <y>]]` ) *➜* nRandomReal**      
 returns a real number `<n>` so that: `0 <= n < 1` (if no params passed), or `0 <= n < x` (if only `<x>` passed), or `x <= n < y` (if `<x>, <y>` passed). **Note:** value of `<y>` (if any), is **NOT** included in values returned.
 
