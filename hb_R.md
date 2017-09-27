@@ -3,16 +3,21 @@
 * **hb_Rand32() *➜* nRandomInt**      
 returns a randomly grabbed integer between `0` and `0xFFFFFFFF` inclusive. - (0xFFFFFFFF = 4.294.967.295)
 
-* **hb_randInt() *➜* nRandomInt**     
+* **hb_randInt(`[<x> [, <y>]]`) *➜* nRandomInt**     
+returns a random number (integer) which, if no param passed, is `0` or `1`, 
+or between `0` and `<x>` or betrween `<x>` and `<y>`, if relevant params passed.   
 
 * **hb_randNum(`[<x> [, <y>]]`) *➜* nRandom**     
-returns a random number (double) which, if no param passed, is between `0` and `1`, 
-or between `0` and `<x>` or betrween `<x>` and `<y>`.
+returns a random number (not integer) which, if no param passed, is between `0` and `1`, 
+or between `0` and `<x>` or betrween `<x>` and `<y>`.   
 
-* **hb_Random( `[<x> [, <y>]]` ) *➜* nRandomReal**      
+   <u>**NOTE:**
+   *After a quick look at sources, (and as far as I understood it), the above two functions use [ARC4 based PRNG](https://github.com/harbour/core/blob/master/src/rtl/arc4.c) (Pseudo Random Number Generator) to produce randomness, while the two below use a Harbour own algorithm (time & stack based).*</u>   
+
+* **hb_Random(`[<x> [, <y>]]`) *➜* nRandomReal**      
 returns a real number `<n>` so that: `0 <= n < 1` (if no params passed), or `0 <= n < x` (if only `<x>` passed), or `x <= n < y` (if `<x>, <y>` passed). **Note:** value of `<y>` (if any), is **NOT** included in values returned.
 
-* **hb_RandomInt( `[<x> [, <y>]]` ) *➜* nRandomInt**      
+* **hb_RandomInt(`[<x> [, <y>]]`) *➜* nRandomInt**      
 returns an integer number `<n>` so that: `1 <= n <= x` (when only `x` passed), or `x <= n <= y` (when `x` and `y` passed), or `0s` and `1s` almost evenly distributed (when no params passed). Note: values of `x,y` (if any), are INCLUDED in values returned.
 
 * **hb_RandomIntMax() *➜* 2147483645** 
