@@ -28,6 +28,8 @@ seeds (i.e. initializes) the random number generator used by `hb_Rand*` family f
 * **hb_RandStr( `<nChars>` ) *➜* cRandChars**     
 returns a string of `<nChars>` random characters.
 
+---
+
 * **hb_RAScan( `<aArray>, <uValue> [, <nStart>, <nCount>, <lExact>]` ) *➜* nPosition**     
 scans (right to left) for `<uValue>` into `<aArray>` and returns `<nPosition>` of found or `<zero>` if nothing found.
 
