@@ -40,6 +40,8 @@ C-source code snipets etc.
   * [C Programming Examples](https://www.programiz.com/c-programming/examples)
 
   * [**lemoda.net**](https://www.lemoda.net/c/index.html) (a lot of samples and other *«worth-to-read»* **C-stuff**.)
+
+  * [Pastebin.com](https://pastebin.com/archive/c)
 ---
   C Q&A
   * [Frequently Asked Questions (comp.lang.c)](http://c-faq.com/)
