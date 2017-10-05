@@ -41,7 +41,7 @@ C-source code snipets etc.
 
   * [**lemoda.net**](https://www.lemoda.net/c/index.html) (a lot of samples and other *«worth-to-read»* **C-stuff**.)
 
-  * [Pastebin.com](https://pastebin.com/archive/c)
+  * [Pastebin.com](https://pastebin.com/archive/c) (see and [this](https://pastebin.com/search?q=C))
 ---
   C Q&A
   * [Frequently Asked Questions (comp.lang.c)](http://c-faq.com/)
