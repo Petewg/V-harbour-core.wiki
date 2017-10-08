@@ -3,6 +3,7 @@
 <a name="Top"></a>
 * [Extended Literals](#literals)
 * [Predefined Macros](#dynamic_constants)
+* [Embed C-code into .prg file](#c_code) 
 * [Harbour compiler options (switches)](#Switches)
 * [System Error Codes](#DosCodes) (win)
 
@@ -88,6 +89,59 @@ whereas for `harbour 3.4` (Viktor's fork) it will be: `197632` or `0x030400` in 
 
 [Back to Top](#Top)   
 
+----
+### Embed C-code into .prg file<a name="c_code"></a>
+As Przemek wrote in [this](https://groups.google.com/d/msg/harbour-users/dGJ4YuG2EZc/7Dw6CsmEUOcJ) post:   
+> We strongly suggest to not mix PRG and C code and put C code in
+> separate .c files. Harbour has similar to Clipper public C API which
+> is quite easy to use so you can port your code quite fast.   
+> Anyhow from early Harbour days we have **two methods** of inserting C code
+> in PRG files though not officially supported.       
+
+
+   - **Method 1.**   
+```Harbour
+   #pragma begindump
+   /* #include ...
+    * static vars,
+    * etc...
+    */
+
+   /* C code here for _MYEXEC( cSql )  */
+   HB_FUNC( _MYEXEC )
+   {
+      const char * cmd = hb_parc( 1 );
+
+      #ifdef _WRITESQL_
+         prsql(cmd);
+      #endif
+
+      ResetMysqlError( &MyConnection );
+      mysql_query( &MyConnection, cmd );
+      if( verify( &MyConnection ) )
+      {
+         sprintf( errors, "Error executing : User %s executed : %s",
+                  getenv( "USER" ), cmd );
+         prerror( errors );
+      }
+      else
+         hb_retni( mysql_affected_rows( &MyConnection ) );
+
+      /* frees the memory asociated with result */
+      mysql_free_result( MyRecordSet );
+      MyRecordSet = NULL;
+   }
+   #pragma enddump
+```
+   - **Method 2.**   
+      *HB_INLINE( [<params,...>] ) { C code like above }*   
+      
+```Harbour
+      LOCAL nVal
+      nVal := HB_INLINE( 1, 5 ) { hb_retni( hb_parni( 1 ) <<
+                                            hb_parni( 2 ) ); }
+      ? nVal 
+```
 ----             
 ### Harbour compiler options (switches)<a name="Switches"></a>
 
