@@ -38,15 +38,15 @@ Harbour supports extended strings with C-like escaped values as `e"..."`
    
    3. **TIMESTAMP** constant in the form **t"YYYY-MM-DD HH:MM:SS.fff"**   
       The exact accepted timestamp pattern is:   
-       ➡️  YYYY-MM-DD [H[H][:M[M][:S[S][.f[f[f[f]]]]]]] [PM|AM]    
-      where an empty space is used to separate *date* and *time*, as well as the *`PM|AM`* suffix.
+        `YYYY-MM-DD` `[H[H][:M[M][:S[S][.f[f[f]]]]]]` `[PM|AM]`    
+      where an empty space is used to separate *date* and *time*, as well as the *pm|am* suffix.
 
       > example:   
       >  tValue := t"2009-03-21 5:31:45.437 PM"
 
    4. **TIMESTAMP** constant in the form **t"YYYY-MM-DDTHH:MM:SS.fff"**   
       The exact accepted timestamp pattern is:   
-      ➡️  YYYY-MM-DD**T**[H[H][:M[M][:S[S][.f[f[f[f]]]]]]] [PM|AM]    
+      `YYYY-MM-DDT[H[H][:M[M][:S[S][.f[f[f]]]]]]` `[PM|AM]`    
       where the uppercase **`T`** is used as separator of date and time parts (*XML compliant timestamp format*).
 
       > example:   
@@ -145,26 +145,7 @@ As Przemek wrote in [this](https://groups.google.com/d/msg/harbour-users/dGJ4YuG
 ```
 
 ---
-
-### About -gc3 harbour compiler switch<a name="gc3"></a>
-
-> Harbour can generate machine code instead of PCODE with -gc3
-> switch.    
-> It's **~10%-20%** faster but only if no other slow functions
-> are executed. Just pure PRG code only. The size of final binaries
-> are about 4-5 times bigger.   
-> BTW PCODE is not interpreted. PCODE is evaluated and the difference
-> is fundamental for the speed. Unlike many people think and said on
-> public forums Clipper and Harbour are compilers. Even hbrun
-> executing PRG code is compiler. Interpreter is completely different
-> animal. Early versions of Ron's xBase Script were interpreters.
-> Current ones are mix of compiler and interpreter.   
-
-(above comment by Przemek in [this](https://groups.google.com/d/msg/harbour-users/3GB1670Ywng/dZDssC9V_Z8J) post) 
-
-   - see also [this post](https://groups.google.com/d/msg/harbour-users/vGpvwYW3jlo/Efoek1TjmOEJ)
-
-----             
+   
 ### Harbour compiler options (switches)<a name="Switches"></a>
 
 Notes:   
@@ -266,6 +247,25 @@ Options:
    
    @<file>          compile list of modules in <file>
 ```
+
+### About -gc3 harbour compiler switch<a name="gc3"></a>
+
+> Harbour can generate machine code instead of PCODE with -gc3
+> switch.    
+> It's **~10%-20%** faster but only if no other slow functions
+> are executed. Just pure PRG code only. The size of final binaries
+> are about 4-5 times bigger.   
+> BTW PCODE is not interpreted. PCODE is evaluated and the difference
+> is fundamental for the speed. Unlike many people think and said on
+> public forums Clipper and Harbour are compilers. Even hbrun
+> executing PRG code is compiler. Interpreter is completely different
+> animal. Early versions of Ron's xBase Script were interpreters.
+> Current ones are mix of compiler and interpreter.   
+
+(above comment by Przemek in [this](https://groups.google.com/d/msg/harbour-users/3GB1670Ywng/dZDssC9V_Z8J) post) 
+
+   - see also [this post](https://groups.google.com/d/msg/harbour-users/vGpvwYW3jlo/Efoek1TjmOEJ)
+
 
 [Back to Top](#Top)
 
