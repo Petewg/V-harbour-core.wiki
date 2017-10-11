@@ -264,7 +264,7 @@ Options:
 
 (above comment by Przemek in [this](https://groups.google.com/d/msg/harbour-users/3GB1670Ywng/dZDssC9V_Z8J) post) 
 
-   - see also [this post](https://groups.google.com/d/msg/harbour-users/vGpvwYW3jlo/Efoek1TjmOEJ)
+   - see also [this post.](https://groups.google.com/d/msg/harbour-users/vGpvwYW3jlo/Efoek1TjmOEJ) (it's a bit long message, scroll down to last paragraph).
 
 
 [Back to Top](#Top)
