@@ -266,12 +266,13 @@ Options:
 
 Also, below is an excerpt from [this relevant post.](https://groups.google.com/d/msg/harbour-users/vGpvwYW3jlo/Efoek1TjmOEJ) 
 (it's a bit long message, scroll down to last paragraph).
-> BTW Harbour compiler internally generates from .prg code .c files.
+> BTW Harbour compiler internally generates from .prg code .c files.   
 > In -gc[0-2] modes (-gc[0-3] is Harbour compiler switch) it generates
 > PCODE for whole functions encapsulated in very small C preamble and
-> postamble. In -gc3 mode it generates real C code which calls HVM
-> functions directly. The last version is a little bit faster (~10
-> to ~25 %) but needs much more memory for code. In practice only
+> postamble.    
+> In **-gc3 mode it generates real C code** which calls HVM
+> functions directly. **The last version is a little bit faster (~10
+> to ~25 %) but needs much more memory for code.** In practice only
 > the code generated for -gc3 can be optimized by C compiler and
 > linker with LT-IPO. For -gc[0-2] there is no place for some advances
 > optimizations (for -gc0, -gc1 and -gc2 exactly the same code is generated
@@ -285,9 +286,9 @@ Also, below is an excerpt from [this relevant post.](https://groups.google.com/d
 
 > ps. In tests/speedtst.prg you will find simply speed test code which
 > you can use to compare speed differences in cases (also with other xbase
-> compatible compilers).
-> For Harbour if you want to reach optimal results use:
->    hbmk2 -w -kmo -l -gc2 -static -st speedtst
+> compatible compilers).   
+> **For Harbour if you want to reach optimal results use:**   
+>    _**hbmk2 -w -kmo -l -gc2 -static -st speedtst**_
 
 
 [Back to Top](#Top)
