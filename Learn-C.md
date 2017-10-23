@@ -79,7 +79,11 @@ C-source code snipets etc.
 
 ---
 ## No C-related topics 
-### (do you ever wondered...)   
+
+####  [📚 Freely available programming books](https://github.com/EbookFoundation/free-programming-books)
+
+---
+#### Do you ever wondered...  
   * [what's the difference between <u>**.cmd** & **.bat**</u> files?](https://stackoverflow.com/questions/148968/windows-batch-files-bat-vs-cmd)   
    <sup>(sort answers below:)</sup>   
      - Under some circumstances, they're handling **ERRORLEVEL** in a **different** way.
@@ -87,16 +91,12 @@ C-source code snipets etc.
 
 * [How to run a program without an operating system?](https://stackoverflow.com/questions/22054578/how-to-run-a-program-without-an-operating-system/32483545#32483545)
 ---
-* [The Jargon File](http://www.catb.org/jargon/html/index.html)   
-* [How To Ask Questions The Smart Way](http://www.catb.org/~esr/faqs/smart-questions.html)
-* [ ..looking for a free digital certificate? <img src="https://letsencrypt.org/images/letsencrypt-logo-horizontal.svg" width="140" height="18">](https://letsencrypt.org/about/) 
+#### [The Jargon File](http://www.catb.org/jargon/html/index.html)   
+#### [How To Ask Questions The Smart Way](http://www.catb.org/~esr/faqs/smart-questions.html)
+#### [ ..looking for a free digital certificate? <img src="https://letsencrypt.org/images/letsencrypt-logo-horizontal.svg" width="140" height="18">](https://letsencrypt.org/about/) 
+#### [Read the Docs!](https://readthedocs.org/) <sub><sup>Create, host, and browse documentation.</sup></sub>    
 
 ---
-
-* [Read the Docs](https://readthedocs.org/)   
-<sup>Create, host, and browse documentation.</sup>    
-
-
              
 [(more to come..)](http://www.catb.org/jargon/html/graphics/76-05-01.png)   
 
