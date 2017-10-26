@@ -13,10 +13,10 @@
   * [Notes on Programming in C](http://www.lysator.liu.se/c/pikestyle.html)
   * [Modern C (pdf)](http://icube-icps.unistra.fr/img_auth.php/d/db/ModernC.pdf) (*recommended*, <small>particularly for local off-line use</small>)
   * [C libraries indexed](http://www.codecogs.com/library/computing/c/index.php)
-  * [C Programming tutorial](http://gd.tuwien.ac.at/languages/c/programming-bbrown/cstart.htm)   
-  * [Beej's Guide to C Programming](http://beej.us/guide/bgc/output/html/multipage/index.html)   
-
-  * [The Development of the C Language](http://csapp.cs.cmu.edu/3e/docs/chistory.html) (by [Dennis M. Ritchie](https://en.wikipedia.org/wiki/Dennis_Ritchie))
+  * [C Programming tutorial](http://gd.tuwien.ac.at/languages/c/programming-bbrown/cstart.htm)
+  * [Beej's Guide to C Programming](http://beej.us/guide/bgc/output/html/multipage/index.html) (somehow lengthy/wordy, yet quite good --and amusing.)    
+       
+  * [**The Development of the C Language**](http://csapp.cs.cmu.edu/3e/docs/chistory.html) (by [Dennis M. Ritchie](https://en.wikipedia.org/wiki/Dennis_Ritchie))
 
 ---
   * [GCC Command line Options](https://gcc.gnu.org/onlinedocs/gcc-7.2.0/gcc/Invoking-GCC.html#Invoking-GCC). (See also [this](https://github.com/cirosantilli/cpp-cheat/blob/master/gcc/invocation.md))
