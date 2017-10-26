@@ -14,7 +14,8 @@
   * [Modern C (pdf)](http://icube-icps.unistra.fr/img_auth.php/d/db/ModernC.pdf) (*recommended*, <small>particularly for local off-line use</small>)
   * [C libraries indexed](http://www.codecogs.com/library/computing/c/index.php)
   * [C Programming tutorial](http://gd.tuwien.ac.at/languages/c/programming-bbrown/cstart.htm)   
-    
+  * [Beej's Guide to C Programming](http://beej.us/guide/bgc/output/html/multipage/index.html)   
+
   * [The Development of the C Language](http://csapp.cs.cmu.edu/3e/docs/chistory.html) (by [Dennis M. Ritchie](https://en.wikipedia.org/wiki/Dennis_Ritchie))
 
 ---
