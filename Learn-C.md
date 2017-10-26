@@ -56,6 +56,7 @@ C-source code snipets etc.
 
   **C-pointers.** The great hassle (...while trying to ["*ride the bicycle!*"](http://publications.gbdirect.co.uk/c_book/chapter5/pointers.html)) 😈  
   * [C Pointers Fundamentals](http://www.thegeekstuff.com/2011/12/c-pointers-fundamentals/)
+  * [Pointers --Cower In Fear!](http://beej.us/guide/bgc/output/html/multipage/pointers.html)
   * [The C book (chap: Pointers)](http://publications.gbdirect.co.uk/c_book/chapter5/pointers.html)
   * [A Tutorial on Pointers and Arrays in C](http://pweb.netcom.com/~tjensen/ptr/pointers.htm)
   * [What are the barriers to understanding pointers...](https://stackoverflow.com/questions/5727/what-are-the-barriers-to-understanding-pointers-and-what-can-be-done-to-overcome)
