@@ -76,7 +76,9 @@ This function attempts to remove entire `<cDir>` directory.
    ```Harbour
        hb_DirRemoveAll( hb_ps() )
    ```    
-   can remove all files and directories from current working disk!
+   can remove all files and directories from current working disk!   
+**Note:** according to my tests, this function removes **any file** even those marked as *hidden,system,read-only*
+**and any** directory including *hidden and system*, **except the read-only directories.**
 
 
 * **hb_DirScan(`<cPath>, [<cFileMask>], [<cAttr>]`) *➜* aFiles**        
