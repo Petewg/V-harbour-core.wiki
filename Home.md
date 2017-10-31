@@ -88,7 +88,7 @@ created for the sole purpose to be used as a **quick reference**. It's a [work][
   <tr>
     <td> [[Regular Expressions]] 🤖 </td>
     <td> [[hbmk2]] Harbour make 🛠</td>
-    <td>  <a href="https://github.com/libharu/libharu/wiki">libHaru Documentation</a> </td>
+    <td> <a target="_blank" href="https://github.com/libharu/libharu/wiki">libHaru Documentation</a> </td>
   </tr>
 </table>
 
