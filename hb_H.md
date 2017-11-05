@@ -44,7 +44,7 @@ evaluates a code block across the contents of a hash table. It is similar to [AE
 * **hb_HFill(`<hHash>, <Value>`) *➜* hHash**       
 sets the values of all the keys of `<hHash>` table to `<xValue>`.
 
-* **hb_HGet(`<hHash>, <Key>`) *➜* <xValue>**        
+* **hb_HGet(`<hHash>, <Key>`) *➜* xValue**        
 gets the value associated to a key. use hb_HGetDef() instead of this function, to avoid RTE when a value doesn’t exists.
 
 * **hb_HGetDef(`<hHash>, <Key>, [<DefaultValue>]`) *➜* xValue|NIL**        
