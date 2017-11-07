@@ -20,7 +20,7 @@
   * [**ISO C documentation**](http://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf) (PDF document)
 
 ---
-  * [Free programming books](https://github.com/EbookFoundation/free-programming-books/blob/master/free-programming-books.md#c) (C-language list of books.)
+  * [C-language list of (free) books](https://github.com/EbookFoundation/free-programming-books/blob/master/free-programming-books.md#c) (programming-books list, by Free Ebook Foundation.)
 
 ---
   * [GCC Command line Options](https://gcc.gnu.org/onlinedocs/gcc-7.2.0/gcc/Invoking-GCC.html#Invoking-GCC). (See also [this](https://github.com/cirosantilli/cpp-cheat/blob/master/gcc/invocation.md))
@@ -84,7 +84,7 @@ C-source code snipets etc.
   * [The ternary (conditional) operator in C](https://stackoverflow.com/questions/758849/the-ternary-conditional-operator-in-c)
 
 ---
-## No C-related topics 
+## No C-related topics (have to move it in a separate page)
 
 ####  [📚 Freely available programming books](https://github.com/EbookFoundation/free-programming-books)
 
@@ -101,6 +101,11 @@ C-source code snipets etc.
 #### [How To Ask Questions The Smart Way](http://www.catb.org/~esr/faqs/smart-questions.html)
 #### [ ..looking for a free digital certificate? <img src="https://letsencrypt.org/images/letsencrypt-logo-horizontal.svg" width="140" height="18">](https://letsencrypt.org/about/) 
 #### [Read the Docs!](https://readthedocs.org/) <sub><sup>Create, host, and browse documentation.</sup></sub>    
+
+---
+### free anti-virus   
+* [Bitdefender Antivirus Free Edition](https://www.bitdefender.com/solutions/free.html)
+* [ClamAV (open source)](https://www.clamav.net/downloads#otherversions)
 
 ---
              
