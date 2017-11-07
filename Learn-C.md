@@ -20,7 +20,7 @@
   * [**ISO C documentation**](http://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf) (PDF document)
 
 ---
-  * [Free programming books](https://github.com/EbookFoundation/free-programming-books/blob/master/free-programming-books.md#c) (long page, scroll down --somewhere in the middle-- to locate C-language list of books.)
+  * [Free programming books](https://github.com/EbookFoundation/free-programming-books/blob/master/free-programming-books.md#c) (C-language list of books.)
 
 ---
   * [GCC Command line Options](https://gcc.gnu.org/onlinedocs/gcc-7.2.0/gcc/Invoking-GCC.html#Invoking-GCC). (See also [this](https://github.com/cirosantilli/cpp-cheat/blob/master/gcc/invocation.md))
