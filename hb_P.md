@@ -21,8 +21,8 @@ closes an opened process.
 * **hb_processOpen( `<cCommand>, [ @<cStdIn> ], [ @<cStdOut> ], [ @<cStdErr> ], [ <lDetach> ], [@PID]` ) *➜* hProcess**     
 
 * **<a name="ProcessRun"></a>hb_ProcessRun( `<cCommand>, [ <cStdIn> ], [ @<cStdOut> ], [ @<cStdErr> ], [ <lDetach> ]` ) *➜* nResult**        
-attempts to execute `<cCommand>` and stores generated output to `<cStdOut>` and `<cStdErr>` variables (they must be passed by reference).    
-It's possible to merge stdout and stderr output by using for 3rd and 4th parameters the same variable, for example: `nResult := hb_processRun( cCommand,, @cOutErr, @cOutErr )`
+attempts to execute `<cCommand>` (i.e. an external application or O/S command) and stores its output to `<cStdOut>` and `<cStdErr>` variables (they must be passed by reference).    
+It's possible to merge *stdout* and *stderr* output by using for *3rd* and *4th* parameters the **same** variable, for example: `nResult := hb_processRun( cCommand,, @cOutErr, @cOutErr )`
 
 * **hb_processValue( `<hProcess> , [lWait]` ) *➜* nStatus**      
 
