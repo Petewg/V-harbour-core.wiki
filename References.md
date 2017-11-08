@@ -10,8 +10,8 @@
     ▸ *full of valuable docs, highly recommended!* 
  * [Viktor's *"Welcome to Harbour"* (all about Harbour installation/build/usage etc.)](https://github.com/vszakats/harbour-core#how-to-build)    
     ▸ *although, some of the info in there, might not apply to official Harbour (3.2) version*    
-  * [Users' Mailing List](https://groups.google.com/group/harbour-users/) (English language)   
-    ▸ *got questions? try to post 'em out there; chances are you get one or more good answers.* 🤓   
+  * [Harbour Users' Mailing List](https://groups.google.com/group/harbour-users/) (English language)   
+    ▸ *got questions? you might want to post a mesage there; chances are you get one or more good answers.* 🤓   
 #### See also: 
  * [Harbour Playground! (by Aleksander Czajczynski)](https://os.allcom.pl/harbour/)   
   *"a web service that receives a Harbour program (code snippet), compiles, links, and runs the program inside a sandbox, then returns the output."*
