@@ -45,7 +45,8 @@ Returns the current setting, i.e. the value which is / was current, *before* the
 releases a CPU time slice, that is, causes current thread (or application) to relinquish the remainder of its time slice, becoming un-runnable (stop running) for about 20 milliseconds (32 on OS/2).
 
 * **hb_Run( `<cCommand>` ) *➜* nErrorLevel**     
-returns the exit-code (or OS errorlevel) that results by executing (running) of `<cCommand>`.
+returns the exit-code (or OS errorlevel) that results by executing (running) of `<cCommand>`.   
+see also: [hb_ProcessRun()](./hb_P/#ProcessRun)
 
 
 [**:back:  Home**](./Home)   
