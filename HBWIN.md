@@ -168,9 +168,12 @@ Plays a waveform sound of a certain type. refer to `hbwin.ch` for nTypes.
 
 * **wapi_MessageBox(`[<hWnd>], [<cMessageText>], [<cCaption>], [<nType>]`) *➜* nButtonClicked**    
 returns the **constant** integer value, assigned to button clicked.
-NOTE:  this value is not the positional number of the button (as is f.e in Alert() function).   
+NOTE:  this value is not the positional (ordinal) number of the button (as is f.e. in Alert() function).   
 --[refer to MSDN](https://msdn.microsoft.com/en-us/library/windows/desktop/ms645505(v=vs.85).aspx) for more. 
 Also, refer to `hbwin.ch` for supported nTypes. 
+
+* **wapi_MessageBoxTimeout( `<phWnd>, <cText>, <cCaption>, <nType>, <nLangId>, <nTimeout>` ) *➜* nButtonClicked | WIN_MB_TIMEDOUT**   
+same as above, but with timeout option.
 
 * **wapi_QueryDosDevice( `<cDeviceName>` ) *➜* aResults**   
 Retrieves information about MS-DOS device names. 
