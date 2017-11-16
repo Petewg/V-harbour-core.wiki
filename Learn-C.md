@@ -84,6 +84,10 @@ C-source code snipets etc.
   * [The ternary (conditional) operator in C](https://stackoverflow.com/questions/758849/the-ternary-conditional-operator-in-c)
 
 ---
+Miscellaneous (likely interesting) articles about C-language
+   * [The long goodbye to C](http://esr.ibiblio.org/?p=7711) (by Eric Raymond)
+
+---
 ## No C-related topics (have to move it in a separate page)
 
 ####  [📚 Freely available programming books](https://github.com/EbookFoundation/free-programming-books)
