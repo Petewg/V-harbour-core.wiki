@@ -94,9 +94,12 @@ Miscellaneous (likely interesting) articles about C-language
 
 ---
 
-  * [Go: It Mostly Doesn't Suck](https://athornton.github.io/go-it-mostly-doesnt-suck/#/step-1)   
-<sup>An interesting presention about [GO programming language](https://golang.org/).</sup>
+  * [**Go: It Mostly Doesn't Suck!**](https://athornton.github.io/go-it-mostly-doesnt-suck/#/step-1)   
+<sup>An interesting presentation about [GO programming language](https://golang.org/).</sup>
 
+---
+  * [**The Rust Programming Language**](https://www.rust-lang.org/en-US/index.html)   
+<sup>Supposedly, the most prospective successor of C language? (still rivaling GO, if (and when) such a succession could ever happen) </sup>
 ---
 #### Do you ever wondered...  
   * [what's the difference between <u>**.cmd** & **.bat**</u> files?](https://stackoverflow.com/questions/148968/windows-batch-files-bat-vs-cmd)   
