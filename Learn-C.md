@@ -88,7 +88,7 @@ Miscellaneous (likely interesting) articles about C-language
    * [The long goodbye to C](http://esr.ibiblio.org/?p=7711) (by Eric Raymond)
 
 ---
-## No C-related topics (have to move it in a separate page)
+## No C-related topics  <sub><sup>(have to move them in a separate page)</sup></sub>
 
   * [📚 **Freely available programming books** 📚](https://github.com/EbookFoundation/free-programming-books)
 
