@@ -90,7 +90,12 @@ Miscellaneous (likely interesting) articles about C-language
 ---
 ## No C-related topics (have to move it in a separate page)
 
-####  [📚 Freely available programming books](https://github.com/EbookFoundation/free-programming-books)
+  * [📚 **Freely available programming books** 📚](https://github.com/EbookFoundation/free-programming-books)
+
+---
+
+  * [Go: It Mostly Doesn't Suck](https://athornton.github.io/go-it-mostly-doesnt-suck/#/step-1)   
+<sup>An interesting presention about [GO programming language](https://golang.org/).</sup>
 
 ---
 #### Do you ever wondered...  
