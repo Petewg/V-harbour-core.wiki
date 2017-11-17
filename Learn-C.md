@@ -1,6 +1,5 @@
  A draft page, with **links** to articles/forum-messages/blog-posts/documentation-excerpts etc.   They're mostly **C-oriented**, and are cited here with no particular order.   
-
-<sub>*[being a Harbour programmer, the next stop (and a great favour you might want do to yourself) is to learn **C language**, if not already have done that. In fact, there are good reasons <u>[why](https://en.wikibooks.org/wiki/C_Programming/Why_learn_C%3F)</u> you have to do it.]* [\[*\]][id1]</sub>
+<sup>*[being a Harbour programmer, the next stop (and a great favour you might want do to yourself) is to learn **C language**, if not already have done that. In fact, there are good reasons <u>[why](https://en.wikibooks.org/wiki/C_Programming/Why_learn_C%3F)</u> you have to do it.]* [\[*\]][id1]</sup>
 
  
 
