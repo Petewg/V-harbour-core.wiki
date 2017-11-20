@@ -1,6 +1,6 @@
 Harbour's HBHPDF contrib library, includes one-to-one wrappers to (almost all) the same name functions of the [Haru Free PDF Library](https://github.com/libharu/libharu).
 
-Below is the alphabetic list of implemented functions.   
+Below is an alphabetic list of the implemented functions.   
 See [**official libHaru Documentation wiki**](https://github.com/libharu/libharu/wiki) for syntax details and parameters.
 
 - [HPDF_AddPage](https://github.com/libharu/libharu/wiki/API%3A-Document#HPDF_AddPage)
