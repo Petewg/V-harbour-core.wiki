@@ -1,6 +1,6 @@
 :back: **[[Home]]**
 # Make tools and IDEs
-[[Harbour Make Tool|Harbour Make Tool \(hbmk2 3\.2\.0dev r2013\-04\-03 03:33\)]]
+[[Harbour Make Tool|Make tools#Harbour Make Tool \(hbmk2 3\.2\.0dev r2013\-04\-03 03:33\)]]
 
 
 ---
