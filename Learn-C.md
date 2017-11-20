@@ -49,6 +49,8 @@ C-source code snipets etc.
   * [**GeeksforGeeks - A computer science portal for geeks** (seems good!)](http://www.geeksforgeeks.org/c/)
 
   * [Pastebin.com](https://pastebin.com/archive/c) (see and [this](https://pastebin.com/search?q=C))
+
+  * [Codeblog](https://github.com/thradams/thradams.github.io/blob/master/codeblog.md)
 ---
   C Q&A
   * [Frequently Asked Questions (comp.lang.c)](http://c-faq.com/)
