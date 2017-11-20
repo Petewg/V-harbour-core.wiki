@@ -1,7 +1,7 @@
 :back: **[[Home]]**
 # Make tools and IDEs
-[[Harbour Make Tool|Make tools#Harbour Make Tool \(hbmk2 3\.2\.0dev r2013\-04\-03 03:33\)]]
-
+* [[Harbour Make Tool|Make tools#Harbour Make Tool \(hbmk2 3\.2\.0dev r2013\-04\-03 03:33\)]]
+* [Harbour Make Tool (hb 3.4 fork)](https://github.com/vszakats/harbour-core/blob/master/utils/hbmk2/doc/hbmk2.en.md)
 
 ---
 ### Harbour Make Tool \(hbmk2 3\.2\.0dev r2013\-04\-03 03:33\)  
