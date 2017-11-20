@@ -20,6 +20,7 @@
  * [Harbour Manual (by marinas-gui)](http://www.marinas-gui.org/projects/harbour_manual/)
  * [Harbourdoc (by José Quintas)](http://www.harbourdoc.com.br/)   
  * [Harbour Language programming (by Massimo Belgrano)](http://harbourlanguage.blogspot.com/)
+ * [My journey with Harbour](http://www.mozzarellaincarrozza.it/harbour/converting-a-clipper-87-application-to-harbour/) ("From Clipper 87 to Harbour running on… everything" - by Francesco Perillo)
 #### And don't miss this:
  * [**The Oasis!** (legendary Clipper repository of Phil Barnett (r.i.p.), from the old good times)](https://harbour.github.io/the-oasis/)    
 (transferred, by Viktor, into harbour's github repository!)
