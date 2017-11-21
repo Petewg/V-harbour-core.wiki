@@ -13,8 +13,6 @@ created for the sole purpose to be used as a **quick reference**.
 
   * **[Arrays](./Arrays)**    
 
-  * **Hashes (associative arrays)**
-
   * **File system and File I/O handling**
 
 ---
