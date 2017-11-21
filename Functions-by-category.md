@@ -1,7 +1,7 @@
 # ![id0](https://harbour.github.io/art/harbour-button.png) [**Harbour**](https://github.com/harbour/core) functions by category   
 
 
-Harbour Functions index grouped by category. 
+Harbour Functions index, grouped by category. 
 
 ### Categories
   * **[Strings](./Strings)**    
