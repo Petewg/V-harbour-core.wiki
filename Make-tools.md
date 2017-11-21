@@ -4,7 +4,7 @@
 * [Harbour Make Tool (hb 3.4 fork)](https://github.com/vszakats/harbour-core/blob/master/utils/hbmk2/doc/hbmk2.en.md)
 * [HbIDE](https://sourceforge.net/projects/qtcontribs/files/HbIDE/) (Qt based IDE)
 * [**xMate IDE** (binaries)](https://github.com/Petewg/MgM/tree/master/comp/ide) and [users-group at yahoo](https://groups.yahoo.com/neo/groups/xmate_users/info)
-* [linter-harbour](https://github.com/AtomLinter/linter-harbour) (in case one's using [Atom](https://atom.io/) editor)
+* [language-harbour package](https://github.com/hernad/atom-language-harbour) and [linter-harbour](https://github.com/AtomLinter/linter-harbour) (in case one's using [Atom](https://atom.io/) editor)
 
 ---
 ### Harbour Make Tool \(hbmk2 3\.2\.0dev r2013\-04\-03 03:33\)  
