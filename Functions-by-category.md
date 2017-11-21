@@ -11,7 +11,7 @@ created for the sole purpose to be used as a **quick reference**.
 
   * **[Numbers handling](./Numbers-handling)**
 
-  * **[Arrays]**(./Arrays)    
+  * **[Arrays](./Arrays)**    
 
   * **Hashes (associative arrays)**
 
