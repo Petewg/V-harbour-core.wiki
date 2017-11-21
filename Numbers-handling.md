@@ -1,7 +1,8 @@
 **:back: [[Functions-by-category]]**   
-<sub>
-Numbers handling functions are those that receive a numeric argument, as their main parameter, and do things (or some kind of whatever processing) with this numeric value.</sub>
 
+Numbers handling functions are those that receive a numeric argument, as their main parameter, and do things (or some kind of whatever processing) with this numeric value.
+
+---
 * **Abs( `<nExp>` ) *➜* nPositive**       
 returns the absolute value of the passed argument. The result is always greater than or equal to `0` (zero).
 
