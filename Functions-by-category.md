@@ -9,7 +9,7 @@ created for the sole purpose to be used as a **quick reference**.
 
   * **[Date/time](./Date-Time)**
 
-  * **[Numbers handling](./Numbers-handling)**
+  * **[Numbers](./Numbers-handling)**
 
   * **[Arrays](./Arrays)**    
 
