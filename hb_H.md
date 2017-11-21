@@ -1,6 +1,6 @@
 :back: [[Home]]    
 ---
-<a name="hashes"></a>*Hashes [(associative arrays)](https://rosettacode.org/wiki/Associative_array) manipulation functions*
+<a name="hashes"></a>*Hash Arrays ([associative arrays](https://rosettacode.org/wiki/Associative_array), also known as "hash tables") manipulation functions*
 
 * **hb_Hash(`[ <Key1>, <Value1> ], [ <KeyN>, <ValueN> ], ...`) *➜* hsTable**       
 Creates a hash table and, optionally, populates it with elements (pairs of keys and values).     
