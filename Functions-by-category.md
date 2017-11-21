@@ -5,9 +5,9 @@ This is an index of Harbour Functions **grouped by category**, along with a *bri
 created for the sole purpose to be used as a **quick reference**. 
 
 ### Categories
-  * **[Strings handling](./Strings)**    
+  * **[Strings](./Strings)**    
 
-  * **[Date/time handling](./Date-Time)**
+  * **[Date/time](./Date-Time)**
 
   * **[Numbers handling](./Numbers-handling)**
 
