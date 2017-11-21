@@ -53,7 +53,7 @@ Inserts `<uValue>` in the `<nPos>` position of the array, moving all the items t
 
 * **hb_AScan(`<aArray>, <uValue> [, <nStart>, <nCount>, <lExact> ]`) *➜* nPosition**     
 Scans (left to right) for `<uValue>` into `<aArray>` and returns `nPosition` of found or `zero` if nothing found. If `<lExact>` is given, overrides the `_SET_EXACT` setting. *Case sensitive* on string search.  
-**Note:** In hb 3.4 (Viktor's fork) there is a **hb_AScanI()** which is same as hb_AScan() but with case-insensitive string comparison.
+**Note:** In hb 3.4 (Viktor's fork) there is a [**hb_AScanI()**](https://github.com/vszakats/harbour-core/blob/c05b28666f94ddfc2ea6c2ea72806d9590fcf3e1/src/vm/arrayshb.c#L288) which is same as hb_AScan() but with case-insensitive string comparison. 
 
 * **hb_RAScan( `<aArray>, <uValue> [, <nStart>, <nCount>, <lExact>]` ) *➜* nPosition**     
 scans (right to left) for `<uValue>` into `<aArray>` and returns `<nPosition>` of found or `<zero>` if nothing found.
