@@ -4,7 +4,7 @@
 *For a quite detailed reference about Harbour multi thread programming, see* <u>[Alexander Kresin 's pages.](http://www.kresin.ru/en/hrbfaq_3.html#Doc11)</u> *Also refer to* <u>[Harbour/doc/xhb-diff.txt](https://raw.githubusercontent.com/harbour/core/master/doc/xhb-diff.txt)</u>  *(scroll down to reach* MULTI THREAD SUPPORT *section)*.       
 
 * **hb_threadStart(`[<nThreadAttrs>,] <@sStart()>|<bStart>|<cStart> [, <params,...>]` ) *➜* pThreadID|NIL**     
-attempts to create a new thread and start executing the code specified by `<@sStart()>|<bStart>|<cStart>` which can be a function Symbol or a code-Block or a function Name. `<params,...>` is an optional list of parameters passed to the function or code-block. `[<nThreadAttrs>]`, if passed, specifies the attributes of thread, as defined into *hbthread.ch*   
+attempts to create a new thread and start executing the code specified by `<@sStart()>|<bStart>|<cStart>` which can be a function Symbol or a code-Block or a function Name. `<params,...>` is an optional list of parameters passed to the function or code-block. `[<nThreadAttrs>]`, if passed, specifies the attributes of thread, as defined into *[hbthread.ch](https://github.com/harbour/core/blob/master/include/hbthread.ch)*   
 Returns either a `pointer` to the newly created thread or `NIL` on failure. 
 
 * **hb_threadSelf() *➜* pThreadID> | NIL**  
