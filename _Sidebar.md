@@ -25,7 +25,7 @@
 **[[HBWIN]]**   
 **[[Compress]]** *(hbmzip etc)*   
    - **praeterea lectio...**   
-     *[[Miscellaneous Readings|Learn C]]*   
+     *[[Miscellaneous Readings|Miscellanea]]*   
 
 
 
