@@ -1,5 +1,5 @@
 
-* [[Home]]  
+* **[[Home]]**  
    - **Harbour core functions**   
 **[[hb_A]]   
 [[hb_B]]   
@@ -25,7 +25,7 @@
 **[[HBWIN]]**   
 **[[Compress]]** *(hbmzip etc)*   
    - **praeterea lectio...**   
-     **[[Learn C]]**   
+     **[[Miscellaneous Readings|Learn C]]**   
 
 
 
