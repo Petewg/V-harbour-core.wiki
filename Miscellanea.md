@@ -103,6 +103,7 @@
 
   * [**Go: It Mostly Doesn't Suck!**](https://athornton.github.io/go-it-mostly-doesnt-suck/#/step-1)   
 <sup>An interesting presentation about [GO programming language](https://golang.org/).</sup>
+  * [Go Resources / An Introduction to Programming in Go](http://www.golang-book.com/books/intro)
 
 ---
   * [**The Rust Programming Language**](https://www.rust-lang.org/en-US/index.html)   
