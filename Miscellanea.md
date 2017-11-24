@@ -3,7 +3,6 @@
 <sup> have done that. In fact, there are good reasons <u>[why](https://en.wikibooks.org/wiki/C_Programming/Why_learn_C%3F)</u> you have to do it.]* [\[*\]][id1]</sup>
 
 ***
-  * [GCC online documentation](https://gcc.gnu.org/onlinedocs/) (official gcc online docs)
   * [C Programming wikiBook](https://en.wikibooks.org/wiki/C_Programming)
   * [C Programming](http://www.eskimo.com/~scs/cclass/) 
   * [C Programming Reference Guide](http://os.camden.rutgers.edu/c_resources/c_manual/C/)
@@ -15,21 +14,16 @@
   * [C Programming tutorial](http://gd.tuwien.ac.at/languages/c/programming-bbrown/cstart.htm)
   * [Beej's Guide to C Programming](http://beej.us/guide/bgc/output/html/multipage/index.html) (somehow lengthy/wordy, yet quite good --and amusing.)    
 
-
-  - *How it all started...*       
-    - [The Development of the C Language](http://csapp.cs.cmu.edu/3e/docs/chistory.html) (by [Dennis M. Ritchie](https://en.wikipedia.org/wiki/Dennis_Ritchie))   
-  - *...and how it might end!*   
-    - [The long goodbye to C](http://esr.ibiblio.org/?p=7711)
-
 ---
   * [C-language list of (free) books](https://github.com/EbookFoundation/free-programming-books/blob/master/free-programming-books.md#c) (by Free Ebook Foundation.)
 
 ---
+  * [GCC online documentation](https://gcc.gnu.org/onlinedocs/) (official gcc online docs)
   * [GCC Command line Options](https://gcc.gnu.org/onlinedocs/gcc-7.2.0/gcc/Invoking-GCC.html#Invoking-GCC). (See also [this](https://github.com/cirosantilli/cpp-cheat/blob/master/gcc/invocation.md))
   * [15 Most Frequently Used GCC Compiler Command Line Options](http://www.thegeekstuff.com/2012/10/gcc-compiler-options/)
 
 ---
-C-source code snipets etc.
+#### C-source code snipets etc.
   * ["Where is some C code I can study and learn from?"(0)](http://ecomputernotes.com/c-program)
   * ["Where is some C code I can study and learn from?"(1)](http://www.eskimo.com/~scs/src/)
   * ["Where is some C code I can study and learn from?"(2)](https://github.com/ronreiter/interactive-tutorials/tree/master/tutorials/learn-c.org/en)
@@ -56,7 +50,7 @@ C-source code snipets etc.
 
   * [Codeblog](https://github.com/thradams/thradams.github.io/blob/master/codeblog.md)
 ---
-  C Q&A
+#### C Q&A
   * [Frequently Asked Questions (comp.lang.c)](http://c-faq.com/)
   * [Infrequently Asked Questions (...)](http://www.seebs.net/faqs/c-iaq.html)
   * [stackoverflow](https://stackoverflow.com/tags/c/info)
@@ -72,14 +66,21 @@ C-source code snipets etc.
   * [Pointer declaration](http://en.cppreference.com/w/c/language/pointer)
   * [Pointers and const Type Qualifier](https://randu.org/tutorials/c/pointers.php)
   * [**Function Pointers!**](http://www.zentut.com/c-tutorial/c-function-pointer/) *(see also and [here](http://beginnersbook.com/2014/01/c-function-pointers/))*
+
 ---
+#### Miscellaneous (likely interesting) articles about C-language
+
+  - *How it all started...*       
+    - [The Development of the C Language](http://csapp.cs.cmu.edu/3e/docs/chistory.html) (by [Dennis M. Ritchie](https://en.wikipedia.org/wiki/Dennis_Ritchie))   
+  - *...and how it might end!*   
+    - [The long goodbye to C](http://esr.ibiblio.org/?p=7711)
+
   * [Improving and Fixing C Code](https://web.cs.dal.ca/~jamie/UWO/C/improvecode.html)
----
+
   * [Format-string spefifiers (*printf()* etc.)](https://wpollock.com/CPlus/PrintfRef.htm#printfConv)
     * Remark: Under `MinGW gcc`, in order to enable/utilize "new" C99 *length modifiers* like f.e. `hh` `ll` `z`, must the `_ISOC99_SOURCE` [feature test macro](http://www.gnu.org/software/libc/manual/html_node/Feature-Test-Macros.html) been defined, since it's **not** defined by default; this can be done either by adding a line `#define _ISOC99_SOURCE` on top of source code (preferably before any #include \<headerfile\>) or by using `-D_ISOC99_SOURCE` command line switch. e.g.: *gcc src.c [-options...] -D_ISOC99_SOURCE*   
   * [C Operator Precedence and Associativity Chart](https://wpollock.com/CPlus/C-Op-Chart.htm)
 
-  * [ASCII control codes](https://en.wikipedia.org/wiki/C0_and_C1_control_codes#C0_.28ASCII_and_derivatives.29)
   * [What is the difference between a definition and a declaration?](https://stackoverflow.com/questions/1410563/what-is-the-difference-between-a-definition-and-a-declaration)
   * [Printing all environment variables in C / C++](https://stackoverflow.com/questions/2085302/printing-all-environment-variables-in-c-c)
   * [What is the difference between #include \<filename\> and #include “filename”?](https://stackoverflow.com/questions/21593/what-is-the-difference-between-include-filename-and-include-filename)
@@ -88,14 +89,12 @@ C-source code snipets etc.
 
   * [The ternary (conditional) operator in C](https://stackoverflow.com/questions/758849/the-ternary-conditional-operator-in-c)
 
----
-Miscellaneous (likely interesting) articles about C-language
-   * [The long goodbye to C](http://esr.ibiblio.org/?p=7711) (by Eric Raymond)
 
 ---
 ## No C-related topics  <sub><sup>(have to move them in a separate page)</sup></sub>
 
   * [📚 **Freely available programming books** 📚](https://github.com/EbookFoundation/free-programming-books)
+  * [📜 Papers We Love](http://paperswelove.org/) (also on [GitHub](https://github.com/papers-we-love/papers-we-love))
 
 ---
 
@@ -106,13 +105,15 @@ Miscellaneous (likely interesting) articles about C-language
   * [**The Rust Programming Language**](https://www.rust-lang.org/en-US/index.html)   
 <sup>Supposedly, the most prospective successor of C language? (still rivaling GO, if (and when) such a succession could ever happen) </sup>
 ---
-#### Do you ever wondered...  
+#### Feeding curiosity (do you ever wondered...)  
   * [what's the difference between <u>**.cmd** & **.bat**</u> files?](https://stackoverflow.com/questions/148968/windows-batch-files-bat-vs-cmd)   
    <sup>(sort answers below:)</sup>   
      - Under some circumstances, they're handling **ERRORLEVEL** in a **different** way.
      - Furthermore, an **\*.bat** file takes execution **precedence**, when inside the hosting folder there exist both a **.bat** and a **.cmd**, with identical filenames. (e.g.: when into the working folder an **xyz.bat** coexists with an **xyz.cmd** then typing just **xyz** it is the **xyz.bat** that will be run. In order to run **xyz.cmd**, requires to type its name along with its extension: **xyz.cmd**.
 
 * [How to run a program without an operating system?](https://stackoverflow.com/questions/22054578/how-to-run-a-program-without-an-operating-system/32483545#32483545)
+
+* [ASCII control codes](https://en.wikipedia.org/wiki/C0_and_C1_control_codes#C0_.28ASCII_and_derivatives.29)
 ---
 #### [The Jargon File](http://www.catb.org/jargon/html/index.html)   
 #### [How To Ask Questions The Smart Way](http://www.catb.org/~esr/faqs/smart-questions.html)
@@ -121,7 +122,6 @@ Miscellaneous (likely interesting) articles about C-language
 
 ---
 ### free anti-virus   
-* [Bitdefender Antivirus Free Edition](https://www.bitdefender.com/solutions/free.html)
 * [ClamAV (open source)](https://www.clamav.net/downloads#otherversions)
 
 ---
