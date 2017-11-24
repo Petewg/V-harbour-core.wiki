@@ -105,7 +105,7 @@
   * [**The Rust Programming Language**](https://www.rust-lang.org/en-US/index.html)   
 <sup>Supposedly, the most prospective successor of C language? (still rivaling GO, if (and when) such a succession could ever happen) </sup>
 ---
-#### Feeding curiosity (do you ever wondered...)  
+#### Feeding The Curiosity (do you ever wondered...?)  
   * [what's the difference between <u>**.cmd** & **.bat**</u> files?](https://stackoverflow.com/questions/148968/windows-batch-files-bat-vs-cmd)   
    <sup>(sort answers below:)</sup>   
      - Under some circumstances, they're handling **ERRORLEVEL** in a **different** way.
