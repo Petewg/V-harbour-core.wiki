@@ -1,5 +1,6 @@
  This is a draft page, with links to articles/forum-messages/blog-posts/documentation-excerpts etc. They're mostly *C-oriented*, and are cited here with no particular order.   
-<sub>*[being a Harbour programmer, the next stop (and a great favour you might want do to yourself) is to learn **C language**, if not already</sub><sup> have done that. In fact, there are good reasons <u>[why](https://en.wikibooks.org/wiki/C_Programming/Why_learn_C%3F)</u> you have to do it.]* [\[*\]][id1]</sup>
+<sub>*[being a Harbour programmer, the next stop (and a great favour you might want do to yourself) is to learn **C language**, if not already</sub>   
+<sup> have done that. In fact, there are good reasons <u>[why](https://en.wikibooks.org/wiki/C_Programming/Why_learn_C%3F)</u> you have to do it.]* [\[*\]][id1]</sup>
 
 ***
   * [GCC online documentation](https://gcc.gnu.org/onlinedocs/) (official gcc online docs)
@@ -9,15 +10,19 @@
   * [*The Ten Commandments for C Programmers*](https://web.cs.dal.ca/~jamie/UWO/C/the10fromHenryS.html) (old and <s>perhaps</s> "rusty", like all "Commandments", still useful though.)
   * [Notes on Programming in C](http://www.lysator.liu.se/c/pikestyle.html)
   * [Modern C (pdf)](http://icube-icps.unistra.fr/img_auth.php/d/db/ModernC.pdf) (*recommended*, <small>particularly for local off-line use</small>)
+  * [ISO C documentation](http://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf) (PDF document)
   * [C libraries indexed](http://www.codecogs.com/library/computing/c/index.php)
   * [C Programming tutorial](http://gd.tuwien.ac.at/languages/c/programming-bbrown/cstart.htm)
   * [Beej's Guide to C Programming](http://beej.us/guide/bgc/output/html/multipage/index.html) (somehow lengthy/wordy, yet quite good --and amusing.)    
-       
-  * [**The Development of the C Language**](http://csapp.cs.cmu.edu/3e/docs/chistory.html) (by [Dennis M. Ritchie](https://en.wikipedia.org/wiki/Dennis_Ritchie))
-  * [**ISO C documentation**](http://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf) (PDF document)
+
+
+  - *How it all started...*       
+    - [The Development of the C Language](http://csapp.cs.cmu.edu/3e/docs/chistory.html) (by [Dennis M. Ritchie](https://en.wikipedia.org/wiki/Dennis_Ritchie))   
+  - *...and how it might end!*   
+    - [The long goodbye to C](http://esr.ibiblio.org/?p=7711)
 
 ---
-  * [C-language list of (free) books](https://github.com/EbookFoundation/free-programming-books/blob/master/free-programming-books.md#c) (programming-books list, by Free Ebook Foundation.)
+  * [C-language list of (free) books](https://github.com/EbookFoundation/free-programming-books/blob/master/free-programming-books.md#c) (by Free Ebook Foundation.)
 
 ---
   * [GCC Command line Options](https://gcc.gnu.org/onlinedocs/gcc-7.2.0/gcc/Invoking-GCC.html#Invoking-GCC). (See also [this](https://github.com/cirosantilli/cpp-cheat/blob/master/gcc/invocation.md))
