@@ -42,6 +42,9 @@
 
   * [C Programming Examples](https://www.programiz.com/c-programming/examples)
 
+  * [C Programming Examples (2)](http://www.sanfoundry.com/c-programming-examples/)
+
+
   * [**lemoda.net**](https://www.lemoda.net/c/index.html) (a lot of samples and other *«worth-to-read»* **C-stuff**.)
 
   * [**GeeksforGeeks - A computer science portal for geeks** (seems good!)](http://www.geeksforgeeks.org/c/)
