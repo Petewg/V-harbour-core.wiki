@@ -134,7 +134,7 @@
 
 * [Executable installers are vulnerable!](http://seclists.org/fulldisclosure/2015/Dec/34)
 * [SecTools.Org](http://sectools.org/)
-
+* [Bugtraq Mailing List](http://seclists.org/bugtraq/)
 ---
              
 [(more to come..)](http://www.catb.org/jargon/html/graphics/76-05-01.png)   
