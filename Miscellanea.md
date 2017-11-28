@@ -120,6 +120,8 @@
 
 * [How to run a program without an operating system?](https://stackoverflow.com/questions/22054578/how-to-run-a-program-without-an-operating-system/32483545#32483545)
 
+---
+* [HTML Tags Ordered Alphabetically](https://www.w3schools.com/tags/default.asp)
 * [ASCII control codes](https://en.wikipedia.org/wiki/C0_and_C1_control_codes#C0_.28ASCII_and_derivatives.29)
 ---
 #### [The Jargon File](http://www.catb.org/jargon/html/index.html)   
