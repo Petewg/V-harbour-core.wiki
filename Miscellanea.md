@@ -94,7 +94,7 @@
 
 
 ---
-## No C-related topics  <sub><sup>(have to move them in a separate page)</sup></sub>
+# No C-related topics  <sub><sup>(have to move them in a separate page)</sup></sub>
 
   * [📚 **Freely available programming books** 📚](https://github.com/EbookFoundation/free-programming-books)
   * [📜 Papers We Love](http://paperswelove.org/) (also on [GitHub](https://github.com/papers-we-love/papers-we-love))
@@ -107,7 +107,10 @@
 
 ---
   * [**The Rust Programming Language**](https://www.rust-lang.org/en-US/index.html)   
-<sup>Supposedly, the most prospective successor of C language? (still rivaling GO, if (and when) such a succession could ever happen) </sup>
+<sup>Supposedly, perhaps a prospective successor of C language? </sup>  
+    <sup>- (still toughly rivaling **GO** for prevalence in system programming realm, if (and when) such a succession could ever happen) </sup>   
+    <sup>- (although wouldn't be a surprise if they both might end up waiting on a shelf close to [**D**](https://dlang.org/) (and deep into the foreseeable future) 😈) </sup>
+
 ---
 #### Feeding The Curiosity (do you ever wondered...?)  
   * [what's the difference between <u>**.cmd** & **.bat**</u> files?](https://stackoverflow.com/questions/148968/windows-batch-files-bat-vs-cmd)   
@@ -125,8 +128,12 @@
 #### [Read the Docs!](https://readthedocs.org/) <sub><sup>Create, host, and browse documentation.</sup></sub>    
 
 ---
-### free anti-virus   
-* [ClamAV (open source)](https://www.clamav.net/downloads#otherversions)
+## Security matters
+* free anti-virus   
+   * [ClamAV (open source)](https://www.clamav.net/downloads#otherversions)
+
+* [Executable installers are vulnerable!](http://seclists.org/fulldisclosure/2015/Dec/34)
+* [SecTools.Org](http://sectools.org/)
 
 ---
              
