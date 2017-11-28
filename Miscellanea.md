@@ -134,7 +134,12 @@
 
 * [Executable installers are vulnerable!](http://seclists.org/fulldisclosure/2015/Dec/34)
 * [SecTools.Org](http://sectools.org/)
-* [Bugtraq Mailing List](http://seclists.org/bugtraq/)
+* [Bugtraq Mailing List](http://seclists.org/bugtraq/)   
+
+* <u>An interesting security notice:</u>  
+   *«Always download setup packages to a new empty directory. To run a setup package from a directory with other unrelated files could be dangerous!»* [c/p/f/h](http://www.ltr-data.se/opencode.html/#ImDisk)
+
+* [';--have i been pwned?](https://haveibeenpwned.com/)
 ---
              
 [(more to come..)](http://www.catb.org/jargon/html/graphics/76-05-01.png)   
