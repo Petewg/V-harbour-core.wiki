@@ -139,6 +139,8 @@
 * <u>An interesting security notice:</u>  
    *«Always download setup packages to a new empty directory. To run a setup package from a directory with other unrelated files could be dangerous!»* [c/p/f/h](http://www.ltr-data.se/opencode.html/#ImDisk)
 
+* [Is your browser safe against tracking?](https://panopticlick.eff.org/)
+
 * [';--have i been pwned?](https://haveibeenpwned.com/)
 ---
              
