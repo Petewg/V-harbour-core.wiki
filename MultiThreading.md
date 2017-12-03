@@ -1,9 +1,10 @@
 :back: **[[Home]]**
 
 ### [Multiple Threads and Mutexes](https://github.com/harbour/core/blob/master/src/vm/thread.c)
-*For a quite detailed reference about Harbour multi thread programming, see* <u>[Alexander Kresin 's pages](http://www.kresin.ru/en/hrbfaq_3.html#Doc11)</u>.   
-*Also refer to* <u>[Harbour/doc/xhb-diff.txt](https://raw.githubusercontent.com/harbour/core/master/doc/xhb-diff.txt)</u>  *(scroll down to reach* MULTI THREAD SUPPORT *section)*, and try out a few multi-thread samples that can be found into [Harbour tests](https://github.com/harbour/core/tree/master/tests/mt) repository.       
+   *For a quite detailed reference about Harbour multi thread programming, see* <u>[Alexander Kresin 's pages](http://www.kresin.ru/en/hrbfaq_3.html#Doc11)</u>.   
+   *See also an [introduction](#intro) by Przemek (farther down this page)* and *[Harbour/doc/xhb-diff.txt](https://raw.githubusercontent.com/harbour/core/master/doc/xhb-diff.txt)* (seek MULTI THREAD SUPPORT section), and try out a few *multi-thread samples* that can be found into [Harbour tests](https://github.com/harbour/core/tree/master/tests/mt) repository.       
 
+---
 * **hb_threadStart(`[<nThreadAttrs>,] <@sStart()>|<bStart>|<cStart> [, <params,...>]` ) *➜* pThreadID|NIL**     
 attempts to create a new thread and start executing the code specified by `<@sStart()>|<bStart>|<cStart>` which can be a function Symbol or a code-Block or a function Name. `<params,...>` is an optional list of parameters passed to the function or code-block. `[<nThreadAttrs>]`, if used, specifies the attributes of thread, as they're defined into *[hbthread.ch](https://github.com/harbour/core/blob/master/include/hbthread.ch)*   
 Returns either a `pointer` to the newly created thread or `NIL` on failure. 
@@ -77,6 +78,7 @@ it returns true if the given `<pMutex>` parameter is pointer item to a fully fun
 checks if the application is multi-thread ready, which, by the way, can be enabled by compiling the application with `-mt` Harbour switch.
 
 ---
+<a name="intro"></a>
 ### Przemyslaw Czerpak's introduction of multi-threading on Harbour. 
 <sup>(as it's stated in [**this**](https://github.com/harbour/core/commit/64f97582d9d899e4951f8b4e9eacd24284439fec) 2008's commit).<sup>   
 
