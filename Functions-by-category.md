@@ -12,7 +12,7 @@ Harbour Functions index, grouped by category.
 
   * **[Arrays](./Arrays)**    
 
-  * **File system and File I/O handling**
+  * **[File system and File I/O handling](./File IO)**
 
 ---
 :back: **[[Home]]**   
