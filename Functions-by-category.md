@@ -14,5 +14,7 @@ Harbour Functions index, grouped by category.
 
   * **[File system and File I\/O handling](./File-IO)**
 
+  * **Environment and parameter checking**    
+
 ---
 :back: **[[Home]]**   
