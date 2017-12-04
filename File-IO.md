@@ -1,4 +1,4 @@
-:back: [[Home]]   
+:back: [[Functions-by-category]]   
 
 * **hb_CurDrive(`[<cNewDrive>]`) *➜* cCurrentDrive**         
 returns the current working disk drive as a single capital letter (e.g. `C` ) and optionally changes it to `<cNewDrive>`.
@@ -441,4 +441,5 @@ writes (or save) a memo field or character string to a text file on disk. If not
 * **TFileRead() *➜* oFileToRead**            
 returns an instance of the File Reader class. See `/contrib/hbmisc/doc/en/ht_class.txt` for more..
 
+:back: [[Functions-by-category]]
 :back: [[Home]]   
