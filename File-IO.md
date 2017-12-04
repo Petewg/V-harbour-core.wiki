@@ -182,7 +182,7 @@ Creates and opens a temporary file. The file name of the newly created file is u
 
 * **hb_FTempCreateEx(`[@<cFileName>], [<cTempDir>], [<cPrefix>], [<cExtension>], [<nFileAttr>]`) *➜* nFileHandle**    
 similar to 'hb_FTempCreate()'. Main differences are:    
-   - convenient recomposition of arguments.   
+   - repositioning of arguments (became more intuitive now).   
    - added the `<cExtension>` parameter, so no default `.tmp` extension  
      - NOTE: when `<cExtension>` it's passed, in order to make sense, it must include a leading extension separator (f.e.: a dot character `.`)  otherwise `<cExtension>` will be shown concatenated with filename. (a meaningful extension could be: `".temp"` while a 'fuzzy' one just "temp")
 
