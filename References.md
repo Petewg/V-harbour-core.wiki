@@ -39,20 +39,20 @@ as well as, **every `.txt`** found into `Harbour/doc/*` and into `Harbour/contri
 ---
 
 #### Harbour GUIs related links
-   * ***MiniGUI***
+   * *Harbour MiniGUI*
       * [HMG official](http://www.hmgforum.com/index.php)
       * [HMG extended](http://hmgextended.com/home.html)
       * [HMG Thinking](https://hmgthinking.wordpress.com/)
-   * ***HwGUI***
+   * *HwGUI*
      * [HwGUI official page](http://kresin.ru/en/hwgui.html)
      * [HwGUI forum (Brazilian)](https://br.groups.yahoo.com/neo/groups/hwguibr/info)
-   * ***QtContribs - Harbour Qt Projects***
+   * *QtContribs - Harbour Qt Projects*
      * [Sourceforge repository](https://sourceforge.net/projects/qtcontribs/)
      * [Users-group](https://groups.google.com/forum/?hl=en&fromgroups#!forum/qtcontribs)
-   * ***Marinas-GUI***
+   * *Marinas-GUI*
      * [Web site (documentation)](http://www.marinas-gui.org/projects/marinas-gui/_Index_help_marinas-gui.htm)
      * [Users-group](https://ar.groups.yahoo.com/neo/groups/marinas-gui/info)
-   * ***ooHG***
+   * *ooHG*
      * [Web site](http://www.oohg.org/)
 
 ---
