@@ -441,5 +441,5 @@ writes (or save) a memo field or character string to a text file on disk. If not
 * **TFileRead() *➜* oFileToRead**            
 returns an instance of the File Reader class. See `/contrib/hbmisc/doc/en/ht_class.txt` for more..
 
-:back: [[Functions-by-category]]
+:back: [[Functions-by-category]]   
 :back: [[Home]]   
