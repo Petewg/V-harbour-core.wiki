@@ -144,8 +144,12 @@
 * [Is your browser safe against tracking?](https://panopticlick.eff.org/)
 
 * [';--have i been pwned?](https://haveibeenpwned.com/)
+
 ---
-             
+### Miscellaneous utilitarian links & tools 
+  * [ImDisk Virtual Disk Driver](http://www.ltr-data.se/opencode.html/#ImDisk) (see also  [ImDisk Toolkit](https://sourceforge.net/projects/imdisk-toolkit/))   
+  * [Easy file sharing](https://transfer.sh/)   
+---        
 [(more to come..)](http://www.catb.org/jargon/html/graphics/76-05-01.png)   
 
 :back: [[References]]
