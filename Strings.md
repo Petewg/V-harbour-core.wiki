@@ -1,6 +1,8 @@
 <sup>**String functions** could be considered those that receive a [**string**](https://en.wikipedia.org/wiki/String_(computer_science)) argument, as their *main parameter*, and do things (or some kind of whatever processing) with this string. [This is not necessarily an "official" definition, if any; it's just the way I do understand them, as well as, a (simplistic) criterion for they be included in this group].</sup>
 
 ---
+:back: [[Functions-by-category]]
+
 * **AllTrim( `<cString>` ) *➜* cTrimString**       
 removes leading and trailing spaces from `<cString>`; note that the term *'spaces'* includes not only `space character` Chr(32) but also `carriage return` Chr(13), `line feed` Chr(10), and `tab character` Chr(9), meaning that, if present, they are removed as well.
 
