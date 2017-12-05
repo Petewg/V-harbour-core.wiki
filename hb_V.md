@@ -27,7 +27,7 @@ attempts to set the `<nAttr>` flag(s) for file `<cFileName>`. returns TRUE on su
 
 * **hb_vfClose( `<pHandle>` ) *➜* lOk**
 closes a previously opened file, denoted by its `<pHandle>`.
-returns `.T.` on success, `.F.` on failure.       
+returns `.T.` on success, `.F.` on failure. Using invalid `<pHandle>` an RTE occurs.        
 
 * **hb_vfCommit( `<pHandle>` ) *➜* NIL**          
 permanently writes any pending data (memory buffers) of `<pHandle>` file to disk.
@@ -74,7 +74,8 @@ See also: [hb_FileExists()](./hb_F/#fileexist)
 * **hb_vfFromSocket( `<pSocket>` ) *➜* pFile**       
 converts socket created by socket open into TCPIP virtual file which works just like files created by hb_vfOpen( "tcp:...", ... )
 
-* **hb_vfHandle( `<pHandle>` ) *➜* nOsHandle**         
+* **hb_vfHandle( `<pHandle>` ) *➜* nOsHandle**  
+returns the O/S file handle (numeric) of a previously opened (or created/opened) file denoted by its `<pHandle>` (pointer). Using invalid `<pHandle>` an RTE occurs.       
 
 * **hb_vfLink( `<cExistingFileName>, <cNewFileName>` ) *➜* nSuccess**   
 Creates a [Hard Link](https://en.wikipedia.org/wiki/Hard_link) between an existing file and a new file. Under MS Windows, is only supported on the NTFS file system, and only for files, not directories.
