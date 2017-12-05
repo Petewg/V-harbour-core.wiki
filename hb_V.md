@@ -123,9 +123,11 @@ on success returns a handle (pointer) to newly opened file; if file couldn't be 
 returns the size in bytes of `<cFileName>` (or `<pHandle>`). If the specified file does not exist or is empty, returned value is `0` (zero). If no file or handle specified, RTE occurs (unlike *hb_FSize()* which returns `0`).  
 If optional `<lUseDirEntry>` parameter is `.F.`, then the file size is determined using internal harbour low-level file access mechanism, otherwise if it's `.T.` or omitted (in which case it defaults to `.T.`) the returned file size,  (I think...) is that as it's reported by OS's file system (directory entry).
 
-* **hb_vfTempFile( `@<cFileName>, [ <cDir> ], [ <cPrefix> ], [ <cExt> ], [ <nAttr> ]` ) *➜* pHandle> | NIL**   
+* **hb_vfTempFile(`@<cFileName>, [<cDir>], [<cPrefix>], [<cExt>], [<nAttr>]`) *➜* pHandle> | NIL**   
 creates a temp file and stores its randomly constructed name into `cFileName` parameter variable (which must be passed by reference).    
-NOTE: the temporary file is created **always** on local system (without switching to FILE IO redirector) and remains **opened** until it's closed either imperatively (f.e. by using hb_vfClose(`<pHandle>`)) or by Operating System (i.e. upon program termination).
+Returns a file handler (pointer) on created file or `NIL` on failure.   
+NOTE: the temporary file is created **always** on local system (i.e. without switching to FILE IO redirector), into `<cDir>` or into user's %TEMP% directory if no `<cDir>` specified.   
+It remains **opened** until it's closed either imperatively (f.e. by using hb_vfClose(`<pHandle>`)) or by Operating System (upon program termination).
 
 
 * **hb_vfTimeGet( `<cFileName>, @<tsDateTime>` ) *➜* lOk**      
