@@ -235,7 +235,7 @@ attempts to set the `<nAttr>` flag(s) for file `<cFileName>`. returns TRUE on su
 
 * **hb_vfClose( `<pHandle>` ) *➜* lOk**
 closes a previously opened file, denoted by its `<pHandle>`.
-returns `.T.` on success, `.F.` on failure. On invalid `<pHandle>` [RTE](https://stackoverflow.com/tags/runtime-error/info) occures!      
+returns `.T.` on success, `.F.` on failure. On invalid `<pHandle>` [RTE](https://www.webopedia.com/TERM/R/runtime_error.html) occures!      
 
 * **hb_vfCommit( `<pHandle>` ) *➜* NIL**          
 permanently writes any pending data (memory buffers) of `<pHandle>` file to disk.
