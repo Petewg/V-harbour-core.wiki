@@ -15,7 +15,7 @@ retruns Harbour version info. where `<n>` can be: 2 => HB_VERSION_MAJOR (num), 3
 
 -------
 
-## [Harbour FILE IO functions](https://github.com/harbour/core/blob/master/src/rtl/vfile.c) 
+#### [Harbour FILE IO functions](https://github.com/harbour/core/blob/master/src/rtl/vfile.c) 
 * **hb_vfAttrGet( `<cFileName>, [@<nAttr>]` ) *➜* lOk**  
 retrieves the file attributes of `<cFileName>` and store them into `<nAttr>` variable that must be passed by reference.   
 This `<nAttr>` value is a bitwise combination of all file attribute flags that have been set for the file.
@@ -124,7 +124,9 @@ returns the size in bytes of `<cFileName>` (or `<pHandle>`). If the specified fi
 If optional `<lUseDirEntry>` parameter is `.F.`, then the file size is determined using internal harbour low-level file access mechanism, otherwise if it's `.T.` or omitted (in which case it defaults to `.T.`) the returned file size,  (I think...) is that as it's reported by OS's file system (directory entry).
 
 * **hb_vfTempFile( `@<cFileName>, [ <cDir> ], [ <cPrefix> ], [ <cExt> ], [ <nAttr> ]` ) *➜* pHandle> | NIL**   
-creates temp file and stores the name of created file into (by ref) `cFileName`.
+creates a temp file and stores its randomly constructed name into `cFileName` parameter variable (which must be passed by reference).    
+NOTE: the temporary file is created **always** on local system (without switching to FILE IO redirector) and remains **opened** until it's closed either imperatively (f.e. by using hb_vfClose(`<pHandle>`)) or by Operating System (i.e. upon program termination).
+
 
 * **hb_vfTimeGet( `<cFileName>, @<tsDateTime>` ) *➜* lOk**      
 
