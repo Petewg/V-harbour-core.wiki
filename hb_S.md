@@ -25,6 +25,7 @@ converts `<nSeconds>` seconds to tTimestamp value.
 converts `<xValue>` into a **sequence of bytes** that can be used in various ways, (e.g.: save to disk, transmit across a network et.c.).     
 `<xValue>` can be a set of data of different types like an *array* or *object* or a complex type like *timestamp*.   
 The optional parameters `<cCdpIN>` and `<cCdpOUT>`, if defined, are used for code-page translation in serialization and de-serialization operations. By default `VM's` code-page is used.    
+Harbour does not allow to serialize codeblocks and serialize objects as arrays.   
 The serialized data can be **rebuilt**, later, to **its original form** using the supplementary function _hb_Deserialize()_ . :point_down:   
 
 * **hb_Deserialize( `<cSerialized>, [<cCdpIN>], [<cCdpOUT>]` ) *➜* xValue**          :gem:   
