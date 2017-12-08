@@ -1,8 +1,8 @@
-
+---
 * **[[Home]]**  
    - **Harbour core functions**   
-**[[hb_A]]   
-[[hb_B]]   
+**[[hb_A]]     
+[[hb_B]]     
 [[hb_C]]   
 [[hb_D]]      
 [[hb_E]]      
@@ -27,5 +27,5 @@
    - **praeterea lectio...**   
      *[[Miscellaneous Readings|Miscellanea]]*   
 
-
+---
 
