@@ -69,6 +69,7 @@
   * [Pointer declaration](http://en.cppreference.com/w/c/language/pointer)
   * [Pointers and const Type Qualifier](https://randu.org/tutorials/c/pointers.php)
   * [**Function Pointers!**](http://www.zentut.com/c-tutorial/c-function-pointer/) *(see also and [here](http://beginnersbook.com/2014/01/c-function-pointers/))*
+  * [**Notes on Data Structures and Programming Techniques**](http://www.cs.yale.edu/homes/aspnes/classes/223/notes.html#pointers)
 
 ---
 #### Miscellaneous (likely interesting) articles about C-language
