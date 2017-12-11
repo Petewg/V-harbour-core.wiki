@@ -23,6 +23,10 @@ returns an array with the parameters passed to a function. `<nLevel>` lets you o
 returns the number of command line arguments passed to the application, including the internal arguments;   
 Note: the number returned doesn't include the hb_argv(0) (i.e. the name of executable).
 
+* **hb_argv(`[<nArg>]`) *➜* cArg**     
+returns the `<nArg>`-th command line argument passed to the application. Calling it with the parameter `zero` (or no parameter at all) it will return the name of the executable, as written in the command line (including full path).   
+   - *Remark: the above two functions, ***hb_argc()*** & ***hb_argv()*** resemble (in functionality terms) the **`int argc`** & **`char *argv[]`** arguments of **`main(int argc, char *argv[])`** in a C-program.*
+
 * **hb_argCheck(`<cArg>`) *➜* lSet**      
 Check if an **internal** switch has been set when the program started. Internal switch is a command line argument prefixed with a double slash `//`.   
 
@@ -41,10 +45,6 @@ returns the value assigned to `<cArg>` **internal** switch. If the `<cArg>` is n
       ? hb_argString("SWITCH1") --> "somevalue"
       ? hb_argString("SWITCH2") --> "" (null string, no value assigned to SWITCH2)
       ? hb_argString("SWITCH3") --> "" (null string, SWITCH3 is not set)
-
-
-* **hb_argv(`[<nArg>]`) *➜* cArg**     
-returns the `<nArg>`-th command line argument passed to the application. Calling it with the parameter `zero` (or no parameter at all) it will return the name of the executable, as written in the command line (including full path).   
 
 * **hb_ArrayToParams(`<aValue>`) *➜* aValue[ 1 ] [, aValue>[ N ] ]**    
 converts array into list of items which can be used as function parameters, array-values or array-indexes in the same way as `...` operator.
