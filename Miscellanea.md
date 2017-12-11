@@ -99,6 +99,7 @@
 
   * [📚 **Freely available programming books** 📚](https://github.com/EbookFoundation/free-programming-books)
   * [📜 Papers We Love](http://paperswelove.org/) (also on [GitHub](https://github.com/papers-we-love/papers-we-love))
+  * [Database Journal](https://www.databasejournal.com/)
 
 ---
 
