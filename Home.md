@@ -1,12 +1,12 @@
 # ![id0](https://harbour.github.io/art/harbour-button.png) [**Harbour**](https://github.com/harbour/core) functions dictionary
 
-This is an **alphabetical**[*] index of Harbour Functions, along with a *brief* syntax description,   
+This is an ***alphabetical***<sup>[1]</sup> list of Harbour Functions, along with a *brief* syntax description,   
 created for the sole purpose to be used as a **quick reference**. It's a [work][id1] in progress and always... *"under construction".*        
 
-[*](you might also take a look at **[[Functions by Category]]**)
+<sup>[1]</sup>*see also: **[[Functions by Category]]***
 
 ---
-* **Harbour specific core functions**
+### **Harbour specific core functions**
  <table>
   <tr>
     <td>[[hb_A]]</td>
@@ -34,7 +34,7 @@ created for the sole purpose to be used as a **quick reference**. It's a [work][
   </tr>
 </table>
 
-* **Cl\*pper compatible functions**   
+### **Cl\*pper compatible functions**   
 <table>
   <tr>
     <td>[[A]]</td>
@@ -68,7 +68,7 @@ created for the sole purpose to be used as a **quick reference**. It's a [work][
   </tr>
 </table>
 
-* **Harbour contrib libraries etc.**
+### **Harbour contrib libraries etc.**
 <table>
   <tr>
     <td>[[HBWIN]] (Windows API) 🇼 </td>
