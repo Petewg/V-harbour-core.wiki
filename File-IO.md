@@ -4,7 +4,7 @@
 returns the current working disk drive as a single capital letter (e.g. `C` ) and optionally changes it to `<cNewDrive>`.
 
 * **hb_CWD(`[<cNewDir>]`) *➜* cCurrentDir**    
-returns the full current working directory (including the drive letter and a trailing path separator) and optionally changes it to `<cNewDir>`. Use [FError()](.#ferror) to check the result of operation.
+returns the full current working directory (including the drive letter and a trailing path separator) and optionally changes it to `<cNewDir>`. Use [FError()](./#ferror) to check the result of operation.
 
 * **CurDir( `[<cDrive>]` ) *➜* cDirectory**          
 returns the name of the current directory of a drive. If the drive `<cDrive>` does not exist or the root directory is current, CurDir() returns a null string ("").
