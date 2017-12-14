@@ -81,7 +81,7 @@ created for the sole purpose to be used as a **quick reference**. It's a [work][
     <td> [[hbHPDF Library]] (pdf creation) </td>
   </tr>
   <tr>
-    <td>[[MultiThreading]] 👣</td>
+    <td>[[MultiThreading]] 🤹🏽</td>
     <td>[[Statements]] 🤔 </td>
     <td> [[Symbols]] 🤓 </td> 
   </tr>
