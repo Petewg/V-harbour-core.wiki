@@ -1,7 +1,7 @@
-# ![id0](https://harbour.github.io/art/harbour-button.png) **Harbour functions dictionary**<img src="https://harbour.github.io/images/harbour.svg" alt="Harbour picture" width="64" height="48">
+# ![id0](https://harbour.github.io/art/harbour-button.png) **Harbour Functions Dictionary**<img src="https://harbour.github.io/images/harbour.svg" alt="Harbour logo" width="64" height="48">
 
-This is an ***alphabetical***<sup>[1]</sup> list of Harbour Functions, along with a *brief* syntax description,   
-created for the sole purpose to be used as a **quick reference**. It's a [work][id1] in progress and always... *"under construction".*        
+This is an ***alphabetical***<sup>[1]</sup> list of [**Harbour**](https://github.com/harbour) [functions](http://foldoc.org/functions), along with a *brief* syntax description,   
+created for the sole purpose to be used as a kind of **quick reference**. It's a [work][id1] in progress and always... *"under construction".*        
 
 <sup>[1]</sup>*see also: **[[Functions by Category]]***
 
