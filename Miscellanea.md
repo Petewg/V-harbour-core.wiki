@@ -60,7 +60,7 @@
   * [reddit](https://www.reddit.com/r/C_Programming/)
 ---
 
-  **C-pointers.** The great hassle (...while trying to ["*ride the bicycle!*"](http://publications.gbdirect.co.uk/c_book/chapter5/pointers.html)) 😈  
+  **C-pointers.** The great hassle (🚵...while trying to ["*ride the bicycle!*"](http://publications.gbdirect.co.uk/c_book/chapter5/pointers.html)) 😈  
   * [C Pointers Fundamentals](http://www.thegeekstuff.com/2011/12/c-pointers-fundamentals/)
   * [Pointers --Cower In Fear!](http://beej.us/guide/bgc/output/html/multipage/pointers.html)
   * [The C book (chap: Pointers)](http://publications.gbdirect.co.uk/c_book/chapter5/pointers.html)
