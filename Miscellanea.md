@@ -150,6 +150,8 @@
 
 * [';--have i been pwned?](https://haveibeenpwned.com/)
 
+* [Security Education Companion!](https://sec.eff.org/)
+
 ---
 ### Miscellaneous utilitarian links & tools 
   * [ImDisk Virtual Disk Driver](http://www.ltr-data.se/opencode.html/#ImDisk) (see also  [ImDisk Toolkit](https://sourceforge.net/projects/imdisk-toolkit/))   
