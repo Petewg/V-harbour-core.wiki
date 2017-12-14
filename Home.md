@@ -77,7 +77,7 @@ created for the sole purpose to be used as a **quick reference**. It's a [work][
   </tr>
   <tr>
     <td>[[Serial Communication API]] 🚂</td>
-    <td>[[Harbour INET API]] 🔗 </td>
+    <td>[[Harbour INET API]] 🕸  </td>
     <td> [[hbHPDF Library]] (pdf creation) </td>
   </tr>
   <tr>
