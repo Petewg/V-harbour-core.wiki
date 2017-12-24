@@ -135,7 +135,7 @@
 #### [Read the Docs!](https://readthedocs.org/) <sub><sup>Create, host, and browse documentation.</sup></sub>    
 
 ---
-## Security matters
+## 🛡️ Security matters
 * [**VirusTotal**](https://www.virustotal.com/)
 * free anti-virus   
    * [ClamAV (open source)](https://www.clamav.net/downloads#otherversions)
