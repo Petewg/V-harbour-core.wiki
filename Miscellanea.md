@@ -101,6 +101,7 @@
   * [📜 Papers We Love](http://paperswelove.org/) (also on [GitHub](https://github.com/papers-we-love/papers-we-love))
   * <img src="https://openclipart.org/image/72px/svg_to_png/252317/DatabaseOrange.png" width="16" height="18"/></a>[ **SQL Tutorial**](https://www.w3schools.com/sql/default.asp)
   * [Database Journal](https://www.databasejournal.com/)
+  * [The Art of Unix Programming](http://www.faqs.org/docs/artu/index.html)
 
 ---
 
