@@ -100,7 +100,7 @@
   * [📚 **Freely available programming books** 📚](https://github.com/EbookFoundation/free-programming-books)
   * [📜 Papers We Love](http://paperswelove.org/) (also on [GitHub](https://github.com/papers-we-love/papers-we-love))
   * <img src="https://openclipart.org/image/72px/svg_to_png/252317/DatabaseOrange.png" width="16" height="18"/></a>[ **SQL Tutorial**](https://www.w3schools.com/sql/default.asp)
-  * <img src="https://unglue.it/static/images/logo.png" width="40" height="24"/></a>[ **Unglue.it**](https://unglue.it/free/all/kw.Software/) (an interesting [*concept*](https://unglue.it/faq/rightsholders/) on free-ebook propagating.)
+  * [**<img src="https://unglue.it/static/images/logo.png" width="72" height="32"/></a>**](https://unglue.it/free/all/kw.Software/) <sup>(an interesting [*concept*](https://unglue.it/faq/rightsholders/) on free-ebook propagating.)</sup>
 
   * [Database Journal](https://www.databasejournal.com/)
   * [The Art of Unix Programming](http://www.faqs.org/docs/artu/index.html)
