@@ -98,7 +98,7 @@ and works like the below PRG code, (*but much faster!*):
          ENDIF
          RETURN hVal
 ```   
-      
+ Note: it's a 'brand-new' function included in [this 2018-01-05 14:12 commit.](https://github.com/harbour/core/commit/12880a1b7f1c02e4ec4e8f2eadec1f90754c0eb7), that is not available in earlier versions.
 
 * **hb_HSort(`<hHash>`) *➜* hHash**           
 Marks `<hHash>` hash for sorting. `BINARY` and `CASEMATCH` flags will affect the result.
