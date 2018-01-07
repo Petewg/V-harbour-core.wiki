@@ -81,7 +81,7 @@ The logical flag `<lExact>` determines if exact matching (or not) will be applie
 * **hb_HSet(`<hHash>, <Key>, <Value>`) *➜* hHash**       
 Sets (or add) a key/value pair to `<hHash>` hash table.
 
-* **hb_HSetDef(`<hHash>, <xKey> [, <xDefVal> ]`) *➜* xKey=\>Value**    
+* **hb_HSetDef(`<hHash>, <xKey> [, <xDefVal> ]`) *➜* xKeyValue**    
 it checks if `<xKey>` exists and if not then adds it to hash array
 and optionally sets key value to `<xDefVal>` otherwise (the key
 exists in hash array) and `<xDefVal>` is given then it checks if
