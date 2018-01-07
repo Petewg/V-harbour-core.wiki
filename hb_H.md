@@ -81,13 +81,14 @@ The logical flag `<lExact>` determines if exact matching (or not) will be applie
 * **hb_HSet(`<hHash>, <Key>, <Value>`) *➜* hHash**       
 Sets (or add) a key/value pair to `<hHash>` hash table.
 
-* **hb_HSetDef(`<hVal>, <xKey> [, <xDefVal> ]`) *➜* hVal**    
+* **hb_HSetDef(`<hHash>, <xKey> [, <xDefVal> ]`) *➜* xKey=\>Value**    
 it checks if `<xKey>` exists and if not then adds it to hash array
 and optionally sets key value to `<xDefVal>` otherwise (the key
 exists in hash array) and `<xDefVal>` is given then it checks if
 the type of key's value is compatible with `<xDefVal>` and if not
 then replaces key's value with `<xDefVal>`.   
-In other words it's combination of `hb_HGetDef()` and `hb_default()`
+This function returns the value associated with `xKey`, which value can be either the initial value or the applied `<xDefVal>` or `NIL` if (a new) `<xKey>` was added without simultaneously passing an `<xDefVal>` value.  
+In other words this function it's a combination of `hb_HGetDef()` and `hb_default()`
 and works like the below PRG code, (*but much faster!*):   
 ```Harbour
       FUNCTION hb_HSetDef( hVal, xKey, xDefVal )
@@ -98,7 +99,7 @@ and works like the below PRG code, (*but much faster!*):
          ENDIF
          RETURN hVal
 ```   
- Note: it's a 'brand-new' function included in [this 2018-01-05 14:12 commit.](https://github.com/harbour/core/commit/12880a1b7f1c02e4ec4e8f2eadec1f90754c0eb7), that is not available in earlier versions.
+ Note: that's a 'brand-new' function released with [this 2018-01-05 14:12 commit.](https://github.com/harbour/core/commit/12880a1b7f1c02e4ec4e8f2eadec1f90754c0eb7), therefore is not available in earlier versions.
 
 * **hb_HSort(`<hHash>`) *➜* hHash**           
 Marks `<hHash>` hash for sorting. `BINARY` and `CASEMATCH` flags will affect the result.
