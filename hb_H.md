@@ -81,6 +81,25 @@ The logical flag `<lExact>` determines if exact matching (or not) will be applie
 * **hb_HSet(`<hHash>, <Key>, <Value>`) *➜* hHash**       
 Sets (or add) a key/value pair to `<hHash>` hash table.
 
+* **hb_HSetDef(`<hVal>, <xKey> [, <xDefVal> ]`) *➜* hVal**    
+it checks if `<xKey>` exists and if not then adds it to hash array
+and optionally sets key value to `<xDefVal>` otherwise (the key
+exists in hash array) and `<xDefVal>` is given then it checks if
+the type of key's value is compatible with `<xDefVal>` and if not
+then replaces key's value with `<xDefVal>`.   
+In other words it's combination of `hb_HGetDef()` and `hb_default()`
+and works like the below PRG code, (*but much faster!*):   
+```Harbour
+      FUNCTION hb_HSetDef( hVal, xKey, xDefVal )
+         IF xKey $ hVal
+            hb_default( @hVal[ xKey ], xDefVal )
+         ELSE
+            hVal[ xKey ] := xDefVal
+         ENDIF
+         RETURN hVal
+```   
+      
+
 * **hb_HSort(`<hHash>`) *➜* hHash**           
 Marks `<hHash>` hash for sorting. `BINARY` and `CASEMATCH` flags will affect the result.
 
