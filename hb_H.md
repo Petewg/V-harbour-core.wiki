@@ -87,7 +87,7 @@ and optionally sets key value to `<xDefVal>` otherwise (the key
 exists in hash array) and `<xDefVal>` is given then it checks if
 the type of key's value is compatible with `<xDefVal>` and if not
 then replaces key's value with `<xDefVal>`.   
-This function returns the value associated with `xKey`, which value can be either the initial value or the applied `<xDefVal>` or `NIL` if (a new) `<xKey>` was added without simultaneously passing an `<xDefVal>` value.  
+This function returns the value associated with `xKey`, which value after processing can be either the initial value or the applied `<xDefVal>` or `NIL` if (a new) `<xKey>` was added without simultaneously passing an `<xDefVal>` value.  
 In other words this function it's a combination of `hb_HGetDef()` and `hb_default()`
 and works like the below PRG code, (*but much faster!*):   
 ```Harbour
