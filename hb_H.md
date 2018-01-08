@@ -87,10 +87,9 @@ and optionally sets key value to `<xDefVal>` otherwise (the key
 exists in hash array) and `<xDefVal>` is given then it checks if
 the type of key's value is compatible with `<xDefVal>` and if not
 then replaces key's value with `<xDefVal>`.   
-This function returns the value associated with `xKey`, which value after processing can be either the initial value or the applied `<xDefVal>` or `NIL` if (a new) `<xKey>` was added without simultaneously passing an `<xDefVal>` value.  
-In other words this function it's a combination of `hb_HGetDef()` and `hb_default()`
-and works like the below PRG code, (*but much faster!*):   
-```Harbour
+This function returns the value associated with `xKey`, which value (after successful function execution) can be either the initial value or the applied `<xDefVal>` or `NIL` (in case when a new `<xKey>` was added while no `<xDefVal>` value was passed).  
+   In other words this function it's a combination of `hb_HGetDef()` and `hb_default()` and works like the below PRG code:   
+   ```Harbour
       FUNCTION hb_HSetDef( hVal, xKey, xDefVal )
          IF xKey $ hVal
             hb_default( @hVal[ xKey ], xDefVal )
@@ -98,8 +97,10 @@ and works like the below PRG code, (*but much faster!*):
             hVal[ xKey ] := xDefVal
          ENDIF
          RETURN hVal
-```   
- Note: that's a 'brand-new' function released with [this 2018-01-05 14:12 commit.](https://github.com/harbour/core/commit/12880a1b7f1c02e4ec4e8f2eadec1f90754c0eb7), therefore is not available in earlier versions.
+   ```  
+   but it is **much faster!**    
+   **Note**: that's a 'brand-new' function released with [this 2018-01-05 14:12 commit.](https://github.com/harbour/core/commit/12880a1b7f1c02e4ec4e8f2eadec1f90754c0eb7), therefore is not available in earlier versions.
+
 
 * **hb_HSort(`<hHash>`) *➜* hHash**           
 Marks `<hHash>` hash for sorting. `BINARY` and `CASEMATCH` flags will affect the result.
