@@ -72,14 +72,11 @@ returns `.T.` if `<cDir>` exists, otherwise `.F.`
 * **hb_DirRemoveAll(`<cDir>`) *➜* lResult**     
 This function attempts to remove entire `<cDir>` directory.    
 <u>❗️**Warning**❗️</u> Since this function removes recursively whole directories along with their contents, be extremely careful while using it.   
-   For example:   
+   For example, invoking this function like:   
    ```Harbour
        hb_DirRemoveAll( hb_ps() )
    ```    
-   can remove all files and directories from current working disk!   
-**Note:** according to my tests, this function removes **any file** even those marked as *hidden,system,read-only*
-**and any** directory including *hidden and system*, **except the read-only directories.**
-
+   can remove all files and directories (**even those marked as *hidden, system or read-only***) from current working disk! 
 
 * **hb_DirScan(`<cPath>, [<cFileMask>], [<cAttr>]`) *➜* aFiles**        
 similar to 'hb_Directory()' (refer to it for more..) with the difference that it scans not only `<cPath>` but also all subdirectories below `<cPath>` (recursively).
