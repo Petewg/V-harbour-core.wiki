@@ -1,4 +1,4 @@
-Harbour's HBHPDF contrib library includes one-to-one, **identically named,** wrappers to (almost all) functions of the [Haru Free PDF Library](https://github.com/libharu/libharu).
+Harbour's HBHPDF contrib library includes one-to-one wrappers to (almost all and **identically named**) functions of the [Haru Free PDF Library](https://github.com/libharu/libharu).
 
 Below is an alphabetic list of the implemented functions.   
 See [**official libHaru Documentation wiki**](https://github.com/libharu/libharu/wiki) for syntax details and parameters.
@@ -247,4 +247,3 @@ Harbour specific functions:
 - hb_HPDF_GetErrorString
 - hb_HPDF_IsVersion
 - hb_HPDF_Version
-
