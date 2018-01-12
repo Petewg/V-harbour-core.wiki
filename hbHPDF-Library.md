@@ -247,3 +247,4 @@ Harbour specific functions:
 - hb_HPDF_GetErrorString
 - hb_HPDF_IsVersion
 - hb_HPDF_Version
+

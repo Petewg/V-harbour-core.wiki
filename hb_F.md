@@ -35,7 +35,7 @@ returns the length of `<cFieldName>` or 0 for non-existent/empty `<cFieldName>`.
 returns a single character indicating the data type of the specified field, or a null string `""` for non-existent/empty `<cFieldName>`.
 
 * **<a name="filedelete"></a>hb_FileDelete(`<cFileMask> [,<cAttr>]`) *➜* lResult**        
-removes files which match given `<cFileMask>` (it may contain path) and returns `.T.` if at least one file was deleted. Optional `<cAttr>` parameter can be used to include system `"S"` and hidden `"H"` files. If `<cAttr>` contains `"R"` letter then before deleting READONLY attribute is removed.
+removes files which match given `<cFileMask>` (it may contain path) and returns `.T.` if at least one file was deleted. Optional `<cAttr>` parameter can be used to include system `"S"` and hidden `"H"` files. If `<cAttr>` contains `"R"` letter then before deleting READONLY attribute is removed.   
 See also: [hb_vfErase()](./hb_V/#vfErase)
 
 * <a name="fileexist"></a>**hb_FileExists(`<cFileName>`) *➜* lExists**        
@@ -94,7 +94,7 @@ After execution and provided that relevant parameters have been passed by refere
 * **hb_ForNext(`[<nStart>], <nEnd>|<bEnd>, <bCode> [, nStep ]`) *➜* NIL|nEnd**        
 This function is similar to `for(initStatement; testExpression; updateStatement)` loop in **C-language**.    
 Executes (evaluates) iteratively the `<bCode>` code-block until the iteration counter reaches the `<nEnd>` value, starting from `<nStart>`. The `<bCode>` code-block receives iteratively the successive value of the internal iteration counter as a parameter. If a `bEnd` code-block (instead of `nEnd`) is passed as 2nd parameter, it is evaluated first and the value returned by evaluation is used as `<nEnd>`. This means that `<bEnd>` should return numeric value, otherwise the function will break-exit immediately, without neither warning or error. When needed, the value returned by `hb_ForNext()` can be examined to identify the result of `<bEnd>`.   
-NOTES:        
+NOTES:
     1. when the 2nd parameter is numeric (and not a code-block) the hb_ForNext() returns NIL.       
     2. If `<nStart>` is NIL or non-numeric, defaults to 0 (zero).
    
