@@ -4,5 +4,5 @@ This is an ***alphabetical*** list of [**Harbour**](https://github.com/harbour) 
 created for the sole purpose to be used as a kind of **quick reference**. It's a [work][id1] in progress and always... *"under construction".* In case you find this 'Wiki' useful then just ... <sub>[![saythanks](https://img.shields.io/badge/Say%20Thanks-!-1EAEDB.svg)](https://saythanks.io/to/Petewg)</sub>       
 \_____________________________________   
 
-## Wiki [moved here!](https://github.com/Petewg/harbour-core/wiki)    
+## Wiki moved! [Click here](https://github.com/Petewg/harbour-core/wiki) to be redirected at current place]    
 Please update your links.
