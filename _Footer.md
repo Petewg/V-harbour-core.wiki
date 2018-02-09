@@ -1,1 +1,0 @@
-Harbour Functions Dictionary
