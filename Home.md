@@ -7,5 +7,5 @@ created for the sole purpose to be used as a kind of **quick reference**. It's a
 ## Wiki moved! [Click here](https://github.com/Petewg/harbour-core/wiki) to be redirected at current place.    
  **Please update your links...**
 
-<img src="https://apod.nasa.gov/apod/*" alt="Image of the day" width="320" height="200">
+<img src="https://apod.nasa.gov/apod/image/1809/image2bedingfield1024.jpg" alt="Image of the day" width="320" height="200">
 
