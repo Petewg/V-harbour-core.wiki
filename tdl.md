@@ -732,7 +732,7 @@ GNU General Public License for more details\.
 You should have received a copy of the GNU General Public License  
 along with this program; if not, write to the Free Software Foundation,  
 Inc\., 51 Franklin Street, Fifth Floor, Boston, MA 02110\-1301 USA\.  
-\(or visit their website at https://www\.gnu\.org/licenses/\)\.  
+\(or visit their website at https://www.gnu.org/licenses/).  
   
 License extensions:  
   \- This source code must be kept and distributed as part  
@@ -746,7 +746,7 @@ License extensions:
     along with binaries\.  
   \- Help text and documentation is licensed under  
     Creative Commons Attribution\-ShareAlike 4\.0 International:  
-    https://creativecommons\.org/licenses/by\-sa/4\.0/  
+    https://creativecommons.org/licenses/by-sa/4.0/  
 
 
   
